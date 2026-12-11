@@ -28,6 +28,18 @@ VRS_TO_LQ = {
 }
 
 
+# Nome na HLTV -> nome no Liquipedia (chave das fotos e das partidas)
+HLTV_TO_LQ = {
+    'Spirit': 'Team Spirit', 'Vitality': 'Team Vitality', 'Falcons': 'Team Falcons', 'Aurora': 'Aurora Gaming',
+    'BETBOOM': 'BetBoom Team', 'BetBoom': 'BetBoom Team', 'FUT': 'FUT Esports', 'Nemiga': 'Nemiga Gaming',
+    'G2': 'G2 Esports', '1win': 'The One', 'Liquid': 'Team Liquid', '9z': '9z Team', 'magic': 'Magic',
+    'fnatic': 'Fnatic', 'Lynn Vision': 'Lynn Vision Gaming', 'Envy': 'ENVY', 'SINNERS': 'SINNERS Esports',
+    'Luminosity': 'Luminosity Gaming', 'DENDELE': 'DENDELE CS', 'Sangal': 'Sangal Esports', 'FaZe': 'FaZe Clan',
+    'Imperial': 'Imperial Esports', 'paiN': 'paiN Gaming', 'Nexus': 'Nexus Gaming', 'Nemesis': 'Team Nemesis',
+}
+DISPLAY = {'BETBOOM': 'BetBoom', 'magic': 'Magic', 'fnatic': 'Fnatic'}
+
+
 def slug(name):
     s = re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-')
     return s or 'tbd'
@@ -72,6 +84,46 @@ def cmd_ranking(cur, prev):
                           'sourceUrl': 'https://github.com/ValveSoftware/counter-strike_regional_standings',
                           'updatedAt': date, 'previousEdition': pdate, 'teams': teams})
     print('ranking', date, len(teams))
+
+
+def page_text(path):
+    import html as H
+    t = open(path, encoding='utf-8').read()
+    t = re.sub(r'<script.*?</script>|<style.*?</style>', ' ', t, flags=re.S)
+    return H.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', t)))
+
+
+def cmd_hltv(top100_html, top30_html, vrs_md=None):
+    """Ranking da HLTV: nomes/pontos do csdailygame.com/rankings (top 100),
+    elencos do cs2predict.gg/ranking (top 30) e, do 31 ao 40, do ranking da Valve."""
+    x = page_text(top100_html)
+    m = re.search(r"HLTV's table of (\d+) (\w+) (\d{4})", x)
+    meses = ['january','february','march','april','may','june','july','august','september','october','november','december']
+    date = f"{m[3]}-{meses.index(m[2].lower())+1:02d}-{int(m[1]):02d}"
+    part = x[m.end():x.find('Valve Regional Standings', m.end())]
+    rows = [(n.strip(' .'), int(p.replace(',', ''))) for n, p in re.findall(r'([^—]+?) — ([\d,]+) points', part)]
+    y = page_text(top30_html)
+    rosters = {}
+    for rk, name, pts, pl in re.findall(r'#(\d+) (.+?) (\d+) pts (.+?)(?= #\d+ |CS2PREDICT)', y):
+        rosters[name] = [w for w in pl.replace(' history', '').split() if w][:5]
+    if vrs_md:
+        for r in parse_vrs(vrs_md)[0]:
+            rosters.setdefault(r['vrs'], r['roster'])
+            rosters.setdefault(DISPLAY.get(r['vrs'], r['vrs']), r['roster'])
+    old = load('ranking.json', {})
+    prev = {t['name']: t['rank'] for t in old.get('teams', [])} if old.get('source', '').startswith('HLTV') and old.get('updatedAt') != date else None
+    if old.get('source', '').startswith('HLTV') and old.get('updatedAt') == date:
+        prev = {t['name']: t.get('previousRank') for t in old['teams']}
+    teams = []
+    for i, (name, pts) in enumerate(rows[:40], 1):
+        lq = HLTV_TO_LQ.get(name, name)
+        disp = DISPLAY.get(name, name)
+        teams.append({'rank': i, 'name': disp, 'lq': lq, 'points': pts,
+                      'previousRank': (prev.get(disp) if prev else None),
+                      'players': rosters.get(name) or rosters.get(disp) or [], 'logo': logo_path(lq, {})})
+    save('ranking.json', {'source': 'HLTV World Ranking', 'sourceUrl': 'https://www.hltv.org/ranking/teams',
+                          'updatedAt': date, 'hasPrevious': prev is not None, 'teams': teams})
+    print('hltv', date, len(teams), 'sem elenco:', [t['name'] for t in teams if not t['players']])
 
 
 class Soup:
@@ -140,8 +192,9 @@ def team_of(op):
 
 def logo_path(name, src_map):
     s = slug(name)
-    if os.path.exists(os.path.join(ROOT, 'assets', 'teams', s + '.webp')):
-        return f'assets/teams/{s}.webp'
+    for ext in ('webp', 'png', 'svg'):
+        if os.path.exists(os.path.join(ROOT, 'assets', 'teams', f'{s}.{ext}')):
+            return f'assets/teams/{s}.{ext}'
     return None
 
 
@@ -227,4 +280,4 @@ def cmd_missing():
 
 if __name__ == '__main__':
     cmd, *args = sys.argv[1:]
-    {'ranking': cmd_ranking, 'partidas': cmd_partidas, 'relink': cmd_relink, 'missing': cmd_missing, 'furia': cmd_furia}[cmd](*args)
+    {'ranking': cmd_ranking, 'hltv': cmd_hltv, 'partidas': cmd_partidas, 'relink': cmd_relink, 'missing': cmd_missing, 'furia': cmd_furia}[cmd](*args)

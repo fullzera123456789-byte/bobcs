@@ -105,6 +105,7 @@ async function viewRank() {
   setUpd(d.updatedAt, 'Ranking de');
   const max = d.teams[0].points, min = d.teams[d.teams.length - 1].points;
   const delta = t => {
+    if (d.hasPrevious === false) return '';
     const p = t.previousRank;
     return p == null ? '<small class="new">NOVO</small>' : p > t.rank ? `<small class="up">▲ ${p - t.rank}</small>` : p < t.rank ? `<small class="down">▼ ${t.rank - p}</small>` : '<small class="same">—</small>';
   };
@@ -113,9 +114,9 @@ async function viewRank() {
   const rows = d.teams.slice(3).map(t => `<li class="${t.name === FAV ? 'fav' : ''}"><span class="pos">${t.rank}</span>${logo(t)}
       <div class="who"><div class="nm">${esc(t.name)}</div><div class="pl">${esc(t.players.join(' · '))}</div><div class="bar"><i style="width:${Math.max(6, Math.round((t.points - min * .9) / (max - min * .9) * 100))}%"></i></div></div>
       <div class="pts">${t.points}${delta(t)}</div></li>`).join('');
-  $app.innerHTML = head('Ranking mundial', `Top 40 do ranking oficial da Valve · edição de ${fmt(d.updatedAt + 'T12:00:00Z', { day: 'numeric', month: 'long', year: 'numeric' })}`) +
+  $app.innerHTML = head('Ranking mundial', `Top 40 do ${d.source.startsWith('HLTV') ? 'ranking da HLTV' : 'ranking oficial da Valve'} · ${fmt(d.updatedAt + 'T12:00:00Z', { day: 'numeric', month: 'long', year: 'numeric' })}`) +
     `<div class="podium">${pd(b, 'p2')}${pd(a, 'p1')}${pd(c, 'p3')}</div>
-    <div class="sec"><h2>Classificação</h2><small>pontos · variação</small></div>
+    <div class="sec"><h2>Classificação</h2><small>${d.hasPrevious === false ? 'pontos' : 'pontos · variação'}</small></div>
     <ol class="card rk" start="4">${rows}</ol>
     <p class="src">Fonte: <a href="${esc(d.sourceUrl)}" target="_blank" rel="noopener">${esc(d.source)}</a>. Atualizado toda sexta-feira.</p>`;
 }

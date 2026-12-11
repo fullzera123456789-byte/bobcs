@@ -1,7 +1,7 @@
 # CLAUDE.md — CS Placar
 
 Site estático (celular primeiro, instalável como app) com 3 abas:
-1. **Ranking**: top 40 mundial de CS2, todos com foto do time.
+1. **Ranking**: top 40 da HLTV, todos com foto do time.
 2. **Partidas**: ao vivo, próximas e resultados, com foto dos times e placar.
 3. **FURIA**: time favorito do dono. Todos os jogos do ano, próximos jogos confirmados e campeonatos.
 
@@ -17,7 +17,12 @@ Dados em `data/*.json`; fotos dos times em `assets/teams/<slug>.webp` (slug = no
 
 ## Fontes
 
-- **Ranking:** ranking oficial da Valve, `ValveSoftware/counter-strike_regional_standings`, arquivo `live/<ano>/standings_global_<data>.md` mais recente (a Valve publica cerca de 1 vez por mês; nas outras sextas, confira se saiu edição nova). A HLTV bloqueia acesso automático; não tentar contornar.
+- **Ranking (o dono prefere o da HLTV):** a HLTV bloqueia acesso automático (site e CDN de imagens); não tentar contornar. Usar os espelhos do ranking da HLTV:
+  - `https://csdailygame.com/rankings`: top 100 com nome e pontos e a data da edição ("HLTV's table of 7 December 2026").
+  - `https://cs2predict.gg/ranking/`: top 30 com elencos.
+  - Elencos do 31 ao 40: do ranking da Valve (`ValveSoftware/counter-strike_regional_standings`, `live/<ano>/standings_global_<data>.md`).
+  - A HLTV publica toda segunda; a atualização de sexta pega a edição mais recente. As setas comparam com o `ranking.json` anterior (por isso não apagar o arquivo).
+  - Reserva: se os espelhos falharem, usar o ranking da Valve (`tools/build.py ranking`).
 - **Partidas:** página `Liquipedia:Matches` pela API do Liquipedia.
 - **FURIA:** página `FURIA/Matches` pela API do Liquipedia.
 - **Fotos:** ícones dos times no Liquipedia (`/commons/images/...`), versão darkmode quando houver.
@@ -30,10 +35,11 @@ Regras da API do Liquipedia (senão o IP é bloqueado): User-Agent descritivo, `
 S=<pasta temporária fora do repositório>
 UA="CS-fan-site-personal/1.0 (personal non-commercial)"
 API="https://liquipedia.net/counterstrike/api.php"
-# 1. Ranking (só se houver edição nova da Valve)
+# 1. Ranking da HLTV (via espelhos) + elencos 31-40 da Valve
+curl -s -A "Mozilla/5.0 (personal fan site)" https://csdailygame.com/rankings -o $S/top100.html; sleep 2
+curl -s -A "Mozilla/5.0 (personal fan site)" https://cs2predict.gg/ranking/ -o $S/top30.html
 git clone --depth 1 https://github.com/ValveSoftware/counter-strike_regional_standings.git $S/vrs
-ls $S/vrs/live/$(date +%Y) | grep global | sort | tail -2
-python3 -I tools/build.py ranking <atual.md> <anterior.md>
+python3 -I tools/build.py hltv $S/top100.html $S/top30.html $(ls $S/vrs/live/$(date +%Y)/standings_global_*.md | sort | tail -1)
 # 2. Partidas
 curl -s --compressed -A "$UA" "$API?action=parse&page=Liquipedia:Matches&format=json&prop=text" -o $S/m.json
 python3 -c "import json;open('$S/m.html','w').write(json.load(open('$S/m.json'))['parse']['text']['*'])"
@@ -64,6 +70,6 @@ Commit: `Atualiza CS - DD/MM/AAAA`.
 
 ### Schemas
 
-- `ranking.json`: `{source, sourceUrl, updatedAt:"AAAA-MM-DD", previousEdition, teams:[{rank, name, lq, points, previousRank|null, players:[], logo}]}`
+- `ranking.json`: `{source, sourceUrl, updatedAt:"AAAA-MM-DD", hasPrevious, teams:[{rank, name (como na HLTV), lq (nome no Liquipedia, chave da foto), points, previousRank|null, players:[], logo}]}`
 - `partidas.json`: `{source, sourceUrl, updatedAt(ISO), matches:[{id, time(ISO UTC), format, stage, event, a:{name, short, logo|null}, b:{...}, score:[a,b]|null}]}`
 - `furia.json`: `{source, sourceUrl, updatedAt, team:{name, logo, players}, events:[{name, start:"AAAA-MM-DD", end, placement|null, status:"done"|"live"|"upcoming"}], matches:[{time, format, stage, event, opponent:{name, short, logo}, score:[furia, adversário]|null}]}`
