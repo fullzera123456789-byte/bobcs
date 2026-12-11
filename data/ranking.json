@@ -1,0 +1,607 @@
+{
+ "source": "Valve Regional Standings (ranking oficial da Valve)",
+ "sourceUrl": "https://github.com/ValveSoftware/counter-strike_regional_standings",
+ "updatedAt": "2026-12-07",
+ "previousEdition": "2026-11-02",
+ "teams": [
+  {
+   "rank": 1,
+   "name": "MOUZ",
+   "lq": "MOUZ",
+   "points": 1959,
+   "previousRank": 1,
+   "players": [
+    "PR",
+    "Spinx",
+    "torzsi",
+    "xelex",
+    "xertioN"
+   ],
+   "logo": "assets/teams/mouz.webp"
+  },
+  {
+   "rank": 2,
+   "name": "FURIA",
+   "lq": "FURIA",
+   "points": 1938,
+   "previousRank": 3,
+   "players": [
+    "FalleN",
+    "KSCERATO",
+    "molodoy",
+    "YEKINDAR",
+    "yuurih"
+   ],
+   "logo": "assets/teams/furia.webp"
+  },
+  {
+   "rank": 3,
+   "name": "Team Vitality",
+   "lq": "Team Vitality",
+   "points": 1863,
+   "previousRank": 2,
+   "players": [
+    "flameZ",
+    "jL",
+    "mezii",
+    "ropz",
+    "ZywOo"
+   ],
+   "logo": null
+  },
+  {
+   "rank": 4,
+   "name": "BetBoom",
+   "lq": "BetBoom Team",
+   "points": 1846,
+   "previousRank": 6,
+   "players": [
+    "Boombl4",
+    "d1Ledez",
+    "Magnojez",
+    "S1ren",
+    "zorte"
+   ],
+   "logo": null
+  },
+  {
+   "rank": 5,
+   "name": "Team Spirit",
+   "lq": "Team Spirit",
+   "points": 1845,
+   "previousRank": 5,
+   "players": [
+    "donk",
+    "magixx",
+    "sh1ro",
+    "tN1R",
+    "zont1x"
+   ],
+   "logo": "assets/teams/team-spirit.webp"
+  },
+  {
+   "rank": 6,
+   "name": "Aurora Gaming",
+   "lq": "Aurora Gaming",
+   "points": 1790,
+   "previousRank": 4,
+   "players": [
+    "Jimpphat",
+    "kyxsan",
+    "Wicadia",
+    "woxic",
+    "XANTARES"
+   ],
+   "logo": "assets/teams/aurora-gaming.webp"
+  },
+  {
+   "rank": 7,
+   "name": "Natus Vincere",
+   "lq": "Natus Vincere",
+   "points": 1762,
+   "previousRank": 13,
+   "players": [
+    "Aleksib",
+    "b1t",
+    "iM",
+    "makazze",
+    "w0nderful"
+   ],
+   "logo": "assets/teams/natus-vincere.webp"
+  },
+  {
+   "rank": 8,
+   "name": "Team Falcons",
+   "lq": "Team Falcons",
+   "points": 1740,
+   "previousRank": 7,
+   "players": [
+    "karrigan",
+    "kyousuke",
+    "m0NESY",
+    "NiKo",
+    "TeSeS"
+   ],
+   "logo": "assets/teams/team-falcons.webp"
+  },
+  {
+   "rank": 9,
+   "name": "The MongolZ",
+   "lq": "The MongolZ",
+   "points": 1716,
+   "previousRank": 17,
+   "players": [
+    "910",
+    "bLitz",
+    "cobrazera",
+    "nin9",
+    "Techno"
+   ],
+   "logo": "assets/teams/the-mongolz.webp"
+  },
+  {
+   "rank": 10,
+   "name": "FUT Esports",
+   "lq": "FUT Esports",
+   "points": 1678,
+   "previousRank": 8,
+   "players": [
+    "dem0n",
+    "dziugss",
+    "Krabeni",
+    "SunPayus",
+    "xfl0ud"
+   ],
+   "logo": "assets/teams/fut-esports.webp"
+  },
+  {
+   "rank": 11,
+   "name": "G2 Esports",
+   "lq": "G2 Esports",
+   "points": 1643,
+   "previousRank": 11,
+   "players": [
+    "HeavyGod",
+    "huNter-",
+    "MATYS",
+    "NertZ",
+    "r1nkle"
+   ],
+   "logo": "assets/teams/g2-esports.webp"
+  },
+  {
+   "rank": 12,
+   "name": "Nemiga Gaming",
+   "lq": "Nemiga Gaming",
+   "points": 1626,
+   "previousRank": 10,
+   "players": [
+    "KaiR0N-",
+    "khaN",
+    "robo",
+    "syph0",
+    "Xant3r"
+   ],
+   "logo": "assets/teams/nemiga-gaming.webp"
+  },
+  {
+   "rank": 13,
+   "name": "The One",
+   "lq": "The One",
+   "points": 1600,
+   "previousRank": 12,
+   "players": [
+    "ArtFr0st",
+    "Ax1Le",
+    "BELCHONOKK",
+    "fame",
+    "nafany"
+   ],
+   "logo": null
+  },
+  {
+   "rank": 14,
+   "name": "Ninjas in Pyjamas",
+   "lq": "Ninjas in Pyjamas",
+   "points": 1574,
+   "previousRank": 15,
+   "players": [
+    "adamb",
+    "Krimbo",
+    "sjuush",
+    "stavn",
+    "xKacpersky"
+   ],
+   "logo": null
+  },
+  {
+   "rank": 15,
+   "name": "PARIVISION",
+   "lq": "PARIVISION",
+   "points": 1567,
+   "previousRank": 16,
+   "players": [
+    "FL1T",
+    "HObbit",
+    "Jame",
+    "xiELO",
+    "zweih"
+   ],
+   "logo": null
+  },
+  {
+   "rank": 16,
+   "name": "Legacy",
+   "lq": "Legacy",
+   "points": 1557,
+   "previousRank": 9,
+   "players": [
+    "arT",
+    "dumau",
+    "latto",
+    "n1ssim",
+    "try"
+   ],
+   "logo": null
+  },
+  {
+   "rank": 17,
+   "name": "Astralis",
+   "lq": "Astralis",
+   "points": 1554,
+   "previousRank": 14,
+   "players": [
+    "phzy",
+    "ryu",
+    "siuhy",
+    "Staehr"
+   ],
+   "logo": null
+  },
+  {
+   "rank": 18,
+   "name": "100 Thieves",
+   "lq": "100 Thieves",
+   "points": 1541,
+   "previousRank": 23,
+   "players": [
+    "device",
+    "Gizmy",
+    "poiii",
+    "rain",
+    "sirah"
+   ],
+   "logo": null
+  },
+  {
+   "rank": 19,
+   "name": "Team Liquid",
+   "lq": "Team Liquid",
+   "points": 1528,
+   "previousRank": 21,
+   "players": [
+    "EliGE",
+    "Jorko",
+    "JT",
+    "malbsMd",
+    "NAF"
+   ],
+   "logo": null
+  },
+  {
+   "rank": 20,
+   "name": "BIG",
+   "lq": "BIG",
+   "points": 1503,
+   "previousRank": 32,
+   "players": [
+    "blameF",
+    "faveN",
+    "gr1ks",
+    "JDC",
+    "tabseN"
+   ],
+   "logo": null
+  },
+  {
+   "rank": 21,
+   "name": "MIBR",
+   "lq": "MIBR",
+   "points": 1488,
+   "previousRank": 19,
+   "players": [
+    "insani",
+    "LNZ",
+    "nqz",
+    "tomaszin",
+    "venomzera"
+   ],
+   "logo": null
+  },
+  {
+   "rank": 22,
+   "name": "Fnatic",
+   "lq": "Fnatic",
+   "points": 1478,
+   "previousRank": 27,
+   "players": [
+    "cairne",
+    "fEAR",
+    "jackasmo",
+    "jambo",
+    "mazay"
+   ],
+   "logo": null
+  },
+  {
+   "rank": 23,
+   "name": "B8",
+   "lq": "B8",
+   "points": 1453,
+   "previousRank": 28,
+   "players": [
+    "alex666",
+    "esenthial",
+    "kensizor",
+    "npl",
+    "s1zzi"
+   ],
+   "logo": null
+  },
+  {
+   "rank": 24,
+   "name": "HEROIC",
+   "lq": "HEROIC",
+   "points": 1453,
+   "previousRank": 18,
+   "players": [
+    "Brollan",
+    "Chr1zN",
+    "MartinezSa",
+    "nilo",
+    "susp"
+   ],
+   "logo": null
+  },
+  {
+   "rank": 25,
+   "name": "FlyQuest",
+   "lq": "FlyQuest",
+   "points": 1452,
+   "previousRank": 48,
+   "players": [
+    "aliStair",
+    "INS",
+    "jks",
+    "nettik",
+    "Vexite"
+   ],
+   "logo": null
+  },
+  {
+   "rank": 26,
+   "name": "Eternal Fire",
+   "lq": "Eternal Fire",
+   "points": 1450,
+   "previousRank": 22,
+   "players": [
+    "jottAAA",
+    "Kvem",
+    "MisteM",
+    "regali",
+    "soulfly"
+   ],
+   "logo": null
+  },
+  {
+   "rank": 27,
+   "name": "HOTU",
+   "lq": "HOTU",
+   "points": 1438,
+   "previousRank": 26,
+   "players": [
+    "dwushka",
+    "frontales",
+    "kade0",
+    "mizu",
+    "n0rb3r7"
+   ],
+   "logo": null
+  },
+  {
+   "rank": 28,
+   "name": "M80",
+   "lq": "M80",
+   "points": 1404,
+   "previousRank": 25,
+   "players": [
+    "JBa",
+    "Lake",
+    "s1n",
+    "slaxz-",
+    "Swisher"
+   ],
+   "logo": null
+  },
+  {
+   "rank": 29,
+   "name": "SINNERS Esports",
+   "lq": "SINNERS Esports",
+   "points": 1401,
+   "previousRank": 33,
+   "players": [
+    "beastik",
+    "kisserek",
+    "MoDo",
+    "SHOCK",
+    "stressarN"
+   ],
+   "logo": null
+  },
+  {
+   "rank": 30,
+   "name": "Luminosity Gaming",
+   "lq": "Luminosity Gaming",
+   "points": 1400,
+   "previousRank": 40,
+   "players": [
+    "afro",
+    "AZUWU",
+    "lux",
+    "Rainwaker",
+    "yxngstxr"
+   ],
+   "logo": null
+  },
+  {
+   "rank": 31,
+   "name": "FaZe Clan",
+   "lq": "FaZe Clan",
+   "points": 1393,
+   "previousRank": 20,
+   "players": [
+    "frozen",
+    "JBOEN",
+    "jcobbb",
+    "Neityu",
+    "Twistzz"
+   ],
+   "logo": null
+  },
+  {
+   "rank": 32,
+   "name": "Magic",
+   "lq": "Magic",
+   "points": 1383,
+   "previousRank": 41,
+   "players": [
+    "AW",
+    "lattykk",
+    "MaSvAl",
+    "sFade8",
+    "tenzy"
+   ],
+   "logo": null
+  },
+  {
+   "rank": 33,
+   "name": "Virtus.pro",
+   "lq": "Virtus.pro",
+   "points": 1377,
+   "previousRank": 31,
+   "players": [
+    "AquaRS",
+    "b1st",
+    "mir",
+    "Patsi",
+    "tO0RO"
+   ],
+   "logo": null
+  },
+  {
+   "rank": 34,
+   "name": "DENDELE CS",
+   "lq": "DENDELE CS",
+   "points": 1363,
+   "previousRank": 29,
+   "players": [
+    "doc",
+    "gafolo",
+    "koala",
+    "maxxkor",
+    "rdnzao"
+   ],
+   "logo": null
+  },
+  {
+   "rank": 35,
+   "name": "Sangal Esports",
+   "lq": "Sangal Esports",
+   "points": 1357,
+   "previousRank": 44,
+   "players": [
+    "adamS",
+    "bnox",
+    "Joey",
+    "puuha",
+    "R4DYX"
+   ],
+   "logo": null
+  },
+  {
+   "rank": 36,
+   "name": "Imperial Esports",
+   "lq": "Imperial Esports",
+   "points": 1357,
+   "previousRank": 35,
+   "players": [
+    "chelo",
+    "decenty",
+    "noway",
+    "saadzin",
+    "VINI"
+   ],
+   "logo": null
+  },
+  {
+   "rank": 37,
+   "name": "ENVY",
+   "lq": "ENVY",
+   "points": 1338,
+   "previousRank": 43,
+   "players": [
+    "Graviti",
+    "Kursy",
+    "Lucky",
+    "Maka",
+    "misutaaa"
+   ],
+   "logo": null
+  },
+  {
+   "rank": 38,
+   "name": "JiJieHao",
+   "lq": "JiJieHao",
+   "points": 1337,
+   "previousRank": 36,
+   "players": [
+    "0SAMAS",
+    "Bibu",
+    "CacaNito",
+    "m1N1",
+    "sinnopsyy"
+   ],
+   "logo": null
+  },
+  {
+   "rank": 39,
+   "name": "K27",
+   "lq": "K27",
+   "points": 1328,
+   "previousRank": 34,
+   "players": [
+    "clax",
+    "kashl1d",
+    "qw1nk1",
+    "X5G7V",
+    "xeedo"
+   ],
+   "logo": null
+  },
+  {
+   "rank": 40,
+   "name": "GamerLegion",
+   "lq": "GamerLegion",
+   "points": 1325,
+   "previousRank": 37,
+   "players": [
+    "FL4MUS",
+    "hypex",
+    "REZ",
+    "shalfey",
+    "Tauson"
+   ],
+   "logo": null
+  }
+ ]
+}

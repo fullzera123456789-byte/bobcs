@@ -1,0 +1,69 @@
+# CLAUDE.md — CS Placar
+
+Site estático (celular primeiro, instalável como app) com 3 abas:
+1. **Ranking**: top 40 mundial de CS2, todos com foto do time.
+2. **Partidas**: ao vivo, próximas e resultados, com foto dos times e placar.
+3. **FURIA**: time favorito do dono. Todos os jogos do ano, próximos jogos confirmados e campeonatos.
+
+Stack: HTML + CSS + JavaScript puro (ES module), sem build. Caminhos sempre relativos (GitHub Pages).
+Dados em `data/*.json`; fotos dos times em `assets/teams/<slug>.webp` (slug = nome do Liquipedia em minúsculas com hífens, ex.: `team-spirit`).
+
+## Regras do dono
+
+- **Sempre foto.** Todo time que aparecer no Ranking, nas Partidas ou na aba FURIA tem que ter foto. Ao atualizar, baixe as fotos que faltarem (`tools/logo.py`). Só fica com iniciais o time que não tem logo em lugar nenhum.
+- Horários sempre de Brasília (o JS converte).
+- Ranking atualiza **toda sexta-feira**. Partidas e FURIA: em toda atualização.
+- Depois de atualizar: testar (sem erro no console, sem rolagem lateral em 375px), commit e `git push` na `main`.
+
+## Fontes
+
+- **Ranking:** ranking oficial da Valve, `ValveSoftware/counter-strike_regional_standings`, arquivo `live/<ano>/standings_global_<data>.md` mais recente (a Valve publica cerca de 1 vez por mês; nas outras sextas, confira se saiu edição nova). A HLTV bloqueia acesso automático; não tentar contornar.
+- **Partidas:** página `Liquipedia:Matches` pela API do Liquipedia.
+- **FURIA:** página `FURIA/Matches` pela API do Liquipedia.
+- **Fotos:** ícones dos times no Liquipedia (`/commons/images/...`), versão darkmode quando houver.
+
+Regras da API do Liquipedia (senão o IP é bloqueado): User-Agent descritivo, `Accept-Encoding: gzip` (`curl --compressed`), **no máximo 1 `action=parse` a cada 30 s** e 1 requisição de outro tipo a cada 2 s. Nunca repetir em laço quando vier 429: esperar.
+
+## Rotina: "atualiza o CS" (ou a tarefa agendada de sexta)
+
+```bash
+S=<pasta temporária fora do repositório>
+UA="CS-fan-site-personal/1.0 (personal non-commercial)"
+API="https://liquipedia.net/counterstrike/api.php"
+# 1. Ranking (só se houver edição nova da Valve)
+git clone --depth 1 https://github.com/ValveSoftware/counter-strike_regional_standings.git $S/vrs
+ls $S/vrs/live/$(date +%Y) | grep global | sort | tail -2
+python3 -I tools/build.py ranking <atual.md> <anterior.md>
+# 2. Partidas
+curl -s --compressed -A "$UA" "$API?action=parse&page=Liquipedia:Matches&format=json&prop=text" -o $S/m.json
+python3 -c "import json;open('$S/m.html','w').write(json.load(open('$S/m.json'))['parse']['text']['*'])"
+python3 -I tools/build.py partidas $S/m.html
+sleep 31
+# 3. FURIA
+curl -s --compressed -A "$UA" "$API?action=parse&page=FURIA/Matches&format=json&prop=text" -o $S/f.json
+python3 -c "import json;open('$S/f.html','w').write(json.load(open('$S/f.json'))['parse']['text']['*'])"
+python3 -I tools/build.py furia $S/f.html
+# 4. Fotos que faltam: lista os times sem foto, baixa o ícone (1 por vez, 2 s entre cada) e converte
+python3 -I tools/build.py missing
+python3 -I tools/logo.py <imagem> "<Nome do time>" ...
+python3 -I tools/build.py relink
+# 5. Validar e testar
+for f in data/*.json; do python3 -m json.tool "$f" >/dev/null || echo "ERRO $f"; done
+```
+
+Commit: `Atualiza CS - DD/MM/AAAA`.
+
+## Estrutura
+
+- `index.html`: casca + barra de abas (`#rank`, `#partidas`, `#furia`).
+- `js/app.js`: carrega os JSON, calcula "ao vivo" (começou há menos de 4 h e sem placar final), agrupa por dia, junta a agenda da FURIA com as partidas da aba Partidas.
+- `css/style.css`: tema escuro, destaque amarelo (`--ac`). Breakpoints 640px e 1024px (no desktop a barra de abas vai para o topo).
+- `sw.js` + `manifest.webmanifest`: app instalável; dados sempre da rede primeiro.
+- `tools/build.py`: gera `ranking.json`, `partidas.json`, `furia.json` a partir dos arquivos baixados.
+- `tools/logo.py`: converte foto baixada em `assets/teams/<slug>.webp` 96x96.
+
+### Schemas
+
+- `ranking.json`: `{source, sourceUrl, updatedAt:"AAAA-MM-DD", previousEdition, teams:[{rank, name, lq, points, previousRank|null, players:[], logo}]}`
+- `partidas.json`: `{source, sourceUrl, updatedAt(ISO), matches:[{id, time(ISO UTC), format, stage, event, a:{name, short, logo|null}, b:{...}, score:[a,b]|null}]}`
+- `furia.json`: `{source, sourceUrl, updatedAt, team:{name, logo, players}, events:[{name, start:"AAAA-MM-DD", end, placement|null, status:"done"|"live"|"upcoming"}], matches:[{time, format, stage, event, opponent:{name, short, logo}, score:[furia, adversário]|null}]}`
