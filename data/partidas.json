@@ -1,7 +1,7 @@
 {
  "source": "Liquipedia",
  "sourceUrl": "https://liquipedia.net/counterstrike/Liquipedia:Matches",
- "updatedAt": "2026-12-13T23:39:22Z",
+ "updatedAt": "2026-12-13T23:41:43Z",
  "matches": [
   {
    "id": "1796385600-big-nexus-gaming",
@@ -138,12 +138,12 @@
    "a": {
     "name": "Magic",
     "short": "magic",
-    "logo": null
+    "logo": "assets/teams/magic.webp"
    },
    "b": {
     "name": "INFINITE",
     "short": "INFINITE",
-    "logo": null
+    "logo": "assets/teams/infinite.webp"
    },
    "score": [
     "2",
@@ -185,7 +185,7 @@
    "b": {
     "name": "Legacy",
     "short": "Legacy",
-    "logo": null
+    "logo": "assets/teams/legacy.webp"
    },
    "score": [
     "0",
@@ -348,7 +348,7 @@
    "a": {
     "name": "Magic",
     "short": "magic",
-    "logo": null
+    "logo": "assets/teams/magic.webp"
    },
    "b": {
     "name": "PRIVATE",
@@ -390,12 +390,12 @@
    "a": {
     "name": "Magic",
     "short": "magic",
-    "logo": null
+    "logo": "assets/teams/magic.webp"
    },
    "b": {
     "name": "IC Academy",
     "short": "IC.Acad",
-    "logo": null
+    "logo": "assets/teams/ic-academy.webp"
    },
    "score": [
     "2",
@@ -416,7 +416,7 @@
    "b": {
     "name": "Legacy",
     "short": "Legacy",
-    "logo": null
+    "logo": "assets/teams/legacy.webp"
    },
    "score": [
     "2",
@@ -479,7 +479,7 @@
    "b": {
     "name": "Kaleido Gaming",
     "short": "KDG",
-    "logo": null
+    "logo": "assets/teams/kaleido-gaming.webp"
    },
    "score": [
     "2",
@@ -542,7 +542,7 @@
    "b": {
     "name": "IC Academy",
     "short": "IC.Acad",
-    "logo": null
+    "logo": "assets/teams/ic-academy.webp"
    },
    "score": [
     "0",
@@ -563,7 +563,7 @@
    "b": {
     "name": "Johnny Speeds",
     "short": "JS",
-    "logo": null
+    "logo": "assets/teams/johnny-speeds.webp"
    },
    "score": [
     "2",
@@ -579,7 +579,7 @@
    "a": {
     "name": "Magic",
     "short": "magic",
-    "logo": null
+    "logo": "assets/teams/magic.webp"
    },
    "b": {
     "name": "WhiteBIT Academy",
@@ -605,7 +605,7 @@
    "b": {
     "name": "Lazer Cats",
     "short": "Lazer",
-    "logo": null
+    "logo": "assets/teams/lazer-cats.webp"
    },
    "score": [
     "0",
@@ -647,7 +647,7 @@
    "b": {
     "name": "INFINITE",
     "short": "INFINITE",
-    "logo": null
+    "logo": "assets/teams/infinite.webp"
    },
    "score": [
     "2",
@@ -663,12 +663,12 @@
    "a": {
     "name": "Magic",
     "short": "magic",
-    "logo": null
+    "logo": "assets/teams/magic.webp"
    },
    "b": {
     "name": "Lazer Cats",
     "short": "Lazer",
-    "logo": null
+    "logo": "assets/teams/lazer-cats.webp"
    },
    "score": [
     "2",
@@ -747,7 +747,7 @@
    "a": {
     "name": "IC Academy",
     "short": "IC.Acad",
-    "logo": null
+    "logo": "assets/teams/ic-academy.webp"
    },
    "b": {
     "name": "Team Nemesis",
@@ -831,12 +831,12 @@
    "a": {
     "name": "Magic",
     "short": "magic",
-    "logo": null
+    "logo": "assets/teams/magic.webp"
    },
    "b": {
     "name": "INFINITE",
     "short": "INFINITE",
-    "logo": null
+    "logo": "assets/teams/infinite.webp"
    },
    "score": [
     "2",
@@ -915,7 +915,7 @@
    "a": {
     "name": "Magic",
     "short": "magic",
-    "logo": null
+    "logo": "assets/teams/magic.webp"
    },
    "b": {
     "name": "33",
@@ -941,7 +941,7 @@
    "b": {
     "name": "Magic",
     "short": "magic",
-    "logo": null
+    "logo": "assets/teams/magic.webp"
    },
    "score": [
     "0",
@@ -1268,7 +1268,7 @@
    "b": {
     "name": "Magic",
     "short": "magic",
-    "logo": null
+    "logo": "assets/teams/magic.webp"
    },
    "score": null
   },
@@ -1281,7 +1281,7 @@
    "a": {
     "name": "MARKnLARRY",
     "short": "MnL",
-    "logo": null
+    "logo": "assets/teams/marknlarry.webp"
    },
    "b": {
     "name": "TYLOO",
@@ -1317,7 +1317,7 @@
    "a": {
     "name": "Lynn Vision Gaming",
     "short": "LVG",
-    "logo": null
+    "logo": "assets/teams/lynn-vision-gaming.webp"
    },
    "b": {
     "name": "A definir",
@@ -1371,12 +1371,12 @@
    "a": {
     "name": "IC Esports",
     "short": "IC",
-    "logo": null
+    "logo": "assets/teams/ic-esports.webp"
    },
    "b": {
     "name": "ILLYRIANS",
     "short": "ILLYRIANS",
-    "logo": null
+    "logo": "assets/teams/illyrians.webp"
    },
    "score": null
   },
@@ -1461,7 +1461,7 @@
    "a": {
     "name": "M80",
     "short": "M80",
-    "logo": null
+    "logo": "assets/teams/m80.webp"
    },
    "b": {
     "name": "A definir",
@@ -1502,7 +1502,7 @@
    "b": {
     "name": "Imperial Esports",
     "short": "Imperial",
-    "logo": null
+    "logo": "assets/teams/imperial-esports.webp"
    },
    "score": null
   },
@@ -1515,7 +1515,7 @@
    "a": {
     "name": "Lynn Vision Gaming",
     "short": "LVG",
-    "logo": null
+    "logo": "assets/teams/lynn-vision-gaming.webp"
    },
    "b": {
     "name": "DQZS",
