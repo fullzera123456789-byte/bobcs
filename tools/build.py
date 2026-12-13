@@ -325,10 +325,6 @@ def parse_team_matches(path, team='FURIA'):
         ci_ev, ci_sc = col('tournament', 'event'), col('score', 'result')
         if ci_date is None or ci_opp is None:
             continue
-        if os.environ.get('CSPLACAR_DEBUG'):
-            print('  colunas:', names)
-            for r in [r for r in rows if r is not hdr][:3]:
-                print('  linha:', [(_cell_text(c)[:40], c['attrs'].get('class', '')) for c in _row_cells(r)])
         for r in rows:
             cells = _row_cells(r)
             if r is hdr or len(cells) != len(names) or all(c['tag'] == 'th' for c in cells):
@@ -348,10 +344,15 @@ def parse_team_matches(path, team='FURIA'):
                 if ev:
                     break
             score = None
-            if ci_sc is not None:
-                m = re.search(r'(\d+|W|FF|L|D)\s*[:\-–]\s*(\d+|W|FF|L|D)', _cell_text(cells[ci_sc]))
+            seen_sc = set()
+            for i in [i for i, n in enumerate(names) if 'score' in n or 'result' in n]:
+                if id(cells[i]) in seen_sc:
+                    continue
+                seen_sc.add(id(cells[i]))
+                m = re.search(r'(\d+|W|FF|L|D)\s*[:\-–]\s*(\d+|W|FF|L|D)', _cell_text(cells[i]))
                 if m:
                     score = [m[1], m[2]]
+                    break
             fmt = (re.search(r'\bBo\d\b', _cell_text(r)) or [''])[0]
             out.append({'time': _iso(ts), 'format': fmt, 'stage': '', 'event': ev,
                         'opponent': {'name': op['name'], 'short': op['short'] or op['name'], 'logo': logo_path(op['name'], srcs)},

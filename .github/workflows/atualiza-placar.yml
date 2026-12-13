@@ -27,8 +27,6 @@ jobs:
         run: pip install --quiet pillow
       - name: Busca placares, próximos jogos e agenda da FURIA
         run: python3 -I tools/update.py
-        env:
-          CSPLACAR_DEBUG: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
       - name: Salva no site
         run: |
           git config user.name "github-actions[bot]"
