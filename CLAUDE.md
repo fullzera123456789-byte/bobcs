@@ -12,7 +12,8 @@ Dados em `data/*.json`; fotos dos times em `assets/teams/<slug>.webp` (slug = no
 
 - **Sempre foto.** Todo time que aparecer no Ranking, nas Partidas ou na aba FURIA tem que ter foto. Ao atualizar, baixe as fotos que faltarem (`tools/logo.py`). Só fica com iniciais o time que não tem logo em lugar nenhum.
 - Horários sempre de Brasília (o JS converte).
-- Ranking atualiza **toda sexta-feira**. Partidas e FURIA: em toda atualização.
+- Ranking atualiza **toda sexta-feira**. Partidas e FURIA: **sozinhas a cada 3 horas** pelo GitHub Actions (`.github/workflows/atualiza-placar.yml`, que roda `tools/update.py`), e também em toda atualização manual.
+- A aba FURIA mostra **todos os jogos do ano** e todos os próximos confirmados. `partidas.json` e `furia.json` guardam o histórico do ano: nunca zerar esses arquivos.
 - Depois de atualizar: testar (sem erro no console, sem rolagem lateral em 375px), commit e `git push` na `main`.
 
 ## Fontes
@@ -48,7 +49,7 @@ sleep 31
 # 3. FURIA
 curl -s --compressed -A "$UA" "$API?action=parse&page=FURIA/Matches&format=json&prop=text" -o $S/f.json
 python3 -c "import json;open('$S/f.html','w').write(json.load(open('$S/f.json'))['parse']['text']['*'])"
-python3 -I tools/build.py furia $S/f.html
+python3 -I tools/build.py furia $S/f.html   # (o mesmo que o tools/update.py faz sozinho a cada 3 h)
 # 4. Fotos que faltam: lista os times sem foto, baixa o ícone (1 por vez, 2 s entre cada) e converte
 python3 -I tools/build.py missing
 python3 -I tools/logo.py <imagem> "<Nome do time>" ...
@@ -65,7 +66,8 @@ Commit: `Atualiza CS - DD/MM/AAAA`.
 - `js/app.js`: carrega os JSON, calcula "ao vivo" (começou há menos de 4 h e sem placar final), agrupa por dia, junta a agenda da FURIA com as partidas da aba Partidas.
 - `css/style.css`: tema escuro, destaque amarelo (`--ac`). Breakpoints 640px e 1024px (no desktop a barra de abas vai para o topo).
 - `sw.js` + `manifest.webmanifest`: app instalável; dados sempre da rede primeiro.
-- `tools/build.py`: gera `ranking.json`, `partidas.json`, `furia.json` a partir dos arquivos baixados.
+- `tools/build.py`: gera `ranking.json`, `partidas.json`, `furia.json` a partir dos arquivos baixados. `partidas` junta com o histórico (resultados do ano de times do top 40, FURIA e Majors; os outros ficam 7 dias). `furia` junta a página FURIA/Matches, a lista geral e o que já estava salvo.
+- `tools/update.py`: atualização automática (partidas, FURIA e fotos que faltam), usada pelo GitHub Actions a cada 3 horas. Respeita as regras da API do Liquipedia; se uma fonte falhar, mantém os dados.
 - `tools/logo.py`: converte foto baixada em `assets/teams/<slug>.webp` 96x96.
 
 ### Schemas

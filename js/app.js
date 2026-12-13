@@ -140,13 +140,13 @@ async function viewPartidas() {
   const LIMIT = 12 + state.more * 12;
   const list = groups[state.tab];
   const shown = state.tab === 'done' ? list.slice(0, LIMIT) : list;
-  const empty = { live: ['Nenhuma partida ao vivo agora', 'Veja as próximas partidas.'], next: ['Nenhuma partida marcada', 'Novas partidas entram na próxima atualização.'], done: ['Sem resultados recentes', ''] }[state.tab];
+  const empty = { live: ['Nenhuma partida ao vivo agora', 'Veja as próximas partidas.'], next: ['Nenhuma partida marcada', 'Novas partidas entram na próxima atualização (a cada 3 horas).'], done: ['Sem resultados recentes', ''] }[state.tab];
   $app.innerHTML = head('Partidas', 'Horários de Brasília') +
     `<div class="ctl"><div class="seg" role="group" aria-label="Situação">${btn('live', 'Ao vivo', groups.live.length ? '<span class="dot"></span>' : '')}${btn('next', 'Próximas')}${btn('done', 'Resultados')}</div>
       <button class="tgl" id="tgl" aria-pressed="${state.top}"><i></i>Só top 20 e Major</button></div>
     ${shown.length ? dayBlocks(shown) : `<div class="card empty" style="margin-top:14px"><b>${empty[0]}</b>${empty[1]}</div>`}
     ${list.length > shown.length ? `<button class="more" id="more">Ver mais resultados</button>` : ''}
-    <p class="src">Fonte: <a href="${esc(d.sourceUrl)}" target="_blank" rel="noopener">Liquipedia</a>. O placar de partidas ao vivo entra na próxima atualização do site.</p>`;
+    <p class="src">Fonte: <a href="${esc(d.sourceUrl)}" target="_blank" rel="noopener">Liquipedia</a>. O placar é atualizado sozinho a cada 3 horas.</p>`;
   $app.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { state.tab = b.dataset.t; state.more = 0; viewPartidas(); });
   document.getElementById('tgl').onclick = () => { state.top = !state.top; viewPartidas(); };
   const mb = document.getElementById('more'); if (mb) mb.onclick = () => { state.more++; viewPartidas(); };
@@ -190,7 +190,7 @@ async function viewFuria() {
       <div class="cd" data-cd="${esc(nx.time)}"></div></div>`
     : '<div class="card empty"><b>Nenhum jogo confirmado agora</b>Assim que sair o próximo, ele aparece aqui.</div>';
   const evs = f.events || [];
-  const evRow = e => `<li><span class="dt">${esc(fmt(e.start + 'T12:00:00Z', { day: '2-digit', month: 'short' }).replace('.', ''))}</span><span class="en">${esc(e.name)}</span><span class="pl${e.placement && /^1/.test(e.placement) ? ' g' : ''}">${e.placement ? esc(e.placement) : e.status === 'live' ? '<span class="badge live">JOGANDO</span>' : '<span class="pill">confirmada</span>'}</span></li>`;
+  const evRow = e => `<li><span class="dt">${esc(fmt(e.start + 'T12:00:00Z', { day: '2-digit', month: 'short' }).replace('.', ''))}</span><span class="en">${esc(e.name)}</span><span class="pl${e.placement && /^1/.test(e.placement) ? ' g' : ''}">${e.placement ? esc(e.placement) : e.status === 'live' ? '<span class="badge live">JOGANDO</span>' : e.status === 'done' ? `<span class="pill">${esc(e.record || 'encerrado')}</span>` : '<span class="pill">confirmada</span>'}</span></li>`;
 
   $app.innerHTML = `
     <section class="fhero"><div class="row">${logo(furia)}
@@ -216,7 +216,7 @@ function tick() {
   const el = document.querySelector('[data-cd]');
   if (!el) return;
   const ms = Date.parse(el.dataset.cd) - Date.now();
-  if (ms <= 0) { el.textContent = 'Começou! O placar entra na próxima atualização.'; return; }
+  if (ms <= 0) { el.textContent = 'Começou! O placar entra na próxima atualização (a cada 3 horas).'; return; }
   const d = Math.floor(ms / 864e5), h = Math.floor(ms % 864e5 / 36e5), m = Math.floor(ms % 36e5 / 6e4);
   el.textContent = `Começa em ${d ? d + 'd ' : ''}${h}h ${String(m).padStart(2, '0')}min`;
   clearTimeout(tick.t); tick.t = setTimeout(tick, 30000);
@@ -224,13 +224,30 @@ function tick() {
 
 /* ---------- roteador ---------- */
 const VIEWS = { rank: viewRank, partidas: viewPartidas, furia: viewFuria };
-async function route() {
+async function route(keepScroll) {
   const k = location.hash.slice(1).split('/')[0];
   const key = VIEWS[k] ? k : 'rank';
   document.querySelectorAll('.tabs a').forEach(a => a.setAttribute('aria-selected', a.dataset.tab === key));
-  window.scrollTo(0, 0);
-  try { await VIEWS[key](); } catch (e) { fail(e, route); }
+  const y = window.scrollY;
+  if (keepScroll !== true) window.scrollTo(0, 0);
+  try { await VIEWS[key](); if (keepScroll === true) window.scrollTo(0, y); } catch (e) { if (keepScroll !== true) fail(e, route); }
 }
-window.addEventListener('hashchange', route);
+window.addEventListener('hashchange', () => route());
 route();
+
+/* com o site aberto, confere a cada 5 min (e ao voltar para o app) se saiu placar novo */
+async function refresh() {
+  let changed = false;
+  for (const name of Object.keys(cache)) {
+    try {
+      const r = await fetch(`data/${name}.json?t=${Date.now()}`, { cache: 'no-store' });
+      if (!r.ok) continue;
+      const d = await r.json();
+      if (d.updatedAt !== cache[name].updatedAt) { cache[name] = d; changed = true; }
+    } catch { /* sem internet: fica com o que tem */ }
+  }
+  if (changed) route(true);
+}
+setInterval(refresh, 5 * 60e3);
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') refresh(); });
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
