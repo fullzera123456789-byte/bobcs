@@ -1,7 +1,7 @@
 {
  "source": "Liquipedia",
  "sourceUrl": "https://liquipedia.net/counterstrike/FURIA/Matches",
- "updatedAt": "2026-12-11T01:00:00Z",
+ "updatedAt": "2026-12-13T23:37:22Z",
  "team": {
   "name": "FURIA",
   "logo": "assets/teams/furia.webp",
@@ -13,6 +13,1344 @@
    "yuurih"
   ]
  },
- "events": [],
- "matches": []
+ "events": [
+  {
+   "name": "BLAST/Bounty/2026/Season 1/Qualifier",
+   "start": "2026-01-16",
+   "end": "2026-01-18",
+   "placement": null,
+   "status": "live",
+   "record": "0V · 0D"
+  },
+  {
+   "name": "BLAST/Bounty/2026/Season 1",
+   "start": "2026-01-22",
+   "end": "2026-01-24",
+   "placement": null,
+   "status": "live",
+   "record": "0V · 0D"
+  },
+  {
+   "name": "Intel Extreme Masters/2026/Kraków",
+   "start": "2026-01-31",
+   "end": "2026-02-08",
+   "placement": null,
+   "status": "live",
+   "record": "0V · 0D"
+  },
+  {
+   "name": "PGL/2026/Cluj-Napoca",
+   "start": "2026-02-14",
+   "end": "2026-02-20",
+   "placement": null,
+   "status": "live",
+   "record": "0V · 0D"
+  },
+  {
+   "name": "ESL/Pro League/Season 23/Online Stage/Stage 2",
+   "start": "2026-03-06",
+   "end": "2026-03-10",
+   "placement": null,
+   "status": "live",
+   "record": "0V · 0D"
+  },
+  {
+   "name": "BLAST/Open/2026/Rotterdam",
+   "start": "2026-03-18",
+   "end": "2026-03-23",
+   "placement": null,
+   "status": "live",
+   "record": "0V · 0D"
+  },
+  {
+   "name": "Intel Extreme Masters/2026/Rio",
+   "start": "2026-04-13",
+   "end": "2026-04-19",
+   "placement": null,
+   "status": "live",
+   "record": "0V · 0D"
+  },
+  {
+   "name": "BLAST/Rivals/2026/Fort Worth",
+   "start": "2026-04-29",
+   "end": "2026-04-30",
+   "placement": null,
+   "status": "live",
+   "record": "0V · 0D"
+  },
+  {
+   "name": "PGL/2026/Astana",
+   "start": "2026-05-09",
+   "end": "2026-05-15",
+   "placement": null,
+   "status": "live",
+   "record": "0V · 0D"
+  },
+  {
+   "name": "Intel Extreme Masters/2026/Cologne/Stage 3",
+   "start": "2026-06-11",
+   "end": "2026-06-13",
+   "placement": null,
+   "status": "live",
+   "record": "0V · 0D"
+  },
+  {
+   "name": "Intel Extreme Masters/2026/Cologne/Playoffs",
+   "start": "2026-06-18",
+   "end": "2026-06-21",
+   "placement": null,
+   "status": "live",
+   "record": "0V · 0D"
+  },
+  {
+   "name": "BLAST/Bounty/2026/Season 2/Qualifier",
+   "start": "2026-07-24",
+   "end": "2026-07-24",
+   "placement": null,
+   "status": "live",
+   "record": "0V · 0D"
+  },
+  {
+   "name": "Esports World Cup/2026",
+   "start": "2026-08-12",
+   "end": "2026-08-23",
+   "placement": null,
+   "status": "live",
+   "record": "0V · 0D"
+  },
+  {
+   "name": "BLAST/Open/2026/Fall",
+   "start": "2026-08-26",
+   "end": "2026-09-04",
+   "placement": null,
+   "status": "live",
+   "record": "0V · 0D"
+  },
+  {
+   "name": "FISSURE/Playground/3",
+   "start": "2026-09-08",
+   "end": "2026-09-11",
+   "placement": null,
+   "status": "live",
+   "record": "0V · 0D"
+  },
+  {
+   "name": "StarLadder/StarSeries/2026/Fall",
+   "start": "2026-09-17",
+   "end": "2026-09-20",
+   "placement": null,
+   "status": "live",
+   "record": "0V · 0D"
+  },
+  {
+   "name": "ESL/Pro League/Season 24",
+   "start": "2026-10-03",
+   "end": "2026-10-09",
+   "placement": null,
+   "status": "live",
+   "record": "0V · 0D"
+  },
+  {
+   "name": "Thunderpick/World Championship/2026",
+   "start": "2026-10-14",
+   "end": "2026-10-18",
+   "placement": null,
+   "status": "live",
+   "record": "0V · 0D"
+  },
+  {
+   "name": "PGL/2026/Masters",
+   "start": "2026-10-24",
+   "end": "2026-10-31",
+   "placement": null,
+   "status": "live",
+   "record": "0V · 0D"
+  },
+  {
+   "name": "Intel Extreme Masters/2026/Beijing",
+   "start": "2026-11-02",
+   "end": "2026-11-06",
+   "placement": null,
+   "status": "live",
+   "record": "0V · 0D"
+  },
+  {
+   "name": "BLAST/Rivals/2026/Fall",
+   "start": "2026-11-11",
+   "end": "2026-11-15",
+   "placement": null,
+   "status": "live",
+   "record": "0V · 0D"
+  },
+  {
+   "name": "PGL/2026/Singapore/Stage 3",
+   "start": "2026-12-02",
+   "end": "2026-12-03",
+   "placement": null,
+   "status": "live",
+   "record": "0V · 0D"
+  },
+  {
+   "name": "PGL Major Singapore 2026",
+   "start": "2026-12-04",
+   "end": "2026-12-13",
+   "placement": null,
+   "status": "done",
+   "record": "4V · 0D"
+  }
+ ],
+ "matches": [
+  {
+   "time": "2026-01-16T17:00:00Z",
+   "format": "",
+   "stage": "",
+   "event": "BLAST/Bounty/2026/Season 1/Qualifier",
+   "opponent": {
+    "name": "9INE",
+    "short": "9INE",
+    "logo": "assets/teams/9ine.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-01-18T18:05:00Z",
+   "format": "",
+   "stage": "",
+   "event": "BLAST/Bounty/2026/Season 1/Qualifier",
+   "opponent": {
+    "name": "FUT Esports",
+    "short": "FUT Esports",
+    "logo": "assets/teams/fut-esports.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-01-22T18:05:00Z",
+   "format": "",
+   "stage": "",
+   "event": "BLAST/Bounty/2026/Season 1",
+   "opponent": {
+    "name": "HEROIC",
+    "short": "HEROIC",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "time": "2026-01-24T18:30:00Z",
+   "format": "",
+   "stage": "",
+   "event": "BLAST/Bounty/2026/Season 1",
+   "opponent": {
+    "name": "PARIVISION",
+    "short": "PARIVISION",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "time": "2026-01-31T15:30:00Z",
+   "format": "",
+   "stage": "",
+   "event": "Intel Extreme Masters/2026/Kraków",
+   "opponent": {
+    "name": "FUT Esports",
+    "short": "FUT Esports",
+    "logo": "assets/teams/fut-esports.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-02-01T16:15:00Z",
+   "format": "",
+   "stage": "",
+   "event": "Intel Extreme Masters/2026/Kraków",
+   "opponent": {
+    "name": "The MongolZ",
+    "short": "The MongolZ",
+    "logo": "assets/teams/the-mongolz.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-02-02T18:15:00Z",
+   "format": "",
+   "stage": "",
+   "event": "Intel Extreme Masters/2026/Kraków",
+   "opponent": {
+    "name": "Natus Vincere",
+    "short": "Natus Vincere",
+    "logo": "assets/teams/natus-vincere.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-02-03T15:30:00Z",
+   "format": "",
+   "stage": "",
+   "event": "Intel Extreme Masters/2026/Kraków",
+   "opponent": {
+    "name": "Astralis",
+    "short": "Astralis",
+    "logo": "assets/teams/astralis.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-02-06T14:45:00Z",
+   "format": "",
+   "stage": "",
+   "event": "Intel Extreme Masters/2026/Kraków",
+   "opponent": {
+    "name": "Aurora Gaming",
+    "short": "Aurora Gaming",
+    "logo": "assets/teams/aurora-gaming.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-02-07T14:45:00Z",
+   "format": "",
+   "stage": "",
+   "event": "Intel Extreme Masters/2026/Kraków",
+   "opponent": {
+    "name": "Team Spirit",
+    "short": "Team Spirit",
+    "logo": "assets/teams/team-spirit.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-02-08T16:00:00Z",
+   "format": "",
+   "stage": "",
+   "event": "Intel Extreme Masters/2026/Kraków",
+   "opponent": {
+    "name": "Team Vitality",
+    "short": "Team Vitality",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "time": "2026-02-14T18:30:00Z",
+   "format": "",
+   "stage": "",
+   "event": "PGL/2026/Cluj-Napoca",
+   "opponent": {
+    "name": "B8",
+    "short": "B8",
+    "logo": "assets/teams/b8.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-02-15T13:55:00Z",
+   "format": "",
+   "stage": "",
+   "event": "PGL/2026/Cluj-Napoca",
+   "opponent": {
+    "name": "FUT Esports",
+    "short": "FUT Esports",
+    "logo": "assets/teams/fut-esports.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-02-16T17:10:00Z",
+   "format": "",
+   "stage": "",
+   "event": "PGL/2026/Cluj-Napoca",
+   "opponent": {
+    "name": "Team Falcons",
+    "short": "Team Falcons",
+    "logo": "assets/teams/team-falcons.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-02-17T15:25:00Z",
+   "format": "",
+   "stage": "",
+   "event": "PGL/2026/Cluj-Napoca",
+   "opponent": {
+    "name": "PARIVISION",
+    "short": "PARIVISION",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "time": "2026-02-20T18:50:00Z",
+   "format": "",
+   "stage": "",
+   "event": "PGL/2026/Cluj-Napoca",
+   "opponent": {
+    "name": "The MongolZ",
+    "short": "The MongolZ",
+    "logo": "assets/teams/the-mongolz.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-03-06T21:05:00Z",
+   "format": "",
+   "stage": "",
+   "event": "ESL/Pro League/Season 23/Online Stage/Stage 2",
+   "opponent": {
+    "name": "B8",
+    "short": "B8",
+    "logo": "assets/teams/b8.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-03-07T19:05:00Z",
+   "format": "",
+   "stage": "",
+   "event": "ESL/Pro League/Season 23/Online Stage/Stage 2",
+   "opponent": {
+    "name": "3DMAX",
+    "short": "3DMAX",
+    "logo": "assets/teams/3dmax.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-03-08T18:00:00Z",
+   "format": "",
+   "stage": "",
+   "event": "ESL/Pro League/Season 23/Online Stage/Stage 2",
+   "opponent": {
+    "name": "HEROIC",
+    "short": "HEROIC",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "time": "2026-03-09T17:30:00Z",
+   "format": "",
+   "stage": "",
+   "event": "ESL/Pro League/Season 23/Online Stage/Stage 2",
+   "opponent": {
+    "name": "PaiN Gaming",
+    "short": "PaiN Gaming",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "time": "2026-03-10T19:00:00Z",
+   "format": "",
+   "stage": "",
+   "event": "ESL/Pro League/Season 23/Online Stage/Stage 2",
+   "opponent": {
+    "name": "Astralis",
+    "short": "Astralis",
+    "logo": "assets/teams/astralis.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-03-18T21:50:00Z",
+   "format": "",
+   "stage": "",
+   "event": "BLAST/Open/2026/Rotterdam",
+   "opponent": {
+    "name": "TYLOO",
+    "short": "TYLOO",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "time": "2026-03-20T21:00:00Z",
+   "format": "",
+   "stage": "",
+   "event": "BLAST/Open/2026/Rotterdam",
+   "opponent": {
+    "name": "Aurora Gaming",
+    "short": "Aurora Gaming",
+    "logo": "assets/teams/aurora-gaming.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-03-22T14:25:00Z",
+   "format": "",
+   "stage": "",
+   "event": "BLAST/Open/2026/Rotterdam",
+   "opponent": {
+    "name": "NRG",
+    "short": "NRG",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "time": "2026-03-23T13:30:00Z",
+   "format": "",
+   "stage": "",
+   "event": "BLAST/Open/2026/Rotterdam",
+   "opponent": {
+    "name": "Team Falcons",
+    "short": "Team Falcons",
+    "logo": "assets/teams/team-falcons.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-04-13T20:45:00Z",
+   "format": "",
+   "stage": "",
+   "event": "Intel Extreme Masters/2026/Rio",
+   "opponent": {
+    "name": "Passion UA",
+    "short": "Passion UA",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "time": "2026-04-14T18:25:00Z",
+   "format": "",
+   "stage": "",
+   "event": "Intel Extreme Masters/2026/Rio",
+   "opponent": {
+    "name": "Natus Vincere",
+    "short": "Natus Vincere",
+    "logo": "assets/teams/natus-vincere.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-04-15T21:25:00Z",
+   "format": "",
+   "stage": "",
+   "event": "Intel Extreme Masters/2026/Rio",
+   "opponent": {
+    "name": "MOUZ",
+    "short": "MOUZ",
+    "logo": "assets/teams/mouz.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-04-18T18:15:00Z",
+   "format": "",
+   "stage": "",
+   "event": "Intel Extreme Masters/2026/Rio",
+   "opponent": {
+    "name": "Team Vitality",
+    "short": "Team Vitality",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "time": "2026-04-19T13:30:00Z",
+   "format": "",
+   "stage": "",
+   "event": "Intel Extreme Masters/2026/Rio",
+   "opponent": {
+    "name": "Team Falcons",
+    "short": "Team Falcons",
+    "logo": "assets/teams/team-falcons.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-04-29T22:35:00Z",
+   "format": "",
+   "stage": "",
+   "event": "BLAST/Rivals/2026/Fort Worth",
+   "opponent": {
+    "name": "GamerLegion",
+    "short": "GamerLegion",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "time": "2026-04-30T20:20:00Z",
+   "format": "",
+   "stage": "",
+   "event": "BLAST/Rivals/2026/Fort Worth",
+   "opponent": {
+    "name": "FaZe Clan",
+    "short": "FaZe Clan",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "time": "2026-05-09T12:30:00Z",
+   "format": "",
+   "stage": "",
+   "event": "PGL/2026/Astana",
+   "opponent": {
+    "name": "Monte",
+    "short": "Monte",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "time": "2026-05-10T11:20:00Z",
+   "format": "",
+   "stage": "",
+   "event": "PGL/2026/Astana",
+   "opponent": {
+    "name": "HEROIC",
+    "short": "HEROIC",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "time": "2026-05-11T13:10:00Z",
+   "format": "",
+   "stage": "",
+   "event": "PGL/2026/Astana",
+   "opponent": {
+    "name": "Team Spirit",
+    "short": "Team Spirit",
+    "logo": "assets/teams/team-spirit.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-05-12T11:25:00Z",
+   "format": "",
+   "stage": "",
+   "event": "PGL/2026/Astana",
+   "opponent": {
+    "name": "Gentle Mates",
+    "short": "Gentle Mates",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "time": "2026-05-15T15:40:00Z",
+   "format": "",
+   "stage": "",
+   "event": "PGL/2026/Astana",
+   "opponent": {
+    "name": "Team Falcons",
+    "short": "Team Falcons",
+    "logo": "assets/teams/team-falcons.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-06-11T14:10:00Z",
+   "format": "",
+   "stage": "",
+   "event": "Intel Extreme Masters/2026/Cologne/Stage 3",
+   "opponent": {
+    "name": "B8",
+    "short": "B8",
+    "logo": "assets/teams/b8.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-06-12T09:00:00Z",
+   "format": "",
+   "stage": "",
+   "event": "Intel Extreme Masters/2026/Cologne/Stage 3",
+   "opponent": {
+    "name": "MOUZ",
+    "short": "MOUZ",
+    "logo": "assets/teams/mouz.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-06-13T17:40:00Z",
+   "format": "",
+   "stage": "",
+   "event": "Intel Extreme Masters/2026/Cologne/Stage 3",
+   "opponent": {
+    "name": "BetBoom Team",
+    "short": "BetBoom Team",
+    "logo": "assets/teams/betboom-team.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-06-18T17:00:00Z",
+   "format": "",
+   "stage": "",
+   "event": "Intel Extreme Masters/2026/Cologne/Playoffs",
+   "opponent": {
+    "name": "9z Team",
+    "short": "9z Team",
+    "logo": "assets/teams/9z-team.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-06-20T13:45:00Z",
+   "format": "",
+   "stage": "",
+   "event": "Intel Extreme Masters/2026/Cologne/Playoffs",
+   "opponent": {
+    "name": "Aurora Gaming",
+    "short": "Aurora Gaming",
+    "logo": "assets/teams/aurora-gaming.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-06-21T15:00:00Z",
+   "format": "",
+   "stage": "",
+   "event": "Intel Extreme Masters/2026/Cologne/Playoffs",
+   "opponent": {
+    "name": "Team Falcons",
+    "short": "Team Falcons",
+    "logo": "assets/teams/team-falcons.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-07-24T18:00:00Z",
+   "format": "",
+   "stage": "",
+   "event": "BLAST/Bounty/2026/Season 2/Qualifier",
+   "opponent": {
+    "name": "DENDELE CS",
+    "short": "DENDELE CS",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "time": "2026-08-12T17:55:00Z",
+   "format": "",
+   "stage": "",
+   "event": "Esports World Cup/2026",
+   "opponent": {
+    "name": "Wildcard",
+    "short": "Wildcard",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "time": "2026-08-15T14:20:00Z",
+   "format": "",
+   "stage": "",
+   "event": "Esports World Cup/2026",
+   "opponent": {
+    "name": "9z Team",
+    "short": "9z Team",
+    "logo": "assets/teams/9z-team.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-08-19T17:40:00Z",
+   "format": "",
+   "stage": "",
+   "event": "Esports World Cup/2026",
+   "opponent": {
+    "name": "Aurora Gaming",
+    "short": "Aurora Gaming",
+    "logo": "assets/teams/aurora-gaming.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-08-20T16:20:00Z",
+   "format": "",
+   "stage": "",
+   "event": "Esports World Cup/2026",
+   "opponent": {
+    "name": "G2 Esports",
+    "short": "G2 Esports",
+    "logo": "assets/teams/g2-esports.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-08-22T14:00:00Z",
+   "format": "",
+   "stage": "",
+   "event": "Esports World Cup/2026",
+   "opponent": {
+    "name": "FUT Esports",
+    "short": "FUT Esports",
+    "logo": "assets/teams/fut-esports.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-08-23T08:00:00Z",
+   "format": "",
+   "stage": "",
+   "event": "Esports World Cup/2026",
+   "opponent": {
+    "name": "Legacy",
+    "short": "Legacy",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "time": "2026-08-26T17:55:00Z",
+   "format": "",
+   "stage": "",
+   "event": "BLAST/Open/2026/Fall",
+   "opponent": {
+    "name": "PaiN Gaming",
+    "short": "PaiN Gaming",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "time": "2026-08-28T17:10:00Z",
+   "format": "",
+   "stage": "",
+   "event": "BLAST/Open/2026/Fall",
+   "opponent": {
+    "name": "M80",
+    "short": "M80",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "time": "2026-08-31T09:00:00Z",
+   "format": "",
+   "stage": "",
+   "event": "BLAST/Open/2026/Fall",
+   "opponent": {
+    "name": "Team Spirit",
+    "short": "Team Spirit",
+    "logo": "assets/teams/team-spirit.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-09-04T16:50:00Z",
+   "format": "",
+   "stage": "",
+   "event": "BLAST/Open/2026/Fall",
+   "opponent": {
+    "name": "Team Vitality",
+    "short": "Team Vitality",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "time": "2026-09-08T11:50:00Z",
+   "format": "",
+   "stage": "",
+   "event": "FISSURE/Playground/3",
+   "opponent": {
+    "name": "GamerLegion",
+    "short": "GamerLegion",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "time": "2026-09-09T12:55:00Z",
+   "format": "",
+   "stage": "",
+   "event": "FISSURE/Playground/3",
+   "opponent": {
+    "name": "PARIVISION",
+    "short": "PARIVISION",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "time": "2026-09-10T09:10:00Z",
+   "format": "",
+   "stage": "",
+   "event": "FISSURE/Playground/3",
+   "opponent": {
+    "name": "Legacy",
+    "short": "Legacy",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "time": "2026-09-11T09:15:00Z",
+   "format": "",
+   "stage": "",
+   "event": "FISSURE/Playground/3",
+   "opponent": {
+    "name": "G2 Esports",
+    "short": "G2 Esports",
+    "logo": "assets/teams/g2-esports.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-09-17T17:10:00Z",
+   "format": "",
+   "stage": "",
+   "event": "StarLadder/StarSeries/2026/Fall",
+   "opponent": {
+    "name": "MIBR",
+    "short": "MIBR",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "time": "2026-09-18T18:35:00Z",
+   "format": "",
+   "stage": "",
+   "event": "StarLadder/StarSeries/2026/Fall",
+   "opponent": {
+    "name": "Team Vitality",
+    "short": "Team Vitality",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "time": "2026-09-19T12:00:00Z",
+   "format": "",
+   "stage": "",
+   "event": "StarLadder/StarSeries/2026/Fall",
+   "opponent": {
+    "name": "MOUZ",
+    "short": "MOUZ",
+    "logo": "assets/teams/mouz.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-09-19T18:30:00Z",
+   "format": "",
+   "stage": "",
+   "event": "StarLadder/StarSeries/2026/Fall",
+   "opponent": {
+    "name": "MIBR",
+    "short": "MIBR",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "time": "2026-09-20T12:00:00Z",
+   "format": "",
+   "stage": "",
+   "event": "StarLadder/StarSeries/2026/Fall",
+   "opponent": {
+    "name": "Team Vitality",
+    "short": "Team Vitality",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "time": "2026-10-03T17:25:00Z",
+   "format": "",
+   "stage": "",
+   "event": "ESL/Pro League/Season 24",
+   "opponent": {
+    "name": "BetBoom Team",
+    "short": "BetBoom Team",
+    "logo": "assets/teams/betboom-team.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-10-04T14:25:00Z",
+   "format": "",
+   "stage": "",
+   "event": "ESL/Pro League/Season 24",
+   "opponent": {
+    "name": "MOUZ",
+    "short": "MOUZ",
+    "logo": "assets/teams/mouz.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-10-05T09:00:00Z",
+   "format": "",
+   "stage": "",
+   "event": "ESL/Pro League/Season 24",
+   "opponent": {
+    "name": "PARIVISION",
+    "short": "PARIVISION",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "time": "2026-10-06T15:40:00Z",
+   "format": "",
+   "stage": "",
+   "event": "ESL/Pro League/Season 24",
+   "opponent": {
+    "name": "Aurora Gaming",
+    "short": "Aurora Gaming",
+    "logo": "assets/teams/aurora-gaming.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-10-07T12:00:00Z",
+   "format": "",
+   "stage": "",
+   "event": "ESL/Pro League/Season 24",
+   "opponent": {
+    "name": "9z Team",
+    "short": "9z Team",
+    "logo": "assets/teams/9z-team.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-10-09T14:15:00Z",
+   "format": "",
+   "stage": "",
+   "event": "ESL/Pro League/Season 24",
+   "opponent": {
+    "name": "MOUZ",
+    "short": "MOUZ",
+    "logo": "assets/teams/mouz.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-10-14T19:00:00Z",
+   "format": "",
+   "stage": "",
+   "event": "Thunderpick/World Championship/2026",
+   "opponent": {
+    "name": "BetBoom Team",
+    "short": "BetBoom Team",
+    "logo": "assets/teams/betboom-team.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-10-15T18:50:00Z",
+   "format": "",
+   "stage": "",
+   "event": "Thunderpick/World Championship/2026",
+   "opponent": {
+    "name": "Legacy",
+    "short": "Legacy",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "time": "2026-10-17T14:00:00Z",
+   "format": "",
+   "stage": "",
+   "event": "Thunderpick/World Championship/2026",
+   "opponent": {
+    "name": "Aurora Gaming",
+    "short": "Aurora Gaming",
+    "logo": "assets/teams/aurora-gaming.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-10-18T15:55:00Z",
+   "format": "",
+   "stage": "",
+   "event": "Thunderpick/World Championship/2026",
+   "opponent": {
+    "name": "BetBoom Team",
+    "short": "BetBoom Team",
+    "logo": "assets/teams/betboom-team.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-10-24T16:10:00Z",
+   "format": "",
+   "stage": "",
+   "event": "PGL/2026/Masters",
+   "opponent": {
+    "name": "DENDELE CS",
+    "short": "DENDELE CS",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "time": "2026-10-25T15:45:00Z",
+   "format": "",
+   "stage": "",
+   "event": "PGL/2026/Masters",
+   "opponent": {
+    "name": "Natus Vincere",
+    "short": "Natus Vincere",
+    "logo": "assets/teams/natus-vincere.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-10-26T13:40:00Z",
+   "format": "",
+   "stage": "",
+   "event": "PGL/2026/Masters",
+   "opponent": {
+    "name": "Team Spirit",
+    "short": "Team Spirit",
+    "logo": "assets/teams/team-spirit.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-10-27T16:15:00Z",
+   "format": "",
+   "stage": "",
+   "event": "PGL/2026/Masters",
+   "opponent": {
+    "name": "TYLOO",
+    "short": "TYLOO",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "time": "2026-10-28T13:40:00Z",
+   "format": "",
+   "stage": "",
+   "event": "PGL/2026/Masters",
+   "opponent": {
+    "name": "Team Liquid",
+    "short": "Team Liquid",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "time": "2026-10-29T15:20:00Z",
+   "format": "",
+   "stage": "",
+   "event": "PGL/2026/Masters",
+   "opponent": {
+    "name": "BetBoom Team",
+    "short": "BetBoom Team",
+    "logo": "assets/teams/betboom-team.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-10-30T15:00:00Z",
+   "format": "",
+   "stage": "",
+   "event": "PGL/2026/Masters",
+   "opponent": {
+    "name": "MOUZ",
+    "short": "MOUZ",
+    "logo": "assets/teams/mouz.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-10-31T11:00:00Z",
+   "format": "",
+   "stage": "",
+   "event": "PGL/2026/Masters",
+   "opponent": {
+    "name": "Nemiga Gaming",
+    "short": "Nemiga Gaming",
+    "logo": "assets/teams/nemiga-gaming.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-11-02T08:50:00Z",
+   "format": "",
+   "stage": "",
+   "event": "Intel Extreme Masters/2026/Beijing",
+   "opponent": {
+    "name": "FaZe Clan",
+    "short": "FaZe Clan",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "time": "2026-11-03T10:15:00Z",
+   "format": "",
+   "stage": "",
+   "event": "Intel Extreme Masters/2026/Beijing",
+   "opponent": {
+    "name": "Natus Vincere",
+    "short": "Natus Vincere",
+    "logo": "assets/teams/natus-vincere.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-11-04T09:30:00Z",
+   "format": "",
+   "stage": "",
+   "event": "Intel Extreme Masters/2026/Beijing",
+   "opponent": {
+    "name": "The MongolZ",
+    "short": "The MongolZ",
+    "logo": "assets/teams/the-mongolz.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-11-06T11:00:00Z",
+   "format": "",
+   "stage": "",
+   "event": "Intel Extreme Masters/2026/Beijing",
+   "opponent": {
+    "name": "BetBoom Team",
+    "short": "BetBoom Team",
+    "logo": "assets/teams/betboom-team.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-11-11T02:00:00Z",
+   "format": "",
+   "stage": "",
+   "event": "BLAST/Rivals/2026/Fall",
+   "opponent": {
+    "name": "Legacy",
+    "short": "Legacy",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "time": "2026-11-12T04:00:00Z",
+   "format": "",
+   "stage": "",
+   "event": "BLAST/Rivals/2026/Fall",
+   "opponent": {
+    "name": "Team Vitality",
+    "short": "Team Vitality",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "time": "2026-11-14T10:35:00Z",
+   "format": "",
+   "stage": "",
+   "event": "BLAST/Rivals/2026/Fall",
+   "opponent": {
+    "name": "Team Falcons",
+    "short": "Team Falcons",
+    "logo": "assets/teams/team-falcons.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-11-15T08:00:00Z",
+   "format": "",
+   "stage": "",
+   "event": "BLAST/Rivals/2026/Fall",
+   "opponent": {
+    "name": "Team Spirit",
+    "short": "Team Spirit",
+    "logo": "assets/teams/team-spirit.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-12-02T13:00:00Z",
+   "format": "",
+   "stage": "",
+   "event": "PGL/2026/Singapore/Stage 3",
+   "opponent": {
+    "name": "Ninjas in Pyjamas",
+    "short": "Ninjas in Pyjamas",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "time": "2026-12-03T11:25:00Z",
+   "format": "",
+   "stage": "",
+   "event": "PGL/2026/Singapore/Stage 3",
+   "opponent": {
+    "name": "Natus Vincere",
+    "short": "Natus Vincere",
+    "logo": "assets/teams/natus-vincere.webp"
+   },
+   "score": null
+  },
+  {
+   "time": "2026-12-04T14:20:00Z",
+   "format": "Bo3",
+   "stage": "Round 3",
+   "event": "PGL Major Singapore 2026",
+   "opponent": {
+    "name": "The One",
+    "short": "The One",
+    "logo": null
+   },
+   "score": [
+    "2",
+    "0"
+   ]
+  },
+  {
+   "time": "2026-12-11T12:40:00Z",
+   "format": "Bo3",
+   "stage": "",
+   "event": "PGL Major Singapore 2026",
+   "opponent": {
+    "name": "Team Spirit",
+    "short": "Spirit",
+    "logo": "assets/teams/team-spirit.webp"
+   },
+   "score": [
+    "2",
+    "1"
+   ]
+  },
+  {
+   "time": "2026-12-12T12:00:00Z",
+   "format": "Bo3",
+   "stage": "",
+   "event": "PGL Major Singapore 2026",
+   "opponent": {
+    "name": "The One",
+    "short": "The One",
+    "logo": null
+   },
+   "score": [
+    "2",
+    "0"
+   ]
+  },
+  {
+   "time": "2026-12-13T10:45:00Z",
+   "format": "Bo5",
+   "stage": "",
+   "event": "PGL Major Singapore 2026",
+   "opponent": {
+    "name": "Natus Vincere",
+    "short": "NAVI",
+    "logo": "assets/teams/natus-vincere.webp"
+   },
+   "score": [
+    "3",
+    "1"
+   ]
+  }
+ ]
 }

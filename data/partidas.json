@@ -1,7 +1,7 @@
 {
  "source": "Liquipedia",
  "sourceUrl": "https://liquipedia.net/counterstrike/Liquipedia:Matches",
- "updatedAt": "2026-12-11T01:07:22Z",
+ "updatedAt": "2026-12-13T23:36:50Z",
  "matches": [
   {
    "id": "1796385600-big-nexus-gaming",
@@ -12,7 +12,7 @@
    "a": {
     "name": "BIG",
     "short": "BIG",
-    "logo": null
+    "logo": "assets/teams/big.webp"
    },
    "b": {
     "name": "Nexus Gaming",
@@ -38,7 +38,7 @@
    "b": {
     "name": "100 Thieves",
     "short": "100T",
-    "logo": null
+    "logo": "assets/teams/100-thieves.webp"
    },
    "score": [
     "2",
@@ -117,7 +117,7 @@
    "a": {
     "name": "B8",
     "short": "B8",
-    "logo": null
+    "logo": "assets/teams/b8.webp"
    },
    "b": {
     "name": "Betclic Apogee Esports",
@@ -169,27 +169,6 @@
    "score": [
     "2",
     "0"
-   ]
-  },
-  {
-   "id": "1796421600-pain-gaming-galorys",
-   "time": "2026-12-04T22:00:00Z",
-   "format": "Bo3",
-   "stage": "",
-   "event": "ECL Season 52: SA Cup #4",
-   "a": {
-    "name": "PaiN Gaming",
-    "short": "paiN",
-    "logo": null
-   },
-   "b": {
-    "name": "Galorys",
-    "short": "Galorys",
-    "logo": null
-   },
-   "score": [
-    "2",
-    "1"
    ]
   },
   {
@@ -269,7 +248,7 @@
    "b": {
     "name": "BB Team",
     "short": "BB",
-    "logo": null
+    "logo": "assets/teams/bb-team.webp"
    },
    "score": [
     "2",
@@ -311,7 +290,7 @@
    "b": {
     "name": "BIG",
     "short": "BIG",
-    "logo": null
+    "logo": "assets/teams/big.webp"
    },
    "score": [
     "0",
@@ -353,7 +332,7 @@
    "b": {
     "name": "B8",
     "short": "B8",
-    "logo": null
+    "logo": "assets/teams/b8.webp"
    },
    "score": [
     "2",
@@ -390,7 +369,7 @@
    "a": {
     "name": "BIG",
     "short": "BIG",
-    "logo": null
+    "logo": "assets/teams/big.webp"
    },
    "b": {
     "name": "SAW",
@@ -621,7 +600,7 @@
    "a": {
     "name": "Alliance",
     "short": "Alliance",
-    "logo": null
+    "logo": "assets/teams/alliance.webp"
    },
    "b": {
     "name": "Lazer Cats",
@@ -710,7 +689,7 @@
    "b": {
     "name": "Alliance",
     "short": "Alliance",
-    "logo": null
+    "logo": "assets/teams/alliance.webp"
    },
    "score": [
     "2",
@@ -731,7 +710,7 @@
    "b": {
     "name": "Alka Esports",
     "short": "Alka",
-    "logo": null
+    "logo": "assets/teams/alka-esports.webp"
    },
    "score": [
     "2",
@@ -794,7 +773,7 @@
    "b": {
     "name": "Avengers (Chinese team)",
     "short": "Avengers",
-    "logo": null
+    "logo": "assets/teams/avengers-chinese-team.webp"
    },
    "score": [
     "2",
@@ -878,7 +857,7 @@
    "b": {
     "name": "BARCA esports",
     "short": "BARCA",
-    "logo": null
+    "logo": "assets/teams/barca-esports.webp"
    },
    "score": [
     "2",
@@ -941,7 +920,7 @@
    "b": {
     "name": "33",
     "short": "33",
-    "logo": null
+    "logo": "assets/teams/33.webp"
    },
    "score": [
     "2",
@@ -1046,7 +1025,7 @@
    "b": {
     "name": "Avengers (Chinese team)",
     "short": "Avengers",
-    "logo": null
+    "logo": "assets/teams/avengers-chinese-team.webp"
    },
    "score": [
     "0",
@@ -1071,7 +1050,7 @@
    },
    "score": [
     "1",
-    "0"
+    "2"
    ]
   },
   {
@@ -1090,11 +1069,14 @@
     "short": "Vitality",
     "logo": null
    },
-   "score": null
+   "score": [
+    "2",
+    "0"
+   ]
   },
   {
-   "id": "1796990400-furia-team-spirit",
-   "time": "2026-12-11T12:00:00Z",
+   "id": "1796992800-furia-team-spirit",
+   "time": "2026-12-11T12:40:00Z",
    "format": "Bo3",
    "stage": "",
    "event": "PGL Major Singapore 2026",
@@ -1108,7 +1090,10 @@
     "short": "Spirit",
     "logo": "assets/teams/team-spirit.webp"
    },
-   "score": null
+   "score": [
+    "2",
+    "1"
+   ]
   },
   {
    "id": "1797066000-g2-esports-natus-vincere",
@@ -1126,7 +1111,10 @@
     "short": "NAVI",
     "logo": "assets/teams/natus-vincere.webp"
    },
-   "score": null
+   "score": [
+    "0",
+    "2"
+   ]
   },
   {
    "id": "1797066000-team-spirit-academy-green-natus-vincere-junior",
@@ -1144,58 +1132,160 @@
     "short": "NAVI Jr.",
     "logo": null
    },
-   "score": null
+   "score": [
+    "0",
+    "2"
+   ]
   },
   {
-   "id": "1797076800-a-definir-a-definir",
+   "id": "1797076800-furia-the-one",
    "time": "2026-12-12T12:00:00Z",
    "format": "Bo3",
    "stage": "",
    "event": "PGL Major Singapore 2026",
    "a": {
-    "name": "A definir",
-    "short": "A definir",
-    "logo": null
+    "name": "FURIA",
+    "short": "FURIA",
+    "logo": "assets/teams/furia.webp"
    },
    "b": {
-    "name": "A definir",
-    "short": "A definir",
+    "name": "The One",
+    "short": "The One",
     "logo": null
    },
-   "score": null
+   "score": [
+    "2",
+    "0"
+   ]
   },
   {
-   "id": "1797143400-a-definir-a-definir",
+   "id": "1797143400-the-one-g2-esports",
    "time": "2026-12-13T06:30:00Z",
    "format": "Bo3",
    "stage": "",
    "event": "PGL Major Singapore 2026",
    "a": {
-    "name": "A definir",
-    "short": "A definir",
+    "name": "The One",
+    "short": "The One",
     "logo": null
    },
    "b": {
-    "name": "A definir",
-    "short": "A definir",
+    "name": "G2 Esports",
+    "short": "G2",
+    "logo": "assets/teams/g2-esports.webp"
+   },
+   "score": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "id": "1797158700-furia-natus-vincere",
+   "time": "2026-12-13T10:45:00Z",
+   "format": "Bo5",
+   "stage": "",
+   "event": "PGL Major Singapore 2026",
+   "a": {
+    "name": "FURIA",
+    "short": "FURIA",
+    "logo": "assets/teams/furia.webp"
+   },
+   "b": {
+    "name": "Natus Vincere",
+    "short": "NAVI",
+    "logo": "assets/teams/natus-vincere.webp"
+   },
+   "score": [
+    "3",
+    "1"
+   ]
+  },
+  {
+   "id": "1797247800-prestige-esport-natus-vincere-junior",
+   "time": "2026-12-14T11:30:00Z",
+   "format": "Bo3",
+   "stage": "Group D",
+   "event": "EU Pro League Series 11",
+   "a": {
+    "name": "Prestige Esport",
+    "short": "Prestige",
+    "logo": null
+   },
+   "b": {
+    "name": "Natus Vincere Junior",
+    "short": "NAVI Jr.",
     "logo": null
    },
    "score": null
   },
   {
-   "id": "1797156000-a-definir-a-definir",
-   "time": "2026-12-13T10:00:00Z",
-   "format": "Bo5",
+   "id": "1797256800-fnatic-velqor",
+   "time": "2026-12-14T14:00:00Z",
+   "format": "Bo3",
    "stage": "",
-   "event": "PGL Major Singapore 2026",
+   "event": "ECL Season 52: Europe",
    "a": {
-    "name": "A definir",
-    "short": "A definir",
+    "name": "Fnatic",
+    "short": "Fnatic",
     "logo": null
    },
    "b": {
-    "name": "A definir",
-    "short": "A definir",
+    "name": "VELQOR",
+    "short": "VELQOR",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "id": "1797256800-team-nemesis-s-kerorg",
+   "time": "2026-12-14T14:00:00Z",
+   "format": "Bo3",
+   "stage": "",
+   "event": "ECL Season 52: Europe",
+   "a": {
+    "name": "Team Nemesis",
+    "short": "Nemesis",
+    "logo": null
+   },
+   "b": {
+    "name": "Sökerorg",
+    "short": "Sökerorg",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "id": "1797256800-young-tigeres-magic",
+   "time": "2026-12-14T14:00:00Z",
+   "format": "Bo3",
+   "stage": "",
+   "event": "ECL Season 52: Europe",
+   "a": {
+    "name": "Young TigeRES",
+    "short": "Y.TigeRES",
+    "logo": null
+   },
+   "b": {
+    "name": "Magic",
+    "short": "magic",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "id": "1797328800-marknlarry-tyloo",
+   "time": "2026-12-15T10:00:00Z",
+   "format": "Bo3",
+   "stage": "",
+   "event": "ECL Season 52: Asia-Pacific",
+   "a": {
+    "name": "MARKnLARRY",
+    "short": "MnL",
+    "logo": null
+   },
+   "b": {
+    "name": "TYLOO",
+    "short": "TYLOO",
     "logo": null
    },
    "score": null
@@ -1209,11 +1299,83 @@
    "a": {
     "name": "Alliance",
     "short": "Alliance",
-    "logo": null
+    "logo": "assets/teams/alliance.webp"
    },
    "b": {
     "name": "Coinstep United",
     "short": "Coinstep",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "id": "1797415200-lynn-vision-gaming-a-definir",
+   "time": "2026-12-16T10:00:00Z",
+   "format": "Bo3",
+   "stage": "",
+   "event": "ECL Season 52: Asia-Pacific",
+   "a": {
+    "name": "Lynn Vision Gaming",
+    "short": "LVG",
+    "logo": null
+   },
+   "b": {
+    "name": "A definir",
+    "short": "A definir",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "id": "1797422400-hotu-9ine",
+   "time": "2026-12-16T12:00:00Z",
+   "format": "Bo1",
+   "stage": "Group C",
+   "event": "DraculaN Season 8",
+   "a": {
+    "name": "HOTU",
+    "short": "HOTU",
+    "logo": null
+   },
+   "b": {
+    "name": "9INE",
+    "short": "9INE",
+    "logo": "assets/teams/9ine.webp"
+   },
+   "score": null
+  },
+  {
+   "id": "1797422400-heroic-pure",
+   "time": "2026-12-16T12:00:00Z",
+   "format": "Bo1",
+   "stage": "Group B",
+   "event": "DraculaN Season 8",
+   "a": {
+    "name": "HEROIC",
+    "short": "HEROIC",
+    "logo": null
+   },
+   "b": {
+    "name": "PURE",
+    "short": "PURE",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "id": "1797422400-ic-esports-illyrians",
+   "time": "2026-12-16T12:00:00Z",
+   "format": "Bo1",
+   "stage": "Group A",
+   "event": "DraculaN Season 8",
+   "a": {
+    "name": "IC Esports",
+    "short": "IC",
+    "logo": null
+   },
+   "b": {
+    "name": "ILLYRIANS",
+    "short": "ILLYRIANS",
     "logo": null
    },
    "score": null
@@ -1232,6 +1394,114 @@
    "b": {
     "name": "BRB SHOOTERS",
     "short": "BRBS",
+    "logo": "assets/teams/brb-shooters.webp"
+   },
+   "score": null
+  },
+  {
+   "id": "1797435000-eternal-fire-wopa-esport",
+   "time": "2026-12-16T15:30:00Z",
+   "format": "Bo1",
+   "stage": "Group F",
+   "event": "DraculaN Season 8",
+   "a": {
+    "name": "Eternal Fire",
+    "short": "EF",
+    "logo": null
+   },
+   "b": {
+    "name": "WOPA Esport",
+    "short": "WOPA",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "id": "1797435000-b8-hype-tech",
+   "time": "2026-12-16T15:30:00Z",
+   "format": "Bo1",
+   "stage": "Group G",
+   "event": "DraculaN Season 8",
+   "a": {
+    "name": "B8",
+    "short": "B8",
+    "logo": "assets/teams/b8.webp"
+   },
+   "b": {
+    "name": "Hype Tech",
+    "short": "Hype",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "id": "1797458400-dendele-cs-turma-do-pagode",
+   "time": "2026-12-16T22:00:00Z",
+   "format": "Bo3",
+   "stage": "",
+   "event": "ECL Season 52: South America",
+   "a": {
+    "name": "DENDELE CS",
+    "short": "DENDELE",
+    "logo": null
+   },
+   "b": {
+    "name": "Turma do Pagode",
+    "short": "TDP",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "id": "1797505200-m80-a-definir",
+   "time": "2026-12-17T11:00:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "Roman Imperium Cup X",
+   "a": {
+    "name": "M80",
+    "short": "M80",
+    "logo": null
+   },
+   "b": {
+    "name": "A definir",
+    "short": "A definir",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "id": "1797505200-a-definir-saw",
+   "time": "2026-12-17T11:00:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "Roman Imperium Cup X",
+   "a": {
+    "name": "A definir",
+    "short": "A definir",
+    "logo": null
+   },
+   "b": {
+    "name": "SAW",
+    "short": "SAW",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "id": "1797544800-barca-esports-imperial-esports",
+   "time": "2026-12-17T22:00:00Z",
+   "format": "Bo3",
+   "stage": "",
+   "event": "ECL Season 52: South America",
+   "a": {
+    "name": "BARCA esports",
+    "short": "BARCA",
+    "logo": "assets/teams/barca-esports.webp"
+   },
+   "b": {
+    "name": "Imperial Esports",
+    "short": "Imperial",
     "logo": null
    },
    "score": null
