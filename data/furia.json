@@ -1,7 +1,7 @@
 {
  "source": "Liquipedia",
  "sourceUrl": "https://liquipedia.net/counterstrike/FURIA/Matches",
- "updatedAt": "2026-12-13T23:37:22Z",
+ "updatedAt": "2026-12-13T23:39:54Z",
  "team": {
   "name": "FURIA",
   "logo": "assets/teams/furia.webp",
@@ -232,7 +232,7 @@
    "opponent": {
     "name": "HEROIC",
     "short": "HEROIC",
-    "logo": null
+    "logo": "assets/teams/heroic.webp"
    },
    "score": null
   },
@@ -424,7 +424,7 @@
    "opponent": {
     "name": "HEROIC",
     "short": "HEROIC",
-    "logo": null
+    "logo": "assets/teams/heroic.webp"
    },
    "score": null
   },
@@ -568,7 +568,7 @@
    "opponent": {
     "name": "GamerLegion",
     "short": "GamerLegion",
-    "logo": null
+    "logo": "assets/teams/gamerlegion.webp"
    },
    "score": null
   },
@@ -580,7 +580,7 @@
    "opponent": {
     "name": "FaZe Clan",
     "short": "FaZe Clan",
-    "logo": null
+    "logo": "assets/teams/faze-clan.webp"
    },
    "score": null
   },
@@ -604,7 +604,7 @@
    "opponent": {
     "name": "HEROIC",
     "short": "HEROIC",
-    "logo": null
+    "logo": "assets/teams/heroic.webp"
    },
    "score": null
   },
@@ -628,7 +628,7 @@
    "opponent": {
     "name": "Gentle Mates",
     "short": "Gentle Mates",
-    "logo": null
+    "logo": "assets/teams/gentle-mates.webp"
    },
    "score": null
   },
@@ -724,7 +724,7 @@
    "opponent": {
     "name": "DENDELE CS",
     "short": "DENDELE CS",
-    "logo": null
+    "logo": "assets/teams/dendele-cs.webp"
    },
    "score": null
   },
@@ -856,7 +856,7 @@
    "opponent": {
     "name": "GamerLegion",
     "short": "GamerLegion",
-    "logo": null
+    "logo": "assets/teams/gamerlegion.webp"
    },
    "score": null
   },
@@ -1084,7 +1084,7 @@
    "opponent": {
     "name": "DENDELE CS",
     "short": "DENDELE CS",
-    "logo": null
+    "logo": "assets/teams/dendele-cs.webp"
    },
    "score": null
   },
@@ -1180,7 +1180,7 @@
    "opponent": {
     "name": "FaZe Clan",
     "short": "FaZe Clan",
-    "logo": null
+    "logo": "assets/teams/faze-clan.webp"
    },
    "score": null
   },

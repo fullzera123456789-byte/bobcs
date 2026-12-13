@@ -1,7 +1,7 @@
 {
  "source": "Liquipedia",
  "sourceUrl": "https://liquipedia.net/counterstrike/Liquipedia:Matches",
- "updatedAt": "2026-12-13T23:36:50Z",
+ "updatedAt": "2026-12-13T23:39:22Z",
  "matches": [
   {
    "id": "1796385600-big-nexus-gaming",
@@ -96,7 +96,7 @@
    "a": {
     "name": "ENVY",
     "short": "ENVY",
-    "logo": null
+    "logo": "assets/teams/envy.webp"
    },
    "b": {
     "name": "SAW",
@@ -122,7 +122,7 @@
    "b": {
     "name": "Betclic Apogee Esports",
     "short": "Apogee",
-    "logo": null
+    "logo": "assets/teams/betclic-apogee-esports.webp"
    },
    "score": [
     "2",
@@ -159,7 +159,7 @@
    "a": {
     "name": "DENDELE CS",
     "short": "DENDELE",
-    "logo": null
+    "logo": "assets/teams/dendele-cs.webp"
    },
    "b": {
     "name": "Procyon Team",
@@ -285,7 +285,7 @@
    "a": {
     "name": "Fnatic",
     "short": "Fnatic",
-    "logo": null
+    "logo": "assets/teams/fnatic.webp"
    },
    "b": {
     "name": "BIG",
@@ -495,7 +495,7 @@
    "a": {
     "name": "DENDELE CS",
     "short": "DENDELE",
-    "logo": null
+    "logo": "assets/teams/dendele-cs.webp"
    },
    "b": {
     "name": "ShindeN",
@@ -705,7 +705,7 @@
    "a": {
     "name": "DENDELE CS",
     "short": "DENDELE",
-    "logo": null
+    "logo": "assets/teams/dendele-cs.webp"
    },
    "b": {
     "name": "Alka Esports",
@@ -815,7 +815,7 @@
    "b": {
     "name": "Betclic Apogee Esports",
     "short": "Apogee",
-    "logo": null
+    "logo": "assets/teams/betclic-apogee-esports.webp"
    },
    "score": [
     "2",
@@ -852,7 +852,7 @@
    "a": {
     "name": "DENDELE CS",
     "short": "DENDELE",
-    "logo": null
+    "logo": "assets/teams/dendele-cs.webp"
    },
    "b": {
     "name": "BARCA esports",
@@ -962,7 +962,7 @@
    "b": {
     "name": "DENDELE CS",
     "short": "DENDELE",
-    "logo": null
+    "logo": "assets/teams/dendele-cs.webp"
    },
    "score": [
     "1",
@@ -1046,7 +1046,7 @@
    "b": {
     "name": "DENDELE CS",
     "short": "DENDELE",
-    "logo": null
+    "logo": "assets/teams/dendele-cs.webp"
    },
    "score": [
     "1",
@@ -1227,7 +1227,7 @@
    "a": {
     "name": "Fnatic",
     "short": "Fnatic",
-    "logo": null
+    "logo": "assets/teams/fnatic.webp"
    },
    "b": {
     "name": "VELQOR",
@@ -1304,7 +1304,7 @@
    "b": {
     "name": "Coinstep United",
     "short": "Coinstep",
-    "logo": null
+    "logo": "assets/teams/coinstep-united.webp"
    },
    "score": null
   },
@@ -1335,7 +1335,7 @@
    "a": {
     "name": "HOTU",
     "short": "HOTU",
-    "logo": null
+    "logo": "assets/teams/hotu.webp"
    },
    "b": {
     "name": "9INE",
@@ -1353,7 +1353,7 @@
    "a": {
     "name": "HEROIC",
     "short": "HEROIC",
-    "logo": null
+    "logo": "assets/teams/heroic.webp"
    },
    "b": {
     "name": "PURE",
@@ -1389,7 +1389,7 @@
    "a": {
     "name": "EYEBALLERS",
     "short": "EYE",
-    "logo": null
+    "logo": "assets/teams/eyeballers.webp"
    },
    "b": {
     "name": "BRB SHOOTERS",
@@ -1407,7 +1407,7 @@
    "a": {
     "name": "Eternal Fire",
     "short": "EF",
-    "logo": null
+    "logo": "assets/teams/eternal-fire.webp"
    },
    "b": {
     "name": "WOPA Esport",
@@ -1430,7 +1430,7 @@
    "b": {
     "name": "Hype Tech",
     "short": "Hype",
-    "logo": null
+    "logo": "assets/teams/hype-tech.webp"
    },
    "score": null
   },
@@ -1443,7 +1443,7 @@
    "a": {
     "name": "DENDELE CS",
     "short": "DENDELE",
-    "logo": null
+    "logo": "assets/teams/dendele-cs.webp"
    },
    "b": {
     "name": "Turma do Pagode",
@@ -1520,7 +1520,7 @@
    "b": {
     "name": "DQZS",
     "short": "DQZS",
-    "logo": null
+    "logo": "assets/teams/dqzs.webp"
    },
    "score": null
   }
