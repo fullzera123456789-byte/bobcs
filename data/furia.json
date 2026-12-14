@@ -1,7 +1,7 @@
 {
  "source": "Liquipedia",
  "sourceUrl": "https://liquipedia.net/counterstrike/FURIA/Matches",
- "updatedAt": "2026-12-13T23:42:15Z",
+ "updatedAt": "2026-12-14T13:51:05Z",
  "team": {
   "name": "FURIA",
   "logo": "assets/teams/furia.webp",
@@ -253,7 +253,7 @@
    "opponent": {
     "name": "PARIVISION",
     "short": "PARIVISION",
-    "logo": null
+    "logo": "assets/teams/parivision.webp"
    },
    "score": [
     "0",
@@ -418,7 +418,7 @@
    "opponent": {
     "name": "PARIVISION",
     "short": "PARIVISION",
-    "logo": null
+    "logo": "assets/teams/parivision.webp"
    },
    "score": [
     "2",
@@ -493,7 +493,7 @@
    "opponent": {
     "name": "PaiN Gaming",
     "short": "PaiN Gaming",
-    "logo": null
+    "logo": "assets/teams/pain-gaming.webp"
    },
    "score": [
     "2",
@@ -553,7 +553,7 @@
    "opponent": {
     "name": "NRG",
     "short": "NRG",
-    "logo": null
+    "logo": "assets/teams/nrg.webp"
    },
    "score": [
     "2",
@@ -583,7 +583,7 @@
    "opponent": {
     "name": "Passion UA",
     "short": "Passion UA",
-    "logo": null
+    "logo": "assets/teams/passion-ua.webp"
    },
    "score": [
     "2",
@@ -958,7 +958,7 @@
    "opponent": {
     "name": "PaiN Gaming",
     "short": "PaiN Gaming",
-    "logo": null
+    "logo": "assets/teams/pain-gaming.webp"
    },
    "score": [
     "2",
@@ -1033,7 +1033,7 @@
    "opponent": {
     "name": "PARIVISION",
     "short": "PARIVISION",
-    "logo": null
+    "logo": "assets/teams/parivision.webp"
    },
    "score": [
     "2",
@@ -1183,7 +1183,7 @@
    "opponent": {
     "name": "PARIVISION",
     "short": "PARIVISION",
-    "logo": null
+    "logo": "assets/teams/parivision.webp"
    },
    "score": [
     "2",
@@ -1543,7 +1543,7 @@
    "opponent": {
     "name": "Ninjas in Pyjamas",
     "short": "Ninjas in Pyjamas",
-    "logo": null
+    "logo": "assets/teams/ninjas-in-pyjamas.webp"
    },
    "score": [
     "2",

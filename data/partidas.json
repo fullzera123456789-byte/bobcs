@@ -1,7 +1,7 @@
 {
  "source": "Liquipedia",
  "sourceUrl": "https://liquipedia.net/counterstrike/Liquipedia:Matches",
- "updatedAt": "2026-12-13T23:41:43Z",
+ "updatedAt": "2026-12-14T13:50:33Z",
  "matches": [
   {
    "id": "1796385600-big-nexus-gaming",
@@ -17,7 +17,7 @@
    "b": {
     "name": "Nexus Gaming",
     "short": "Nexus",
-    "logo": null
+    "logo": "assets/teams/nexus-gaming.webp"
    },
    "score": [
     "2",
@@ -59,7 +59,7 @@
    "b": {
     "name": "Not A Squad Esports",
     "short": "NAS",
-    "logo": null
+    "logo": "assets/teams/not-a-squad-esports.webp"
    },
    "score": [
     "W",
@@ -101,7 +101,7 @@
    "b": {
     "name": "SAW",
     "short": "SAW",
-    "logo": null
+    "logo": "assets/teams/saw.webp"
    },
    "score": [
     "1",
@@ -164,7 +164,7 @@
    "b": {
     "name": "Procyon Team",
     "short": "Procyon",
-    "logo": null
+    "logo": "assets/teams/procyon-team.webp"
    },
    "score": [
     "2",
@@ -201,7 +201,7 @@
    "a": {
     "name": "Ninjas in Pyjamas",
     "short": "NIP",
-    "logo": null
+    "logo": "assets/teams/ninjas-in-pyjamas.webp"
    },
    "b": {
     "name": "Team Vitality",
@@ -327,7 +327,7 @@
    "a": {
     "name": "SAW",
     "short": "SAW",
-    "logo": null
+    "logo": "assets/teams/saw.webp"
    },
    "b": {
     "name": "B8",
@@ -353,7 +353,7 @@
    "b": {
     "name": "PRIVATE",
     "short": "PRVT",
-    "logo": null
+    "logo": "assets/teams/private.webp"
    },
    "score": [
     "2",
@@ -374,7 +374,7 @@
    "b": {
     "name": "SAW",
     "short": "SAW",
-    "logo": null
+    "logo": "assets/teams/saw.webp"
    },
    "score": [
     "2",
@@ -411,7 +411,7 @@
    "a": {
     "name": "Ninjas in Pyjamas",
     "short": "NIP",
-    "logo": null
+    "logo": "assets/teams/ninjas-in-pyjamas.webp"
    },
    "b": {
     "name": "Legacy",
@@ -500,7 +500,7 @@
    "b": {
     "name": "ShindeN",
     "short": "ShindeN",
-    "logo": null
+    "logo": "assets/teams/shinden.webp"
    },
    "score": [
     "1",
@@ -516,7 +516,7 @@
    "a": {
     "name": "PaiN Gaming",
     "short": "paiN",
-    "logo": null
+    "logo": "assets/teams/pain-gaming.webp"
    },
    "b": {
     "name": "Turma do Pagode",
@@ -626,7 +626,7 @@
    "b": {
     "name": "QUAZAR",
     "short": "QUAZAR",
-    "logo": null
+    "logo": "assets/teams/quazar.webp"
    },
    "score": [
     "2",
@@ -726,12 +726,12 @@
    "a": {
     "name": "Natus Vincere Junior",
     "short": "NAVI Jr.",
-    "logo": null
+    "logo": "assets/teams/natus-vincere-junior.webp"
    },
    "b": {
     "name": "Prestige Esport",
     "short": "Prestige",
-    "logo": null
+    "logo": "assets/teams/prestige-esport.webp"
    },
    "score": [
     "1",
@@ -873,12 +873,12 @@
    "a": {
     "name": "ShindeN",
     "short": "ShindeN",
-    "logo": null
+    "logo": "assets/teams/shinden.webp"
    },
    "b": {
     "name": "PaiN Gaming",
     "short": "paiN",
-    "logo": null
+    "logo": "assets/teams/pain-gaming.webp"
    },
    "score": [
     "2",
@@ -957,7 +957,7 @@
    "a": {
     "name": "PaiN Gaming",
     "short": "paiN",
-    "logo": null
+    "logo": "assets/teams/pain-gaming.webp"
    },
    "b": {
     "name": "DENDELE CS",
@@ -983,7 +983,7 @@
    "b": {
     "name": "Ninjas in Pyjamas",
     "short": "NIP",
-    "logo": null
+    "logo": "assets/teams/ninjas-in-pyjamas.webp"
    },
    "score": [
     "2",
@@ -1041,7 +1041,7 @@
    "a": {
     "name": "ShindeN",
     "short": "ShindeN",
-    "logo": null
+    "logo": "assets/teams/shinden.webp"
    },
    "b": {
     "name": "DENDELE CS",
@@ -1130,7 +1130,7 @@
    "b": {
     "name": "Natus Vincere Junior",
     "short": "NAVI Jr.",
-    "logo": null
+    "logo": "assets/teams/natus-vincere-junior.webp"
    },
    "score": [
     "0",
@@ -1209,14 +1209,17 @@
    "a": {
     "name": "Prestige Esport",
     "short": "Prestige",
-    "logo": null
+    "logo": "assets/teams/prestige-esport.webp"
    },
    "b": {
     "name": "Natus Vincere Junior",
     "short": "NAVI Jr.",
-    "logo": null
+    "logo": "assets/teams/natus-vincere-junior.webp"
    },
-   "score": null
+   "score": [
+    "0",
+    "0"
+   ]
   },
   {
    "id": "1797256800-fnatic-velqor",
@@ -1358,7 +1361,7 @@
    "b": {
     "name": "PURE",
     "short": "PURE",
-    "logo": null
+    "logo": "assets/teams/pure.webp"
    },
    "score": null
   },
@@ -1484,7 +1487,7 @@
    "b": {
     "name": "SAW",
     "short": "SAW",
-    "logo": null
+    "logo": "assets/teams/saw.webp"
    },
    "score": null
   },
