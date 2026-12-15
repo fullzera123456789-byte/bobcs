@@ -1,7 +1,7 @@
 {
  "source": "Liquipedia",
  "sourceUrl": "https://liquipedia.net/counterstrike/Liquipedia:Matches",
- "updatedAt": "2026-12-14T13:50:33Z",
+ "updatedAt": "2026-12-15T11:57:18Z",
  "matches": [
   {
    "id": "1796385600-big-nexus-gaming",
@@ -54,7 +54,7 @@
    "a": {
     "name": "TYLOO",
     "short": "TYLOO",
-    "logo": null
+    "logo": "assets/teams/tyloo.webp"
    },
    "b": {
     "name": "Not A Squad Esports",
@@ -80,7 +80,7 @@
    "b": {
     "name": "The One",
     "short": "The One",
-    "logo": null
+    "logo": "assets/teams/the-one.webp"
    },
    "score": [
     "2",
@@ -206,7 +206,7 @@
    "b": {
     "name": "Team Vitality",
     "short": "Vitality",
-    "logo": null
+    "logo": "assets/teams/team-vitality.webp"
    },
    "score": [
     "0",
@@ -222,7 +222,7 @@
    "a": {
     "name": "The One",
     "short": "The One",
-    "logo": null
+    "logo": "assets/teams/the-one.webp"
    },
    "b": {
     "name": "MOUZ",
@@ -474,7 +474,7 @@
    "a": {
     "name": "TYLOO",
     "short": "TYLOO",
-    "logo": null
+    "logo": "assets/teams/tyloo.webp"
    },
    "b": {
     "name": "Kaleido Gaming",
@@ -521,7 +521,7 @@
    "b": {
     "name": "Turma do Pagode",
     "short": "TDP",
-    "logo": null
+    "logo": "assets/teams/turma-do-pagode.webp"
    },
    "score": [
     "2",
@@ -537,7 +537,7 @@
    "a": {
     "name": "Team Nemesis",
     "short": "Nemesis",
-    "logo": null
+    "logo": "assets/teams/team-nemesis.webp"
    },
    "b": {
     "name": "IC Academy",
@@ -558,7 +558,7 @@
    "a": {
     "name": "Virtus.pro",
     "short": "VP",
-    "logo": null
+    "logo": "assets/teams/virtus-pro.webp"
    },
    "b": {
     "name": "Johnny Speeds",
@@ -584,7 +584,7 @@
    "b": {
     "name": "WhiteBIT Academy",
     "short": "WBT Acad.",
-    "logo": null
+    "logo": "assets/teams/whitebit-academy.webp"
    },
    "score": [
     "2",
@@ -621,7 +621,7 @@
    "a": {
     "name": "Team Nemesis",
     "short": "Nemesis",
-    "logo": null
+    "logo": "assets/teams/team-nemesis.webp"
    },
    "b": {
     "name": "QUAZAR",
@@ -642,7 +642,7 @@
    "a": {
     "name": "Virtus.pro",
     "short": "VP",
-    "logo": null
+    "logo": "assets/teams/virtus-pro.webp"
    },
    "b": {
     "name": "INFINITE",
@@ -684,7 +684,7 @@
    "a": {
     "name": "WhiteBIT Academy",
     "short": "WBT Acad.",
-    "logo": null
+    "logo": "assets/teams/whitebit-academy.webp"
    },
    "b": {
     "name": "Alliance",
@@ -752,7 +752,7 @@
    "b": {
     "name": "Team Nemesis",
     "short": "Nemesis",
-    "logo": null
+    "logo": "assets/teams/team-nemesis.webp"
    },
    "score": [
     "1",
@@ -768,7 +768,7 @@
    "a": {
     "name": "TYLOO",
     "short": "TYLOO",
-    "logo": null
+    "logo": "assets/teams/tyloo.webp"
    },
    "b": {
     "name": "Avengers (Chinese team)",
@@ -789,12 +789,12 @@
    "a": {
     "name": "Virtus.pro",
     "short": "VP",
-    "logo": null
+    "logo": "assets/teams/virtus-pro.webp"
    },
    "b": {
     "name": "WhiteBIT Academy",
     "short": "WBT Acad.",
-    "logo": null
+    "logo": "assets/teams/whitebit-academy.webp"
    },
    "score": [
     "0",
@@ -810,7 +810,7 @@
    "a": {
     "name": "Team Nemesis",
     "short": "Nemesis",
-    "logo": null
+    "logo": "assets/teams/team-nemesis.webp"
    },
    "b": {
     "name": "Betclic Apogee Esports",
@@ -894,12 +894,12 @@
    "a": {
     "name": "WhiteBIT Academy",
     "short": "WBT Acad.",
-    "logo": null
+    "logo": "assets/teams/whitebit-academy.webp"
    },
    "b": {
     "name": "Team Nemesis",
     "short": "Nemesis",
-    "logo": null
+    "logo": "assets/teams/team-nemesis.webp"
    },
    "score": [
     "0",
@@ -936,7 +936,7 @@
    "a": {
     "name": "Team Nemesis",
     "short": "Nemesis",
-    "logo": null
+    "logo": "assets/teams/team-nemesis.webp"
    },
    "b": {
     "name": "Magic",
@@ -1020,7 +1020,7 @@
    "a": {
     "name": "TYLOO",
     "short": "TYLOO",
-    "logo": null
+    "logo": "assets/teams/tyloo.webp"
    },
    "b": {
     "name": "Avengers (Chinese team)",
@@ -1062,12 +1062,12 @@
    "a": {
     "name": "The One",
     "short": "The One",
-    "logo": null
+    "logo": "assets/teams/the-one.webp"
    },
    "b": {
     "name": "Team Vitality",
     "short": "Vitality",
-    "logo": null
+    "logo": "assets/teams/team-vitality.webp"
    },
    "score": [
     "2",
@@ -1125,7 +1125,7 @@
    "a": {
     "name": "Team Spirit Academy Green",
     "short": "TSAG",
-    "logo": null
+    "logo": "assets/teams/team-spirit-academy-green.webp"
    },
    "b": {
     "name": "Natus Vincere Junior",
@@ -1151,7 +1151,7 @@
    "b": {
     "name": "The One",
     "short": "The One",
-    "logo": null
+    "logo": "assets/teams/the-one.webp"
    },
    "score": [
     "2",
@@ -1167,7 +1167,7 @@
    "a": {
     "name": "The One",
     "short": "The One",
-    "logo": null
+    "logo": "assets/teams/the-one.webp"
    },
    "b": {
     "name": "G2 Esports",
@@ -1218,7 +1218,7 @@
    },
    "score": [
     "0",
-    "0"
+    "2"
    ]
   },
   {
@@ -1235,9 +1235,12 @@
    "b": {
     "name": "VELQOR",
     "short": "VELQOR",
-    "logo": null
+    "logo": "assets/teams/velqor.webp"
    },
-   "score": null
+   "score": [
+    "2",
+    "0"
+   ]
   },
   {
    "id": "1797256800-team-nemesis-s-kerorg",
@@ -1248,14 +1251,17 @@
    "a": {
     "name": "Team Nemesis",
     "short": "Nemesis",
-    "logo": null
+    "logo": "assets/teams/team-nemesis.webp"
    },
    "b": {
     "name": "Sökerorg",
     "short": "Sökerorg",
-    "logo": null
+    "logo": "assets/teams/s-kerorg.webp"
    },
-   "score": null
+   "score": [
+    "2",
+    "1"
+   ]
   },
   {
    "id": "1797256800-young-tigeres-magic",
@@ -1273,7 +1279,73 @@
     "short": "magic",
     "logo": "assets/teams/magic.webp"
    },
-   "score": null
+   "score": [
+    "0",
+    "2"
+   ]
+  },
+  {
+   "id": "1797271200-fnatic-wraith-pcific",
+   "time": "2026-12-14T18:00:00Z",
+   "format": "Bo3",
+   "stage": "",
+   "event": "ECL Season 52: Europe",
+   "a": {
+    "name": "Fnatic",
+    "short": "Fnatic",
+    "logo": "assets/teams/fnatic.webp"
+   },
+   "b": {
+    "name": "WRAITH PCIFIC",
+    "short": "W.PCF",
+    "logo": "assets/teams/wraith-pcific.webp"
+   },
+   "score": [
+    "2",
+    "1"
+   ]
+  },
+  {
+   "id": "1797271200-whitebit-academy-magic",
+   "time": "2026-12-14T18:00:00Z",
+   "format": "Bo3",
+   "stage": "",
+   "event": "ECL Season 52: Europe",
+   "a": {
+    "name": "WhiteBIT Academy",
+    "short": "WBT Acad.",
+    "logo": "assets/teams/whitebit-academy.webp"
+   },
+   "b": {
+    "name": "Magic",
+    "short": "magic",
+    "logo": "assets/teams/magic.webp"
+   },
+   "score": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "id": "1797273300-team-nemesis-ic-academy",
+   "time": "2026-12-14T18:35:00Z",
+   "format": "Bo3",
+   "stage": "",
+   "event": "ECL Season 52: Europe",
+   "a": {
+    "name": "Team Nemesis",
+    "short": "Nemesis",
+    "logo": "assets/teams/team-nemesis.webp"
+   },
+   "b": {
+    "name": "IC Academy",
+    "short": "IC.Acad",
+    "logo": "assets/teams/ic-academy.webp"
+   },
+   "score": [
+    "2",
+    "0"
+   ]
   },
   {
    "id": "1797328800-marknlarry-tyloo",
@@ -1289,9 +1361,12 @@
    "b": {
     "name": "TYLOO",
     "short": "TYLOO",
-    "logo": null
+    "logo": "assets/teams/tyloo.webp"
    },
-   "score": null
+   "score": [
+    "0",
+    "1"
+   ]
   },
   {
    "id": "1797411600-alliance-coinstep-united",
@@ -1402,6 +1477,42 @@
    "score": null
   },
   {
+   "id": "1797429600-fnatic-metizport",
+   "time": "2026-12-16T14:00:00Z",
+   "format": "Bo3",
+   "stage": "",
+   "event": "ECL Season 52: Europe",
+   "a": {
+    "name": "Fnatic",
+    "short": "Fnatic",
+    "logo": "assets/teams/fnatic.webp"
+   },
+   "b": {
+    "name": "Metizport",
+    "short": "MZP",
+    "logo": "assets/teams/metizport.webp"
+   },
+   "score": null
+  },
+  {
+   "id": "1797429600-team-nemesis-magic",
+   "time": "2026-12-16T14:00:00Z",
+   "format": "Bo3",
+   "stage": "",
+   "event": "ECL Season 52: Europe",
+   "a": {
+    "name": "Team Nemesis",
+    "short": "Nemesis",
+    "logo": "assets/teams/team-nemesis.webp"
+   },
+   "b": {
+    "name": "Magic",
+    "short": "magic",
+    "logo": "assets/teams/magic.webp"
+   },
+   "score": null
+  },
+  {
    "id": "1797435000-eternal-fire-wopa-esport",
    "time": "2026-12-16T15:30:00Z",
    "format": "Bo1",
@@ -1415,7 +1526,7 @@
    "b": {
     "name": "WOPA Esport",
     "short": "WOPA",
-    "logo": null
+    "logo": "assets/teams/wopa-esport.webp"
    },
    "score": null
   },
@@ -1451,7 +1562,7 @@
    "b": {
     "name": "Turma do Pagode",
     "short": "TDP",
-    "logo": null
+    "logo": "assets/teams/turma-do-pagode.webp"
    },
    "score": null
   },
