@@ -1,7 +1,7 @@
 {
  "source": "Liquipedia",
  "sourceUrl": "https://liquipedia.net/counterstrike/Liquipedia:Matches",
- "updatedAt": "2026-12-16T17:00:31Z",
+ "updatedAt": "2026-12-16T23:56:40Z",
  "matches": [
   {
    "id": "1796385600-big-nexus-gaming",
@@ -508,69 +508,6 @@
    ]
   },
   {
-   "id": "1796594400-pain-gaming-turma-do-pagode",
-   "time": "2026-12-06T22:00:00Z",
-   "format": "Bo3",
-   "stage": "",
-   "event": "ECL Season 52: SA Cup #4",
-   "a": {
-    "name": "PaiN Gaming",
-    "short": "paiN",
-    "logo": "assets/teams/pain-gaming.webp"
-   },
-   "b": {
-    "name": "Turma do Pagode",
-    "short": "TDP",
-    "logo": "assets/teams/turma-do-pagode.webp"
-   },
-   "score": [
-    "2",
-    "1"
-   ]
-  },
-  {
-   "id": "1796652000-team-nemesis-ic-academy",
-   "time": "2026-12-07T14:00:00Z",
-   "format": "Bo3",
-   "stage": "Group B",
-   "event": "ECL Season 52: EU Cup #14",
-   "a": {
-    "name": "Team Nemesis",
-    "short": "Nemesis",
-    "logo": "assets/teams/team-nemesis.webp"
-   },
-   "b": {
-    "name": "IC Academy",
-    "short": "IC.Acad",
-    "logo": "assets/teams/ic-academy.webp"
-   },
-   "score": [
-    "0",
-    "2"
-   ]
-  },
-  {
-   "id": "1796652000-virtus-pro-johnny-speeds",
-   "time": "2026-12-07T14:00:00Z",
-   "format": "Bo3",
-   "stage": "Group A",
-   "event": "ECL Season 52: EU Cup #14",
-   "a": {
-    "name": "Virtus.pro",
-    "short": "VP",
-    "logo": "assets/teams/virtus-pro.webp"
-   },
-   "b": {
-    "name": "Johnny Speeds",
-    "short": "JS",
-    "logo": "assets/teams/johnny-speeds.webp"
-   },
-   "score": [
-    "2",
-    "0"
-   ]
-  },
-  {
    "id": "1796652000-magic-whitebit-academy",
    "time": "2026-12-07T14:00:00Z",
    "format": "Bo3",
@@ -627,27 +564,6 @@
     "name": "QUAZAR",
     "short": "QUAZAR",
     "logo": "assets/teams/quazar.webp"
-   },
-   "score": [
-    "2",
-    "0"
-   ]
-  },
-  {
-   "id": "1796666400-virtus-pro-infinite",
-   "time": "2026-12-07T18:00:00Z",
-   "format": "Bo3",
-   "stage": "Group A",
-   "event": "ECL Season 52: EU Cup #14",
-   "a": {
-    "name": "Virtus.pro",
-    "short": "VP",
-    "logo": "assets/teams/virtus-pro.webp"
-   },
-   "b": {
-    "name": "INFINITE",
-    "short": "INFINITE",
-    "logo": "assets/teams/infinite.webp"
    },
    "score": [
     "2",
@@ -1553,7 +1469,7 @@
     "logo": "assets/teams/metizport.webp"
    },
    "score": [
-    "1",
+    "2",
     "0"
    ]
   },
@@ -1575,7 +1491,7 @@
    },
    "score": [
     "1",
-    "0"
+    "2"
    ]
   },
   {
@@ -1596,7 +1512,7 @@
    },
    "score": [
     "0",
-    "0"
+    "2"
    ]
   },
   {
@@ -1616,8 +1532,8 @@
     "logo": "assets/teams/hype-tech.webp"
    },
    "score": [
-    "0",
-    "0"
+    "2",
+    "1"
    ]
   },
   {
@@ -1636,7 +1552,31 @@
     "short": "Kappa",
     "logo": "assets/teams/kappa-bar.webp"
    },
-   "score": null
+   "score": [
+    "2",
+    "1"
+   ]
+  },
+  {
+   "id": "1797444000-team-nemesis-s-kerorg",
+   "time": "2026-12-16T18:00:00Z",
+   "format": "Bo3",
+   "stage": "",
+   "event": "ECL Season 52: Europe",
+   "a": {
+    "name": "Team Nemesis",
+    "short": "Nemesis",
+    "logo": "assets/teams/team-nemesis.webp"
+   },
+   "b": {
+    "name": "Sökerorg",
+    "short": "Sökerorg",
+    "logo": "assets/teams/s-kerorg.webp"
+   },
+   "score": [
+    "1",
+    "1"
+   ]
   },
   {
    "id": "1797447600-ic-esports-pure",
@@ -1654,7 +1594,10 @@
     "short": "PURE",
     "logo": "assets/teams/pure.webp"
    },
-   "score": null
+   "score": [
+    "2",
+    "1"
+   ]
   },
   {
    "id": "1797447600-whitebit-team-hotu",
@@ -1672,7 +1615,10 @@
     "short": "HOTU",
     "logo": "assets/teams/hotu.webp"
    },
-   "score": null
+   "score": [
+    "2",
+    "0"
+   ]
   },
   {
    "id": "1797447600-heroic-illyrians",
@@ -1690,7 +1636,10 @@
     "short": "ILLYRIANS",
     "logo": "assets/teams/illyrians.webp"
    },
-   "score": null
+   "score": [
+    "2",
+    "0"
+   ]
   },
   {
    "id": "1797447600-eyeballers-johnny-speeds",
@@ -1708,7 +1657,10 @@
     "short": "JS",
     "logo": "assets/teams/johnny-speeds.webp"
    },
-   "score": null
+   "score": [
+    "1",
+    "2"
+   ]
   },
   {
    "id": "1797458400-dendele-cs-turma-do-pagode",
@@ -1726,7 +1678,10 @@
     "short": "TDP",
     "logo": "assets/teams/turma-do-pagode.webp"
    },
-   "score": null
+   "score": [
+    "0",
+    "0"
+   ]
   },
   {
    "id": "1797501600-nexvoid-tyloo",
@@ -1747,7 +1702,7 @@
    "score": null
   },
   {
-   "id": "1797505200-m80-a-definir",
+   "id": "1797505200-m80-zotix",
    "time": "2026-12-17T11:00:00Z",
    "format": "Bo3",
    "stage": "Playoffs",
@@ -1758,9 +1713,9 @@
     "logo": "assets/teams/m80.webp"
    },
    "b": {
-    "name": "A definir",
-    "short": "A definir",
-    "logo": null
+    "name": "ZOTIX",
+    "short": "ZOTIX",
+    "logo": "assets/teams/zotix.webp"
    },
    "score": null
   },
@@ -1779,6 +1734,132 @@
     "name": "SAW",
     "short": "SAW",
     "logo": "assets/teams/saw.webp"
+   },
+   "score": null
+  },
+  {
+   "id": "1797508800-envy-eternal-fire",
+   "time": "2026-12-17T12:00:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "DraculaN Season 8",
+   "a": {
+    "name": "ENVY",
+    "short": "ENVY",
+    "logo": "assets/teams/envy.webp"
+   },
+   "b": {
+    "name": "Eternal Fire",
+    "short": "EF",
+    "logo": "assets/teams/eternal-fire.webp"
+   },
+   "score": null
+  },
+  {
+   "id": "1797508800-monte-b8",
+   "time": "2026-12-17T12:00:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "DraculaN Season 8",
+   "a": {
+    "name": "Monte",
+    "short": "Monte",
+    "logo": "assets/teams/monte.webp"
+   },
+   "b": {
+    "name": "B8",
+    "short": "B8",
+    "logo": "assets/teams/b8.webp"
+   },
+   "score": null
+  },
+  {
+   "id": "1797516000-fnatic-magic",
+   "time": "2026-12-17T14:00:00Z",
+   "format": "Bo3",
+   "stage": "",
+   "event": "ECL Season 52: Europe",
+   "a": {
+    "name": "Fnatic",
+    "short": "Fnatic",
+    "logo": "assets/teams/fnatic.webp"
+   },
+   "b": {
+    "name": "Magic",
+    "short": "magic",
+    "logo": "assets/teams/magic.webp"
+   },
+   "score": null
+  },
+  {
+   "id": "1797521400-pure-hotu",
+   "time": "2026-12-17T15:30:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "DraculaN Season 8",
+   "a": {
+    "name": "PURE",
+    "short": "PURE",
+    "logo": "assets/teams/pure.webp"
+   },
+   "b": {
+    "name": "HOTU",
+    "short": "HOTU",
+    "logo": "assets/teams/hotu.webp"
+   },
+   "score": null
+  },
+  {
+   "id": "1797530400-eyeballers-a-definir",
+   "time": "2026-12-17T18:00:00Z",
+   "format": "Bo3",
+   "stage": "Group B",
+   "event": "Svenska Cupen 2026",
+   "a": {
+    "name": "EYEBALLERS",
+    "short": "EYE",
+    "logo": "assets/teams/eyeballers.webp"
+   },
+   "b": {
+    "name": "A definir",
+    "short": "A definir",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "id": "1797534000-ic-esports-whitebit-team",
+   "time": "2026-12-17T19:00:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "DraculaN Season 8",
+   "a": {
+    "name": "IC Esports",
+    "short": "IC",
+    "logo": "assets/teams/ic-esports.webp"
+   },
+   "b": {
+    "name": "WhiteBIT Team",
+    "short": "WBT",
+    "logo": "assets/teams/whitebit-team.webp"
+   },
+   "score": null
+  },
+  {
+   "id": "1797534000-heroic-bbl-esports",
+   "time": "2026-12-17T19:00:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "DraculaN Season 8",
+   "a": {
+    "name": "HEROIC",
+    "short": "HEROIC",
+    "logo": "assets/teams/heroic.webp"
+   },
+   "b": {
+    "name": "BBL Esports",
+    "short": "BBL",
+    "logo": "assets/teams/bbl-esports.webp"
    },
    "score": null
   },
@@ -1815,6 +1896,24 @@
     "name": "Natus Vincere Junior",
     "short": "NAVI Jr.",
     "logo": "assets/teams/natus-vincere-junior.webp"
+   },
+   "score": null
+  },
+  {
+   "id": "1797696000-9z-team-la-falconeta",
+   "time": "2026-12-19T16:00:00Z",
+   "format": "Bo3",
+   "stage": "",
+   "event": "Punto Gamers Cup 2026 Season 2",
+   "a": {
+    "name": "9z Team",
+    "short": "9z",
+    "logo": "assets/teams/9z-team.webp"
+   },
+   "b": {
+    "name": "LA FALCONETA",
+    "short": "LAFALC",
+    "logo": "assets/teams/la-falconeta.webp"
    },
    "score": null
   },
