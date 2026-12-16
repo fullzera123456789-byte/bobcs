@@ -1,7 +1,7 @@
 {
  "source": "Liquipedia",
  "sourceUrl": "https://liquipedia.net/counterstrike/Liquipedia:Matches",
- "updatedAt": "2026-12-16T05:51:45Z",
+ "updatedAt": "2026-12-16T17:00:31Z",
  "matches": [
   {
    "id": "1796385600-big-nexus-gaming",
@@ -1369,8 +1369,8 @@
    ]
   },
   {
-   "id": "1797393600-flyquest-oasis-gaming",
-   "time": "2026-12-16T04:00:00Z",
+   "id": "1797394800-flyquest-oasis-gaming",
+   "time": "2026-12-16T04:20:00Z",
    "format": "Bo1",
    "stage": "Group A",
    "event": "eXTREMESLAND 2026",
@@ -1384,7 +1384,31 @@
     "short": "Oasis",
     "logo": "assets/teams/oasis-gaming.webp"
    },
-   "score": null
+   "score": [
+    "13",
+    "3"
+   ]
+  },
+  {
+   "id": "1797406500-flyquest-100ra",
+   "time": "2026-12-16T07:35:00Z",
+   "format": "Bo1",
+   "stage": "Group A",
+   "event": "eXTREMESLAND 2026",
+   "a": {
+    "name": "FlyQuest",
+    "short": "FLY",
+    "logo": "assets/teams/flyquest.webp"
+   },
+   "b": {
+    "name": "100RA",
+    "short": "100RA",
+    "logo": "assets/teams/100ra.webp"
+   },
+   "score": [
+    "13",
+    "8"
+   ]
   },
   {
    "id": "1797411600-alliance-coinstep-united",
@@ -1402,7 +1426,10 @@
     "short": "Coinstep",
     "logo": "assets/teams/coinstep-united.webp"
    },
-   "score": null
+   "score": [
+    "2",
+    "0"
+   ]
   },
   {
    "id": "1797415200-lynn-vision-gaming-ex-alter-ego",
@@ -1420,12 +1447,15 @@
     "short": "ex-Alter Ego",
     "logo": "assets/teams/ex-alter-ego.webp"
    },
-   "score": null
+   "score": [
+    "0",
+    "2"
+   ]
   },
   {
    "id": "1797422400-hotu-9ine",
    "time": "2026-12-16T12:00:00Z",
-   "format": "Bo1",
+   "format": "Bo3",
    "stage": "Group C",
    "event": "DraculaN Season 8",
    "a": {
@@ -1438,12 +1468,15 @@
     "short": "9INE",
     "logo": "assets/teams/9ine.webp"
    },
-   "score": null
+   "score": [
+    "2",
+    "0"
+   ]
   },
   {
    "id": "1797422400-heroic-pure",
    "time": "2026-12-16T12:00:00Z",
-   "format": "Bo1",
+   "format": "Bo3",
    "stage": "Group B",
    "event": "DraculaN Season 8",
    "a": {
@@ -1456,12 +1489,15 @@
     "short": "PURE",
     "logo": "assets/teams/pure.webp"
    },
-   "score": null
+   "score": [
+    "2",
+    "0"
+   ]
   },
   {
    "id": "1797422400-ic-esports-illyrians",
    "time": "2026-12-16T12:00:00Z",
-   "format": "Bo1",
+   "format": "Bo3",
    "stage": "Group A",
    "event": "DraculaN Season 8",
    "a": {
@@ -1474,7 +1510,10 @@
     "short": "ILLYRIANS",
     "logo": "assets/teams/illyrians.webp"
    },
-   "score": null
+   "score": [
+    "2",
+    "0"
+   ]
   },
   {
    "id": "1797426000-eyeballers-brb-shooters",
@@ -1492,7 +1531,10 @@
     "short": "BRBS",
     "logo": "assets/teams/brb-shooters.webp"
    },
-   "score": null
+   "score": [
+    "2",
+    "0"
+   ]
   },
   {
    "id": "1797429600-fnatic-metizport",
@@ -1510,7 +1552,10 @@
     "short": "MZP",
     "logo": "assets/teams/metizport.webp"
    },
-   "score": null
+   "score": [
+    "1",
+    "0"
+   ]
   },
   {
    "id": "1797429600-team-nemesis-magic",
@@ -1528,12 +1573,15 @@
     "short": "magic",
     "logo": "assets/teams/magic.webp"
    },
-   "score": null
+   "score": [
+    "1",
+    "0"
+   ]
   },
   {
    "id": "1797435000-eternal-fire-wopa-esport",
    "time": "2026-12-16T15:30:00Z",
-   "format": "Bo1",
+   "format": "Bo3",
    "stage": "Group F",
    "event": "DraculaN Season 8",
    "a": {
@@ -1546,12 +1594,15 @@
     "short": "WOPA",
     "logo": "assets/teams/wopa-esport.webp"
    },
-   "score": null
+   "score": [
+    "0",
+    "0"
+   ]
   },
   {
    "id": "1797435000-b8-hype-tech",
    "time": "2026-12-16T15:30:00Z",
-   "format": "Bo1",
+   "format": "Bo3",
    "stage": "Group G",
    "event": "DraculaN Season 8",
    "a": {
@@ -1563,6 +1614,99 @@
     "name": "Hype Tech",
     "short": "Hype",
     "logo": "assets/teams/hype-tech.webp"
+   },
+   "score": [
+    "0",
+    "0"
+   ]
+  },
+  {
+   "id": "1797436800-alliance-kappa-bar",
+   "time": "2026-12-16T16:00:00Z",
+   "format": "Bo3",
+   "stage": "Group A",
+   "event": "Svenska Cupen 2026",
+   "a": {
+    "name": "Alliance",
+    "short": "Alliance",
+    "logo": "assets/teams/alliance.webp"
+   },
+   "b": {
+    "name": "Kappa Bar",
+    "short": "Kappa",
+    "logo": "assets/teams/kappa-bar.webp"
+   },
+   "score": null
+  },
+  {
+   "id": "1797447600-ic-esports-pure",
+   "time": "2026-12-16T19:00:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "DraculaN Season 8",
+   "a": {
+    "name": "IC Esports",
+    "short": "IC",
+    "logo": "assets/teams/ic-esports.webp"
+   },
+   "b": {
+    "name": "PURE",
+    "short": "PURE",
+    "logo": "assets/teams/pure.webp"
+   },
+   "score": null
+  },
+  {
+   "id": "1797447600-whitebit-team-hotu",
+   "time": "2026-12-16T19:00:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "DraculaN Season 8",
+   "a": {
+    "name": "WhiteBIT Team",
+    "short": "WBT",
+    "logo": "assets/teams/whitebit-team.webp"
+   },
+   "b": {
+    "name": "HOTU",
+    "short": "HOTU",
+    "logo": "assets/teams/hotu.webp"
+   },
+   "score": null
+  },
+  {
+   "id": "1797447600-heroic-illyrians",
+   "time": "2026-12-16T19:00:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "DraculaN Season 8",
+   "a": {
+    "name": "HEROIC",
+    "short": "HEROIC",
+    "logo": "assets/teams/heroic.webp"
+   },
+   "b": {
+    "name": "ILLYRIANS",
+    "short": "ILLYRIANS",
+    "logo": "assets/teams/illyrians.webp"
+   },
+   "score": null
+  },
+  {
+   "id": "1797447600-eyeballers-johnny-speeds",
+   "time": "2026-12-16T19:00:00Z",
+   "format": "Bo3",
+   "stage": "Group B",
+   "event": "Svenska Cupen 2026",
+   "a": {
+    "name": "EYEBALLERS",
+    "short": "EYE",
+    "logo": "assets/teams/eyeballers.webp"
+   },
+   "b": {
+    "name": "Johnny Speeds",
+    "short": "JS",
+    "logo": "assets/teams/johnny-speeds.webp"
    },
    "score": null
   },
