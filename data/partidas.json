@@ -1,7 +1,7 @@
 {
  "source": "Liquipedia",
  "sourceUrl": "https://liquipedia.net/counterstrike/Liquipedia:Matches",
- "updatedAt": "2026-12-15T11:57:18Z",
+ "updatedAt": "2026-12-16T05:51:45Z",
  "matches": [
   {
    "id": "1796385600-big-nexus-gaming",
@@ -1272,7 +1272,7 @@
    "a": {
     "name": "Young TigeRES",
     "short": "Y.TigeRES",
-    "logo": null
+    "logo": "assets/teams/young-tigeres.webp"
    },
    "b": {
     "name": "Magic",
@@ -1365,8 +1365,26 @@
    },
    "score": [
     "0",
-    "1"
+    "2"
    ]
+  },
+  {
+   "id": "1797393600-flyquest-oasis-gaming",
+   "time": "2026-12-16T04:00:00Z",
+   "format": "Bo1",
+   "stage": "Group A",
+   "event": "eXTREMESLAND 2026",
+   "a": {
+    "name": "FlyQuest",
+    "short": "FLY",
+    "logo": "assets/teams/flyquest.webp"
+   },
+   "b": {
+    "name": "Oasis Gaming",
+    "short": "Oasis",
+    "logo": "assets/teams/oasis-gaming.webp"
+   },
+   "score": null
   },
   {
    "id": "1797411600-alliance-coinstep-united",
@@ -1387,7 +1405,7 @@
    "score": null
   },
   {
-   "id": "1797415200-lynn-vision-gaming-a-definir",
+   "id": "1797415200-lynn-vision-gaming-ex-alter-ego",
    "time": "2026-12-16T10:00:00Z",
    "format": "Bo3",
    "stage": "",
@@ -1398,9 +1416,9 @@
     "logo": "assets/teams/lynn-vision-gaming.webp"
    },
    "b": {
-    "name": "A definir",
-    "short": "A definir",
-    "logo": null
+    "name": "Ex-Alter Ego",
+    "short": "ex-Alter Ego",
+    "logo": "assets/teams/ex-alter-ego.webp"
    },
    "score": null
   },
@@ -1567,6 +1585,24 @@
    "score": null
   },
   {
+   "id": "1797501600-nexvoid-tyloo",
+   "time": "2026-12-17T10:00:00Z",
+   "format": "Bo3",
+   "stage": "",
+   "event": "ECL Season 52: Asia-Pacific",
+   "a": {
+    "name": "NEXVOID",
+    "short": "NEXV",
+    "logo": "assets/teams/nexvoid.webp"
+   },
+   "b": {
+    "name": "TYLOO",
+    "short": "TYLOO",
+    "logo": "assets/teams/tyloo.webp"
+   },
+   "score": null
+  },
+  {
    "id": "1797505200-m80-a-definir",
    "time": "2026-12-17T11:00:00Z",
    "format": "Bo3",
@@ -1617,6 +1653,24 @@
     "name": "Imperial Esports",
     "short": "Imperial",
     "logo": "assets/teams/imperial-esports.webp"
+   },
+   "score": null
+  },
+  {
+   "id": "1797584400-acend-natus-vincere-junior",
+   "time": "2026-12-18T09:00:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "EU Pro League Series 11",
+   "a": {
+    "name": "Acend",
+    "short": "Acend",
+    "logo": "assets/teams/acend.webp"
+   },
+   "b": {
+    "name": "Natus Vincere Junior",
+    "short": "NAVI Jr.",
+    "logo": "assets/teams/natus-vincere-junior.webp"
    },
    "score": null
   },
