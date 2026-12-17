@@ -1,7 +1,7 @@
 {
  "source": "Liquipedia",
  "sourceUrl": "https://liquipedia.net/counterstrike/Liquipedia:Matches",
- "updatedAt": "2026-12-17T12:50:27Z",
+ "updatedAt": "2026-12-17T19:39:28Z",
  "matches": [
   {
    "id": "1796385600-big-nexus-gaming",
@@ -634,48 +634,6 @@
    ]
   },
   {
-   "id": "1796752800-virtus-pro-whitebit-academy",
-   "time": "2026-12-08T18:00:00Z",
-   "format": "Bo3",
-   "stage": "Playoffs",
-   "event": "ECL Season 52: EU Cup #14",
-   "a": {
-    "name": "Virtus.pro",
-    "short": "VP",
-    "logo": "assets/teams/virtus-pro.webp"
-   },
-   "b": {
-    "name": "WhiteBIT Academy",
-    "short": "WBT Acad.",
-    "logo": "assets/teams/whitebit-academy.webp"
-   },
-   "score": [
-    "0",
-    "2"
-   ]
-  },
-  {
-   "id": "1796752800-team-nemesis-betclic-apogee-esports",
-   "time": "2026-12-08T18:00:00Z",
-   "format": "Bo3",
-   "stage": "Playoffs",
-   "event": "ECL Season 52: EU Cup #14",
-   "a": {
-    "name": "Team Nemesis",
-    "short": "Nemesis",
-    "logo": "assets/teams/team-nemesis.webp"
-   },
-   "b": {
-    "name": "Betclic Apogee Esports",
-    "short": "Apogee",
-    "logo": "assets/teams/betclic-apogee-esports.webp"
-   },
-   "score": [
-    "2",
-    "0"
-   ]
-  },
-  {
    "id": "1796752800-magic-infinite",
    "time": "2026-12-08T18:00:00Z",
    "format": "Bo3",
@@ -711,27 +669,6 @@
     "name": "BARCA esports",
     "short": "BARCA",
     "logo": "assets/teams/barca-esports.webp"
-   },
-   "score": [
-    "2",
-    "0"
-   ]
-  },
-  {
-   "id": "1796767200-shinden-pain-gaming",
-   "time": "2026-12-08T22:00:00Z",
-   "format": "Bo3",
-   "stage": "",
-   "event": "ECL Season 52: SA Cup #4",
-   "a": {
-    "name": "ShindeN",
-    "short": "ShindeN",
-    "logo": "assets/teams/shinden.webp"
-   },
-   "b": {
-    "name": "PaiN Gaming",
-    "short": "paiN",
-    "logo": "assets/teams/pain-gaming.webp"
    },
    "score": [
     "2",
@@ -1756,7 +1693,10 @@
     "short": "EF",
     "logo": "assets/teams/eternal-fire.webp"
    },
-   "score": null
+   "score": [
+    "2",
+    "1"
+   ]
   },
   {
    "id": "1797510600-monte-b8",
@@ -1774,7 +1714,10 @@
     "short": "B8",
     "logo": "assets/teams/b8.webp"
    },
-   "score": null
+   "score": [
+    "1",
+    "2"
+   ]
   },
   {
    "id": "1797516000-fnatic-magic",
@@ -1792,7 +1735,10 @@
     "short": "magic",
     "logo": "assets/teams/magic.webp"
    },
-   "score": null
+   "score": [
+    "1",
+    "2"
+   ]
   },
   {
    "id": "1797521400-pure-hotu",
@@ -1811,6 +1757,111 @@
     "logo": "assets/teams/hotu.webp"
    },
    "score": null
+  },
+  {
+   "id": "1797525000-pure-hotu",
+   "time": "2026-12-17T16:30:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "DraculaN Season 8",
+   "a": {
+    "name": "PURE",
+    "short": "PURE",
+    "logo": "assets/teams/pure.webp"
+   },
+   "b": {
+    "name": "HOTU",
+    "short": "HOTU",
+    "logo": "assets/teams/hotu.webp"
+   },
+   "score": [
+    "0",
+    "2"
+   ]
+  },
+  {
+   "id": "1797525600-eternal-fire-monte",
+   "time": "2026-12-17T16:40:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "DraculaN Season 8",
+   "a": {
+    "name": "Eternal Fire",
+    "short": "EF",
+    "logo": "assets/teams/eternal-fire.webp"
+   },
+   "b": {
+    "name": "Monte",
+    "short": "Monte",
+    "logo": "assets/teams/monte.webp"
+   },
+   "score": [
+    "0",
+    "2"
+   ]
+  },
+  {
+   "id": "1797526800-lazer-cats-saw",
+   "time": "2026-12-17T17:00:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "Roman Imperium Cup X",
+   "a": {
+    "name": "Lazer Cats",
+    "short": "Lazer",
+    "logo": "assets/teams/lazer-cats.webp"
+   },
+   "b": {
+    "name": "SAW",
+    "short": "SAW",
+    "logo": "assets/teams/saw.webp"
+   },
+   "score": [
+    "0",
+    "2"
+   ]
+  },
+  {
+   "id": "1797530400-fnatic-s-kerorg",
+   "time": "2026-12-17T18:00:00Z",
+   "format": "Bo3",
+   "stage": "",
+   "event": "ECL Season 52: Europe",
+   "a": {
+    "name": "Fnatic",
+    "short": "Fnatic",
+    "logo": "assets/teams/fnatic.webp"
+   },
+   "b": {
+    "name": "Sökerorg",
+    "short": "Sökerorg",
+    "logo": "assets/teams/s-kerorg.webp"
+   },
+   "score": [
+    "1",
+    "0"
+   ]
+  },
+  {
+   "id": "1797530400-eyeballers-lilmix",
+   "time": "2026-12-17T18:00:00Z",
+   "format": "Bo3",
+   "stage": "Group B",
+   "event": "Svenska Cupen 2026",
+   "a": {
+    "name": "EYEBALLERS",
+    "short": "EYE",
+    "logo": "assets/teams/eyeballers.webp"
+   },
+   "b": {
+    "name": "Lilmix",
+    "short": "Lilmix",
+    "logo": "assets/teams/lilmix.webp"
+   },
+   "score": [
+    "1",
+    "0"
+   ]
   },
   {
    "id": "1797530400-a-definir-saw",
@@ -1864,11 +1915,53 @@
     "short": "WBT",
     "logo": "assets/teams/whitebit-team.webp"
    },
-   "score": null
+   "score": [
+    "0",
+    "0"
+   ]
+  },
+  {
+   "id": "1797534000-envy-b8",
+   "time": "2026-12-17T19:00:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "DraculaN Season 8",
+   "a": {
+    "name": "ENVY",
+    "short": "ENVY",
+    "logo": "assets/teams/envy.webp"
+   },
+   "b": {
+    "name": "B8",
+    "short": "B8",
+    "logo": "assets/teams/b8.webp"
+   },
+   "score": [
+    "0",
+    "0"
+   ]
   },
   {
    "id": "1797534000-heroic-bbl-esports",
    "time": "2026-12-17T19:00:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "DraculaN Season 8",
+   "a": {
+    "name": "HEROIC",
+    "short": "HEROIC",
+    "logo": "assets/teams/heroic.webp"
+   },
+   "b": {
+    "name": "BBL Esports",
+    "short": "BBL",
+    "logo": "assets/teams/bbl-esports.webp"
+   },
+   "score": null
+  },
+  {
+   "id": "1797534600-heroic-bbl-esports",
+   "time": "2026-12-17T19:10:00Z",
    "format": "Bo3",
    "stage": "Playoffs",
    "event": "DraculaN Season 8",
@@ -1899,6 +1992,42 @@
     "name": "Imperial Esports",
     "short": "Imperial",
     "logo": "assets/teams/imperial-esports.webp"
+   },
+   "score": null
+  },
+  {
+   "id": "1797566400-flyquest-stallions",
+   "time": "2026-12-18T04:00:00Z",
+   "format": "Bo1",
+   "stage": "Group A",
+   "event": "eXTREMESLAND 2026",
+   "a": {
+    "name": "FlyQuest",
+    "short": "FLY",
+    "logo": "assets/teams/flyquest.webp"
+   },
+   "b": {
+    "name": "Stallions",
+    "short": "Stall",
+    "logo": "assets/teams/stallions.webp"
+   },
+   "score": null
+  },
+  {
+   "id": "1797570000-chinggis-warriors-tyloo",
+   "time": "2026-12-18T05:00:00Z",
+   "format": "Bo1",
+   "stage": "Group A",
+   "event": "eXTREMESLAND 2026",
+   "a": {
+    "name": "Chinggis Warriors",
+    "short": "CW",
+    "logo": "assets/teams/chinggis-warriors.webp"
+   },
+   "b": {
+    "name": "TYLOO",
+    "short": "TYLOO",
+    "logo": "assets/teams/tyloo.webp"
    },
    "score": null
   },
@@ -1939,8 +2068,62 @@
    "score": null
   },
   {
-   "id": "1797613200-alliance-a-definir",
-   "time": "2026-12-18T17:00:00Z",
+   "id": "1797595200-a-definir-hotu",
+   "time": "2026-12-18T12:00:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "DraculaN Season 8",
+   "a": {
+    "name": "A definir",
+    "short": "A definir",
+    "logo": null
+   },
+   "b": {
+    "name": "HOTU",
+    "short": "HOTU",
+    "logo": "assets/teams/hotu.webp"
+   },
+   "score": null
+  },
+  {
+   "id": "1797616800-a-definir-saw",
+   "time": "2026-12-18T18:00:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "Roman Imperium Cup X",
+   "a": {
+    "name": "A definir",
+    "short": "A definir",
+    "logo": null
+   },
+   "b": {
+    "name": "SAW",
+    "short": "SAW",
+    "logo": "assets/teams/saw.webp"
+   },
+   "score": null
+  },
+  {
+   "id": "1797616800-magic-a-definir",
+   "time": "2026-12-18T18:00:00Z",
+   "format": "Bo5",
+   "stage": "",
+   "event": "ECL Season 52: Europe",
+   "a": {
+    "name": "Magic",
+    "short": "magic",
+    "logo": "assets/teams/magic.webp"
+   },
+   "b": {
+    "name": "A definir",
+    "short": "A definir",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "id": "1797622200-alliance-a-definir",
+   "time": "2026-12-18T19:30:00Z",
    "format": "Bo3",
    "stage": "Playoffs",
    "event": "Svenska Cupen 2026",
@@ -1971,6 +2154,24 @@
     "name": "A definir",
     "short": "A definir",
     "logo": null
+   },
+   "score": null
+  },
+  {
+   "id": "1797652800-lynn-vision-gaming-100ra",
+   "time": "2026-12-19T04:00:00Z",
+   "format": "Bo1",
+   "stage": "Group B",
+   "event": "eXTREMESLAND 2026",
+   "a": {
+    "name": "Lynn Vision Gaming",
+    "short": "LVG",
+    "logo": "assets/teams/lynn-vision-gaming.webp"
+   },
+   "b": {
+    "name": "100RA",
+    "short": "100RA",
+    "logo": "assets/teams/100ra.webp"
    },
    "score": null
   },
