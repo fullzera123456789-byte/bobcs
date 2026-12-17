@@ -1,7 +1,7 @@
 {
  "source": "Liquipedia",
  "sourceUrl": "https://liquipedia.net/counterstrike/Liquipedia:Matches",
- "updatedAt": "2026-12-16T23:56:40Z",
+ "updatedAt": "2026-12-17T05:38:26Z",
  "matches": [
   {
    "id": "1796385600-big-nexus-gaming",
@@ -547,27 +547,6 @@
    "score": [
     "0",
     "2"
-   ]
-  },
-  {
-   "id": "1796666400-team-nemesis-quazar",
-   "time": "2026-12-07T18:00:00Z",
-   "format": "Bo3",
-   "stage": "Group B",
-   "event": "ECL Season 52: EU Cup #14",
-   "a": {
-    "name": "Team Nemesis",
-    "short": "Nemesis",
-    "logo": "assets/teams/team-nemesis.webp"
-   },
-   "b": {
-    "name": "QUAZAR",
-    "short": "QUAZAR",
-    "logo": "assets/teams/quazar.webp"
-   },
-   "score": [
-    "2",
-    "0"
    ]
   },
   {
@@ -1579,6 +1558,27 @@
    ]
   },
   {
+   "id": "1797446100-team-nemesis-s-kerorg",
+   "time": "2026-12-16T18:35:00Z",
+   "format": "Bo3",
+   "stage": "",
+   "event": "ECL Season 52: Europe",
+   "a": {
+    "name": "Team Nemesis",
+    "short": "Nemesis",
+    "logo": "assets/teams/team-nemesis.webp"
+   },
+   "b": {
+    "name": "Sökerorg",
+    "short": "Sökerorg",
+    "logo": "assets/teams/s-kerorg.webp"
+   },
+   "score": [
+    "1",
+    "2"
+   ]
+  },
+  {
    "id": "1797447600-ic-esports-pure",
    "time": "2026-12-16T19:00:00Z",
    "format": "Bo3",
@@ -1679,7 +1679,7 @@
     "logo": "assets/teams/turma-do-pagode.webp"
    },
    "score": [
-    "0",
+    "2",
     "0"
    ]
   },
@@ -1720,15 +1720,15 @@
    "score": null
   },
   {
-   "id": "1797505200-a-definir-saw",
+   "id": "1797505200-abt-esports-saw",
    "time": "2026-12-17T11:00:00Z",
    "format": "Bo3",
    "stage": "Playoffs",
    "event": "Roman Imperium Cup X",
    "a": {
-    "name": "A definir",
-    "short": "A definir",
-    "logo": null
+    "name": "ABT Esports",
+    "short": "ABT",
+    "logo": "assets/teams/abt-esports.webp"
    },
    "b": {
     "name": "SAW",
@@ -1896,6 +1896,24 @@
     "name": "Natus Vincere Junior",
     "short": "NAVI Jr.",
     "logo": "assets/teams/natus-vincere-junior.webp"
+   },
+   "score": null
+  },
+  {
+   "id": "1797631200-dendele-cs-a-definir",
+   "time": "2026-12-18T22:00:00Z",
+   "format": "Bo5",
+   "stage": "",
+   "event": "ECL Season 52: South America",
+   "a": {
+    "name": "DENDELE CS",
+    "short": "DENDELE",
+    "logo": "assets/teams/dendele-cs.webp"
+   },
+   "b": {
+    "name": "A definir",
+    "short": "A definir",
+    "logo": null
    },
    "score": null
   },
