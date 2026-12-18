@@ -1,7 +1,7 @@
 {
  "source": "Liquipedia",
  "sourceUrl": "https://liquipedia.net/counterstrike/Liquipedia:Matches",
- "updatedAt": "2026-12-18T09:24:32Z",
+ "updatedAt": "2026-12-18T17:38:16Z",
  "matches": [
   {
    "id": "1796385600-big-nexus-gaming",
@@ -1213,7 +1213,7 @@
    },
    "b": {
     "name": "Ex-Alter Ego",
-    "short": "ex-Alter Ego",
+    "short": "ex-AE",
     "logo": "assets/teams/ex-alter-ego.webp"
    },
    "score": [
@@ -1852,6 +1852,27 @@
    ]
   },
   {
+   "id": "1797535200-heroic-bbl-esports",
+   "time": "2026-12-17T19:20:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "DraculaN Season 8",
+   "a": {
+    "name": "HEROIC",
+    "short": "HEROIC",
+    "logo": "assets/teams/heroic.webp"
+   },
+   "b": {
+    "name": "BBL Esports",
+    "short": "BBL",
+    "logo": "assets/teams/bbl-esports.webp"
+   },
+   "score": [
+    "2",
+    "1"
+   ]
+  },
+  {
    "id": "1797544800-barca-esports-imperial-esports",
    "time": "2026-12-17T22:00:00Z",
    "format": "Bo3",
@@ -1894,8 +1915,8 @@
    ]
   },
   {
-   "id": "1797570000-chinggis-warriors-tyloo",
-   "time": "2026-12-18T05:00:00Z",
+   "id": "1797571200-chinggis-warriors-tyloo",
+   "time": "2026-12-18T05:20:00Z",
    "format": "Bo1",
    "stage": "Group A",
    "event": "eXTREMESLAND 2026",
@@ -1909,7 +1930,31 @@
     "short": "TYLOO",
     "logo": "assets/teams/tyloo.webp"
    },
-   "score": null
+   "score": [
+    "6",
+    "13"
+   ]
+  },
+  {
+   "id": "1797576600-flyquest-tyloo",
+   "time": "2026-12-18T06:50:00Z",
+   "format": "Bo1",
+   "stage": "Group A",
+   "event": "eXTREMESLAND 2026",
+   "a": {
+    "name": "FlyQuest",
+    "short": "FLY",
+    "logo": "assets/teams/flyquest.webp"
+   },
+   "b": {
+    "name": "TYLOO",
+    "short": "TYLOO",
+    "logo": "assets/teams/tyloo.webp"
+   },
+   "score": [
+    "5",
+    "13"
+   ]
   },
   {
    "id": "1797584400-acend-natus-vincere-junior",
@@ -1927,7 +1972,10 @@
     "short": "NAVI Jr.",
     "logo": "assets/teams/natus-vincere-junior.webp"
    },
-   "score": null
+   "score": [
+    "0",
+    "2"
+   ]
   },
   {
    "id": "1797588000-ex-alter-ego-tyloo",
@@ -1937,7 +1985,7 @@
    "event": "ECL Season 52: Asia-Pacific",
    "a": {
     "name": "Ex-Alter Ego",
-    "short": "ex-Alter Ego",
+    "short": "ex-AE",
     "logo": "assets/teams/ex-alter-ego.webp"
    },
    "b": {
@@ -1945,7 +1993,52 @@
     "short": "TYLOO",
     "logo": "assets/teams/tyloo.webp"
    },
-   "score": null
+   "score": [
+    "3",
+    "2"
+   ]
+  },
+  {
+   "id": "1797588900-flyquest-chinggis-warriors",
+   "time": "2026-12-18T10:15:00Z",
+   "format": "Bo3",
+   "stage": "Group A",
+   "event": "eXTREMESLAND 2026",
+   "a": {
+    "name": "FlyQuest",
+    "short": "FLY",
+    "logo": "assets/teams/flyquest.webp"
+   },
+   "b": {
+    "name": "Chinggis Warriors",
+    "short": "CW",
+    "logo": "assets/teams/chinggis-warriors.webp"
+   },
+   "score": [
+    "2",
+    "0"
+   ]
+  },
+  {
+   "id": "1797591600-m80-big-academy",
+   "time": "2026-12-18T11:00:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "Roman Imperium Cup X",
+   "a": {
+    "name": "M80",
+    "short": "M80",
+    "logo": "assets/teams/m80.webp"
+   },
+   "b": {
+    "name": "BIG Academy",
+    "short": "BIG.A",
+    "logo": "assets/teams/big-academy.webp"
+   },
+   "score": [
+    "FF",
+    "W"
+   ]
   },
   {
    "id": "1797595200-luminosity-gaming-hotu",
@@ -1966,6 +2059,27 @@
    "score": null
   },
   {
+   "id": "1797595800-luminosity-gaming-hotu",
+   "time": "2026-12-18T12:10:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "DraculaN Season 8",
+   "a": {
+    "name": "Luminosity Gaming",
+    "short": "LG",
+    "logo": "assets/teams/luminosity-gaming.webp"
+   },
+   "b": {
+    "name": "HOTU",
+    "short": "HOTU",
+    "logo": "assets/teams/hotu.webp"
+   },
+   "score": [
+    "0",
+    "2"
+   ]
+  },
+  {
    "id": "1797607800-ic-esports-b8",
    "time": "2026-12-18T15:30:00Z",
    "format": "Bo3",
@@ -1981,7 +2095,10 @@
     "short": "B8",
     "logo": "assets/teams/b8.webp"
    },
-   "score": null
+   "score": [
+    "1",
+    "0"
+   ]
   },
   {
    "id": "1797607800-heroic-wopa-esport",
@@ -1999,11 +2116,14 @@
     "short": "WOPA",
     "logo": "assets/teams/wopa-esport.webp"
    },
-   "score": null
+   "score": [
+    "1",
+    "0"
+   ]
   },
   {
-   "id": "1797616800-whitebit-academy-saw",
-   "time": "2026-12-18T18:00:00Z",
+   "id": "1797615000-whitebit-academy-saw",
+   "time": "2026-12-18T17:30:00Z",
    "format": "Bo3",
    "stage": "Playoffs",
    "event": "Roman Imperium Cup X",
@@ -2034,6 +2154,24 @@
     "name": "Fnatic",
     "short": "Fnatic",
     "logo": "assets/teams/fnatic.webp"
+   },
+   "score": null
+  },
+  {
+   "id": "1797620400-hotu-bbl-esports",
+   "time": "2026-12-18T19:00:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "DraculaN Season 8",
+   "a": {
+    "name": "HOTU",
+    "short": "HOTU",
+    "logo": "assets/teams/hotu.webp"
+   },
+   "b": {
+    "name": "BBL Esports",
+    "short": "BBL",
+    "logo": "assets/teams/bbl-esports.webp"
    },
    "score": null
   },
@@ -2106,6 +2244,60 @@
     "name": "LA FALCONETA",
     "short": "LAFALC",
     "logo": "assets/teams/la-falconeta.webp"
+   },
+   "score": null
+  },
+  {
+   "id": "1797739200-tyloo-a-definir",
+   "time": "2026-12-20T04:00:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "eXTREMESLAND 2026",
+   "a": {
+    "name": "TYLOO",
+    "short": "TYLOO",
+    "logo": "assets/teams/tyloo.webp"
+   },
+   "b": {
+    "name": "A definir",
+    "short": "A definir",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "id": "1797750000-flyquest-a-definir",
+   "time": "2026-12-20T07:00:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "eXTREMESLAND 2026",
+   "a": {
+    "name": "FlyQuest",
+    "short": "FLY",
+    "logo": "assets/teams/flyquest.webp"
+   },
+   "b": {
+    "name": "A definir",
+    "short": "A definir",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "id": "1797766200-natus-vincere-junior-quazar",
+   "time": "2026-12-20T11:30:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "EU Pro League Series 11",
+   "a": {
+    "name": "Natus Vincere Junior",
+    "short": "NAVI Jr.",
+    "logo": "assets/teams/natus-vincere-junior.webp"
+   },
+   "b": {
+    "name": "QUAZAR",
+    "short": "QUAZAR",
+    "logo": "assets/teams/quazar.webp"
    },
    "score": null
   },
