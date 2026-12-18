@@ -1,7 +1,7 @@
 {
  "source": "Liquipedia",
  "sourceUrl": "https://liquipedia.net/counterstrike/Liquipedia:Matches",
- "updatedAt": "2026-12-18T00:23:34Z",
+ "updatedAt": "2026-12-18T09:24:32Z",
  "matches": [
   {
    "id": "1796385600-big-nexus-gaming",
@@ -1684,24 +1684,6 @@
    ]
   },
   {
-   "id": "1797521400-pure-hotu",
-   "time": "2026-12-17T15:30:00Z",
-   "format": "Bo3",
-   "stage": "Playoffs",
-   "event": "DraculaN Season 8",
-   "a": {
-    "name": "PURE",
-    "short": "PURE",
-    "logo": "assets/teams/pure.webp"
-   },
-   "b": {
-    "name": "HOTU",
-    "short": "HOTU",
-    "logo": "assets/teams/hotu.webp"
-   },
-   "score": null
-  },
-  {
    "id": "1797525000-pure-hotu",
    "time": "2026-12-17T16:30:00Z",
    "format": "Bo3",
@@ -1807,42 +1789,6 @@
    ]
   },
   {
-   "id": "1797530400-a-definir-saw",
-   "time": "2026-12-17T18:00:00Z",
-   "format": "Bo3",
-   "stage": "Playoffs",
-   "event": "Roman Imperium Cup X",
-   "a": {
-    "name": "A definir",
-    "short": "A definir",
-    "logo": null
-   },
-   "b": {
-    "name": "SAW",
-    "short": "SAW",
-    "logo": "assets/teams/saw.webp"
-   },
-   "score": null
-  },
-  {
-   "id": "1797530400-eyeballers-a-definir",
-   "time": "2026-12-17T18:00:00Z",
-   "format": "Bo3",
-   "stage": "Group B",
-   "event": "Svenska Cupen 2026",
-   "a": {
-    "name": "EYEBALLERS",
-    "short": "EYE",
-    "logo": "assets/teams/eyeballers.webp"
-   },
-   "b": {
-    "name": "A definir",
-    "short": "A definir",
-    "logo": null
-   },
-   "score": null
-  },
-  {
    "id": "1797534000-ic-esports-whitebit-team",
    "time": "2026-12-17T19:00:00Z",
    "format": "Bo3",
@@ -1885,24 +1831,6 @@
    ]
   },
   {
-   "id": "1797534000-heroic-bbl-esports",
-   "time": "2026-12-17T19:00:00Z",
-   "format": "Bo3",
-   "stage": "Playoffs",
-   "event": "DraculaN Season 8",
-   "a": {
-    "name": "HEROIC",
-    "short": "HEROIC",
-    "logo": "assets/teams/heroic.webp"
-   },
-   "b": {
-    "name": "BBL Esports",
-    "short": "BBL",
-    "logo": "assets/teams/bbl-esports.webp"
-   },
-   "score": null
-  },
-  {
    "id": "1797534600-heroic-bbl-esports",
    "time": "2026-12-17T19:10:00Z",
    "format": "Bo3",
@@ -1940,7 +1868,7 @@
     "logo": "assets/teams/imperial-esports.webp"
    },
    "score": [
-    "1",
+    "2",
     "0"
    ]
   },
@@ -1960,7 +1888,10 @@
     "short": "Stall",
     "logo": "assets/teams/stallions.webp"
    },
-   "score": null
+   "score": [
+    "13",
+    "4"
+   ]
   },
   {
    "id": "1797570000-chinggis-warriors-tyloo",
@@ -2125,7 +2056,7 @@
    "score": null
   },
   {
-   "id": "1797631200-dendele-cs-a-definir",
+   "id": "1797631200-dendele-cs-barca-esports",
    "time": "2026-12-18T22:00:00Z",
    "format": "Bo5",
    "stage": "",
@@ -2136,9 +2067,9 @@
     "logo": "assets/teams/dendele-cs.webp"
    },
    "b": {
-    "name": "A definir",
-    "short": "A definir",
-    "logo": null
+    "name": "BARCA esports",
+    "short": "BARCA",
+    "logo": "assets/teams/barca-esports.webp"
    },
    "score": null
   },
