@@ -1,7 +1,7 @@
 {
  "source": "Liquipedia",
  "sourceUrl": "https://liquipedia.net/counterstrike/Liquipedia:Matches",
- "updatedAt": "2026-12-18T17:38:16Z",
+ "updatedAt": "2026-12-18T21:50:29Z",
  "matches": [
   {
    "id": "1796385600-big-nexus-gaming",
@@ -2096,8 +2096,8 @@
     "logo": "assets/teams/b8.webp"
    },
    "score": [
-    "1",
-    "0"
+    "2",
+    "1"
    ]
   },
   {
@@ -2117,7 +2117,7 @@
     "logo": "assets/teams/wopa-esport.webp"
    },
    "score": [
-    "1",
+    "2",
     "0"
    ]
   },
@@ -2155,7 +2155,31 @@
     "short": "Fnatic",
     "logo": "assets/teams/fnatic.webp"
    },
-   "score": null
+   "score": [
+    "1",
+    "2"
+   ]
+  },
+  {
+   "id": "1797618300-whitebit-academy-saw",
+   "time": "2026-12-18T18:25:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "Roman Imperium Cup X",
+   "a": {
+    "name": "WhiteBIT Academy",
+    "short": "WBT Acad.",
+    "logo": "assets/teams/whitebit-academy.webp"
+   },
+   "b": {
+    "name": "SAW",
+    "short": "SAW",
+    "logo": "assets/teams/saw.webp"
+   },
+   "score": [
+    "1",
+    "2"
+   ]
   },
   {
    "id": "1797620400-hotu-bbl-esports",
@@ -2173,7 +2197,10 @@
     "short": "BBL",
     "logo": "assets/teams/bbl-esports.webp"
    },
-   "score": null
+   "score": [
+    "0",
+    "1"
+   ]
   },
   {
    "id": "1797622200-alliance-eyeballers",
@@ -2191,7 +2218,10 @@
     "short": "EYE",
     "logo": "assets/teams/eyeballers.webp"
    },
-   "score": null
+   "score": [
+    "2",
+    "0"
+   ]
   },
   {
    "id": "1797631200-dendele-cs-barca-esports",
@@ -2230,6 +2260,60 @@
    "score": null
   },
   {
+   "id": "1797685200-eyeballers-kappa-bar",
+   "time": "2026-12-19T13:00:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "Svenska Cupen 2026",
+   "a": {
+    "name": "EYEBALLERS",
+    "short": "EYE",
+    "logo": "assets/teams/eyeballers.webp"
+   },
+   "b": {
+    "name": "Kappa Bar",
+    "short": "Kappa",
+    "logo": "assets/teams/kappa-bar.webp"
+   },
+   "score": null
+  },
+  {
+   "id": "1797692400-saw-a-definir",
+   "time": "2026-12-19T15:00:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "Roman Imperium Cup X",
+   "a": {
+    "name": "SAW",
+    "short": "SAW",
+    "logo": "assets/teams/saw.webp"
+   },
+   "b": {
+    "name": "A definir",
+    "short": "A definir",
+    "logo": null
+   },
+   "score": null
+  },
+  {
+   "id": "1797694200-ic-esports-heroic",
+   "time": "2026-12-19T15:30:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "DraculaN Season 8",
+   "a": {
+    "name": "IC Esports",
+    "short": "IC",
+    "logo": "assets/teams/ic-esports.webp"
+   },
+   "b": {
+    "name": "HEROIC",
+    "short": "HEROIC",
+    "logo": "assets/teams/heroic.webp"
+   },
+   "score": null
+  },
+  {
    "id": "1797696000-9z-team-la-falconeta",
    "time": "2026-12-19T16:00:00Z",
    "format": "Bo3",
@@ -2244,6 +2328,42 @@
     "name": "LA FALCONETA",
     "short": "LAFALC",
     "logo": "assets/teams/la-falconeta.webp"
+   },
+   "score": null
+  },
+  {
+   "id": "1797699600-alliance-johnny-speeds",
+   "time": "2026-12-19T17:00:00Z",
+   "format": "Bo5",
+   "stage": "Playoffs",
+   "event": "Svenska Cupen 2026",
+   "a": {
+    "name": "Alliance",
+    "short": "Alliance",
+    "logo": "assets/teams/alliance.webp"
+   },
+   "b": {
+    "name": "Johnny Speeds",
+    "short": "JS",
+    "logo": "assets/teams/johnny-speeds.webp"
+   },
+   "score": null
+  },
+  {
+   "id": "1797703200-b8-a-definir",
+   "time": "2026-12-19T18:00:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "DraculaN Season 8",
+   "a": {
+    "name": "B8",
+    "short": "B8",
+    "logo": "assets/teams/b8.webp"
+   },
+   "b": {
+    "name": "A definir",
+    "short": "A definir",
+    "logo": null
    },
    "score": null
   },
