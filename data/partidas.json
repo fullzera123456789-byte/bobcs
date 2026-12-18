@@ -1,7 +1,7 @@
 {
  "source": "Liquipedia",
  "sourceUrl": "https://liquipedia.net/counterstrike/Liquipedia:Matches",
- "updatedAt": "2026-12-17T19:39:28Z",
+ "updatedAt": "2026-12-18T00:23:34Z",
  "matches": [
   {
    "id": "1796385600-big-nexus-gaming",
@@ -673,27 +673,6 @@
    "score": [
     "2",
     "0"
-   ]
-  },
-  {
-   "id": "1796824800-whitebit-academy-team-nemesis",
-   "time": "2026-12-09T14:00:00Z",
-   "format": "Bo3",
-   "stage": "Playoffs",
-   "event": "ECL Season 52: EU Cup #14",
-   "a": {
-    "name": "WhiteBIT Academy",
-    "short": "WBT Acad.",
-    "logo": "assets/teams/whitebit-academy.webp"
-   },
-   "b": {
-    "name": "Team Nemesis",
-    "short": "Nemesis",
-    "logo": "assets/teams/team-nemesis.webp"
-   },
-   "score": [
-    "0",
-    "2"
    ]
   },
   {
@@ -1642,42 +1621,6 @@
    ]
   },
   {
-   "id": "1797508800-envy-eternal-fire",
-   "time": "2026-12-17T12:00:00Z",
-   "format": "Bo3",
-   "stage": "Playoffs",
-   "event": "DraculaN Season 8",
-   "a": {
-    "name": "ENVY",
-    "short": "ENVY",
-    "logo": "assets/teams/envy.webp"
-   },
-   "b": {
-    "name": "Eternal Fire",
-    "short": "EF",
-    "logo": "assets/teams/eternal-fire.webp"
-   },
-   "score": null
-  },
-  {
-   "id": "1797508800-monte-b8",
-   "time": "2026-12-17T12:00:00Z",
-   "format": "Bo3",
-   "stage": "Playoffs",
-   "event": "DraculaN Season 8",
-   "a": {
-    "name": "Monte",
-    "short": "Monte",
-    "logo": "assets/teams/monte.webp"
-   },
-   "b": {
-    "name": "B8",
-    "short": "B8",
-    "logo": "assets/teams/b8.webp"
-   },
-   "score": null
-  },
-  {
    "id": "1797510600-envy-eternal-fire",
    "time": "2026-12-17T12:30:00Z",
    "format": "Bo3",
@@ -1838,7 +1781,7 @@
     "logo": "assets/teams/s-kerorg.webp"
    },
    "score": [
-    "1",
+    "2",
     "0"
    ]
   },
@@ -1859,8 +1802,8 @@
     "logo": "assets/teams/lilmix.webp"
    },
    "score": [
-    "1",
-    "0"
+    "2",
+    "1"
    ]
   },
   {
@@ -1916,7 +1859,7 @@
     "logo": "assets/teams/whitebit-team.webp"
    },
    "score": [
-    "0",
+    "2",
     "0"
    ]
   },
@@ -1937,8 +1880,8 @@
     "logo": "assets/teams/b8.webp"
    },
    "score": [
-    "0",
-    "0"
+    "1",
+    "2"
    ]
   },
   {
@@ -1975,7 +1918,10 @@
     "short": "BBL",
     "logo": "assets/teams/bbl-esports.webp"
    },
-   "score": null
+   "score": [
+    "2",
+    "1"
+   ]
   },
   {
    "id": "1797544800-barca-esports-imperial-esports",
@@ -1993,7 +1939,10 @@
     "short": "Imperial",
     "logo": "assets/teams/imperial-esports.webp"
    },
-   "score": null
+   "score": [
+    "1",
+    "0"
+   ]
   },
   {
    "id": "1797566400-flyquest-stallions",
@@ -2068,15 +2017,15 @@
    "score": null
   },
   {
-   "id": "1797595200-a-definir-hotu",
+   "id": "1797595200-luminosity-gaming-hotu",
    "time": "2026-12-18T12:00:00Z",
    "format": "Bo3",
    "stage": "Playoffs",
    "event": "DraculaN Season 8",
    "a": {
-    "name": "A definir",
-    "short": "A definir",
-    "logo": null
+    "name": "Luminosity Gaming",
+    "short": "LG",
+    "logo": "assets/teams/luminosity-gaming.webp"
    },
    "b": {
     "name": "HOTU",
@@ -2086,15 +2035,51 @@
    "score": null
   },
   {
-   "id": "1797616800-a-definir-saw",
+   "id": "1797607800-ic-esports-b8",
+   "time": "2026-12-18T15:30:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "DraculaN Season 8",
+   "a": {
+    "name": "IC Esports",
+    "short": "IC",
+    "logo": "assets/teams/ic-esports.webp"
+   },
+   "b": {
+    "name": "B8",
+    "short": "B8",
+    "logo": "assets/teams/b8.webp"
+   },
+   "score": null
+  },
+  {
+   "id": "1797607800-heroic-wopa-esport",
+   "time": "2026-12-18T15:30:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "DraculaN Season 8",
+   "a": {
+    "name": "HEROIC",
+    "short": "HEROIC",
+    "logo": "assets/teams/heroic.webp"
+   },
+   "b": {
+    "name": "WOPA Esport",
+    "short": "WOPA",
+    "logo": "assets/teams/wopa-esport.webp"
+   },
+   "score": null
+  },
+  {
+   "id": "1797616800-whitebit-academy-saw",
    "time": "2026-12-18T18:00:00Z",
    "format": "Bo3",
    "stage": "Playoffs",
    "event": "Roman Imperium Cup X",
    "a": {
-    "name": "A definir",
-    "short": "A definir",
-    "logo": null
+    "name": "WhiteBIT Academy",
+    "short": "WBT Acad.",
+    "logo": "assets/teams/whitebit-academy.webp"
    },
    "b": {
     "name": "SAW",
@@ -2104,7 +2089,7 @@
    "score": null
   },
   {
-   "id": "1797616800-magic-a-definir",
+   "id": "1797616800-magic-fnatic",
    "time": "2026-12-18T18:00:00Z",
    "format": "Bo5",
    "stage": "",
@@ -2115,14 +2100,14 @@
     "logo": "assets/teams/magic.webp"
    },
    "b": {
-    "name": "A definir",
-    "short": "A definir",
-    "logo": null
+    "name": "Fnatic",
+    "short": "Fnatic",
+    "logo": "assets/teams/fnatic.webp"
    },
    "score": null
   },
   {
-   "id": "1797622200-alliance-a-definir",
+   "id": "1797622200-alliance-eyeballers",
    "time": "2026-12-18T19:30:00Z",
    "format": "Bo3",
    "stage": "Playoffs",
@@ -2133,9 +2118,9 @@
     "logo": "assets/teams/alliance.webp"
    },
    "b": {
-    "name": "A definir",
-    "short": "A definir",
-    "logo": null
+    "name": "EYEBALLERS",
+    "short": "EYE",
+    "logo": "assets/teams/eyeballers.webp"
    },
    "score": null
   },
