@@ -1,7 +1,7 @@
 {
  "source": "Liquipedia",
  "sourceUrl": "https://liquipedia.net/counterstrike/Liquipedia:Matches",
- "updatedAt": "2026-12-18T21:50:29Z",
+ "updatedAt": "2026-12-19T04:54:50Z",
  "matches": [
   {
    "id": "1796385600-big-nexus-gaming",
@@ -2041,24 +2041,6 @@
    ]
   },
   {
-   "id": "1797595200-luminosity-gaming-hotu",
-   "time": "2026-12-18T12:00:00Z",
-   "format": "Bo3",
-   "stage": "Playoffs",
-   "event": "DraculaN Season 8",
-   "a": {
-    "name": "Luminosity Gaming",
-    "short": "LG",
-    "logo": "assets/teams/luminosity-gaming.webp"
-   },
-   "b": {
-    "name": "HOTU",
-    "short": "HOTU",
-    "logo": "assets/teams/hotu.webp"
-   },
-   "score": null
-  },
-  {
    "id": "1797595800-luminosity-gaming-hotu",
    "time": "2026-12-18T12:10:00Z",
    "format": "Bo3",
@@ -2157,7 +2139,7 @@
    },
    "score": [
     "1",
-    "2"
+    "3"
    ]
   },
   {
@@ -2198,7 +2180,7 @@
     "logo": "assets/teams/bbl-esports.webp"
    },
    "score": [
-    "0",
+    "1",
     "1"
    ]
   },
