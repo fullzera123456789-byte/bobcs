@@ -1,7 +1,7 @@
 {
  "source": "Liquipedia",
  "sourceUrl": "https://liquipedia.net/counterstrike/Liquipedia:Matches",
- "updatedAt": "2026-12-19T04:54:50Z",
+ "updatedAt": "2026-12-19T16:54:43Z",
  "matches": [
   {
    "id": "1796385600-big-nexus-gaming",
@@ -879,27 +879,6 @@
     "name": "Natus Vincere",
     "short": "NAVI",
     "logo": "assets/teams/natus-vincere.webp"
-   },
-   "score": [
-    "0",
-    "2"
-   ]
-  },
-  {
-   "id": "1797066000-team-spirit-academy-green-natus-vincere-junior",
-   "time": "2026-12-12T09:00:00Z",
-   "format": "Bo3",
-   "stage": "Group D",
-   "event": "EU Pro League Series 11",
-   "a": {
-    "name": "Team Spirit Academy Green",
-    "short": "TSAG",
-    "logo": "assets/teams/team-spirit-academy-green.webp"
-   },
-   "b": {
-    "name": "Natus Vincere Junior",
-    "short": "NAVI Jr.",
-    "logo": "assets/teams/natus-vincere-junior.webp"
    },
    "score": [
     "0",
@@ -2104,24 +2083,6 @@
    ]
   },
   {
-   "id": "1797615000-whitebit-academy-saw",
-   "time": "2026-12-18T17:30:00Z",
-   "format": "Bo3",
-   "stage": "Playoffs",
-   "event": "Roman Imperium Cup X",
-   "a": {
-    "name": "WhiteBIT Academy",
-    "short": "WBT Acad.",
-    "logo": "assets/teams/whitebit-academy.webp"
-   },
-   "b": {
-    "name": "SAW",
-    "short": "SAW",
-    "logo": "assets/teams/saw.webp"
-   },
-   "score": null
-  },
-  {
    "id": "1797616800-magic-fnatic",
    "time": "2026-12-18T18:00:00Z",
    "format": "Bo5",
@@ -2180,7 +2141,7 @@
     "logo": "assets/teams/bbl-esports.webp"
    },
    "score": [
-    "1",
+    "2",
     "1"
    ]
   },
@@ -2221,7 +2182,10 @@
     "short": "BARCA",
     "logo": "assets/teams/barca-esports.webp"
    },
-   "score": null
+   "score": [
+    "3",
+    "1"
+   ]
   },
   {
    "id": "1797652800-lynn-vision-gaming-100ra",
@@ -2239,7 +2203,73 @@
     "short": "100RA",
     "logo": "assets/teams/100ra.webp"
    },
-   "score": null
+   "score": [
+    "8",
+    "13"
+   ]
+  },
+  {
+   "id": "1797667200-lynn-vision-gaming-6yubojlbl",
+   "time": "2026-12-19T08:00:00Z",
+   "format": "Bo3",
+   "stage": "Group B",
+   "event": "eXTREMESLAND 2026",
+   "a": {
+    "name": "Lynn Vision Gaming",
+    "short": "LVG",
+    "logo": "assets/teams/lynn-vision-gaming.webp"
+   },
+   "b": {
+    "name": "6yuBoJlbl",
+    "short": "6yuB",
+    "logo": "assets/teams/6yubojlbl.webp"
+   },
+   "score": [
+    "2",
+    "1"
+   ]
+  },
+  {
+   "id": "1797680700-100ra-lynn-vision-gaming",
+   "time": "2026-12-19T11:45:00Z",
+   "format": "Bo3",
+   "stage": "Group B",
+   "event": "eXTREMESLAND 2026",
+   "a": {
+    "name": "100RA",
+    "short": "100RA",
+    "logo": "assets/teams/100ra.webp"
+   },
+   "b": {
+    "name": "Lynn Vision Gaming",
+    "short": "LVG",
+    "logo": "assets/teams/lynn-vision-gaming.webp"
+   },
+   "score": [
+    "2",
+    "1"
+   ]
+  },
+  {
+   "id": "1797681600-b8-hotu",
+   "time": "2026-12-19T12:00:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "DraculaN Season 8",
+   "a": {
+    "name": "B8",
+    "short": "B8",
+    "logo": "assets/teams/b8.webp"
+   },
+   "b": {
+    "name": "HOTU",
+    "short": "HOTU",
+    "logo": "assets/teams/hotu.webp"
+   },
+   "score": [
+    "2",
+    "1"
+   ]
   },
   {
    "id": "1797685200-eyeballers-kappa-bar",
@@ -2257,7 +2287,10 @@
     "short": "Kappa",
     "logo": "assets/teams/kappa-bar.webp"
    },
-   "score": null
+   "score": [
+    "2",
+    "0"
+   ]
   },
   {
    "id": "1797692400-saw-a-definir",
@@ -2296,6 +2329,48 @@
    "score": null
   },
   {
+   "id": "1797694800-ic-esports-heroic",
+   "time": "2026-12-19T15:40:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "DraculaN Season 8",
+   "a": {
+    "name": "IC Esports",
+    "short": "IC",
+    "logo": "assets/teams/ic-esports.webp"
+   },
+   "b": {
+    "name": "HEROIC",
+    "short": "HEROIC",
+    "logo": "assets/teams/heroic.webp"
+   },
+   "score": [
+    "0",
+    "1"
+   ]
+  },
+  {
+   "id": "1797696000-saw-big-academy",
+   "time": "2026-12-19T16:00:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "Roman Imperium Cup X",
+   "a": {
+    "name": "SAW",
+    "short": "SAW",
+    "logo": "assets/teams/saw.webp"
+   },
+   "b": {
+    "name": "BIG Academy",
+    "short": "BIG.A",
+    "logo": "assets/teams/big-academy.webp"
+   },
+   "score": [
+    "0",
+    "0"
+   ]
+  },
+  {
    "id": "1797696000-9z-team-la-falconeta",
    "time": "2026-12-19T16:00:00Z",
    "format": "Bo3",
@@ -2311,7 +2386,10 @@
     "short": "LAFALC",
     "logo": "assets/teams/la-falconeta.webp"
    },
-   "score": null
+   "score": [
+    "0",
+    "0"
+   ]
   },
   {
    "id": "1797699600-alliance-johnny-speeds",
@@ -2332,8 +2410,8 @@
    "score": null
   },
   {
-   "id": "1797703200-b8-a-definir",
-   "time": "2026-12-19T18:00:00Z",
+   "id": "1797706800-b8-whitebit-team",
+   "time": "2026-12-19T19:00:00Z",
    "format": "Bo3",
    "stage": "Playoffs",
    "event": "DraculaN Season 8",
@@ -2343,14 +2421,14 @@
     "logo": "assets/teams/b8.webp"
    },
    "b": {
-    "name": "A definir",
-    "short": "A definir",
-    "logo": null
+    "name": "WhiteBIT Team",
+    "short": "WBT",
+    "logo": "assets/teams/whitebit-team.webp"
    },
    "score": null
   },
   {
-   "id": "1797739200-tyloo-a-definir",
+   "id": "1797739200-tyloo-100ra",
    "time": "2026-12-20T04:00:00Z",
    "format": "Bo3",
    "stage": "Playoffs",
@@ -2361,14 +2439,14 @@
     "logo": "assets/teams/tyloo.webp"
    },
    "b": {
-    "name": "A definir",
-    "short": "A definir",
-    "logo": null
+    "name": "100RA",
+    "short": "100RA",
+    "logo": "assets/teams/100ra.webp"
    },
    "score": null
   },
   {
-   "id": "1797750000-flyquest-a-definir",
+   "id": "1797750000-flyquest-bc-game-esports",
    "time": "2026-12-20T07:00:00Z",
    "format": "Bo3",
    "stage": "Playoffs",
@@ -2379,9 +2457,9 @@
     "logo": "assets/teams/flyquest.webp"
    },
    "b": {
-    "name": "A definir",
-    "short": "A definir",
-    "logo": null
+    "name": "BC.Game Esports",
+    "short": "BC.Game",
+    "logo": "assets/teams/bc-game-esports.webp"
    },
    "score": null
   },
