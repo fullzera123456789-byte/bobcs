@@ -1,7 +1,7 @@
 {
  "source": "Liquipedia",
  "sourceUrl": "https://liquipedia.net/counterstrike/Liquipedia:Matches",
- "updatedAt": "2026-12-19T16:54:43Z",
+ "updatedAt": "2026-12-19T21:09:36Z",
  "matches": [
   {
    "id": "1796385600-big-nexus-gaming",
@@ -2346,7 +2346,7 @@
    },
    "score": [
     "0",
-    "1"
+    "2"
    ]
   },
   {
@@ -2366,7 +2366,7 @@
     "logo": "assets/teams/big-academy.webp"
    },
    "score": [
-    "0",
+    "2",
     "0"
    ]
   },
@@ -2392,6 +2392,27 @@
    ]
   },
   {
+   "id": "1797697500-9z-team-la-falconeta",
+   "time": "2026-12-19T16:25:00Z",
+   "format": "Bo3",
+   "stage": "",
+   "event": "Punto Gamers Cup 2026 Season 2",
+   "a": {
+    "name": "9z Team",
+    "short": "9z",
+    "logo": "assets/teams/9z-team.webp"
+   },
+   "b": {
+    "name": "LA FALCONETA",
+    "short": "LAFALC",
+    "logo": "assets/teams/la-falconeta.webp"
+   },
+   "score": [
+    "2",
+    "0"
+   ]
+  },
+  {
    "id": "1797699600-alliance-johnny-speeds",
    "time": "2026-12-19T17:00:00Z",
    "format": "Bo5",
@@ -2410,6 +2431,27 @@
    "score": null
   },
   {
+   "id": "1797700200-alliance-johnny-speeds",
+   "time": "2026-12-19T17:10:00Z",
+   "format": "Bo5",
+   "stage": "Playoffs",
+   "event": "Svenska Cupen 2026",
+   "a": {
+    "name": "Alliance",
+    "short": "Alliance",
+    "logo": "assets/teams/alliance.webp"
+   },
+   "b": {
+    "name": "Johnny Speeds",
+    "short": "JS",
+    "logo": "assets/teams/johnny-speeds.webp"
+   },
+   "score": [
+    "2",
+    "1"
+   ]
+  },
+  {
    "id": "1797706800-b8-whitebit-team",
    "time": "2026-12-19T19:00:00Z",
    "format": "Bo3",
@@ -2424,6 +2466,27 @@
     "name": "WhiteBIT Team",
     "short": "WBT",
     "logo": "assets/teams/whitebit-team.webp"
+   },
+   "score": [
+    "2",
+    "0"
+   ]
+  },
+  {
+   "id": "1797721200-9z-team-a-definir",
+   "time": "2026-12-19T23:00:00Z",
+   "format": "Bo3",
+   "stage": "",
+   "event": "Punto Gamers Cup 2026 Season 2",
+   "a": {
+    "name": "9z Team",
+    "short": "9z",
+    "logo": "assets/teams/9z-team.webp"
+   },
+   "b": {
+    "name": "A definir",
+    "short": "A definir",
+    "logo": null
    },
    "score": null
   },
@@ -2464,6 +2527,24 @@
    "score": null
   },
   {
+   "id": "1797764400-ic-esports-b8",
+   "time": "2026-12-20T11:00:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "DraculaN Season 8",
+   "a": {
+    "name": "IC Esports",
+    "short": "IC",
+    "logo": "assets/teams/ic-esports.webp"
+   },
+   "b": {
+    "name": "B8",
+    "short": "B8",
+    "logo": "assets/teams/b8.webp"
+   },
+   "score": null
+  },
+  {
    "id": "1797766200-natus-vincere-junior-quazar",
    "time": "2026-12-20T11:30:00Z",
    "format": "Bo3",
@@ -2478,6 +2559,24 @@
     "name": "QUAZAR",
     "short": "QUAZAR",
     "logo": "assets/teams/quazar.webp"
+   },
+   "score": null
+  },
+  {
+   "id": "1797780600-heroic-a-definir",
+   "time": "2026-12-20T15:30:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "DraculaN Season 8",
+   "a": {
+    "name": "HEROIC",
+    "short": "HEROIC",
+    "logo": "assets/teams/heroic.webp"
+   },
+   "b": {
+    "name": "A definir",
+    "short": "A definir",
+    "logo": null
    },
    "score": null
   },
