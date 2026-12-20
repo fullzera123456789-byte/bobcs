@@ -1,7 +1,7 @@
 {
  "source": "Liquipedia",
  "sourceUrl": "https://liquipedia.net/counterstrike/Liquipedia:Matches",
- "updatedAt": "2026-12-20T17:09:49Z",
+ "updatedAt": "2026-12-20T21:26:34Z",
  "matches": [
   {
    "id": "1796385600-big-nexus-gaming",
@@ -2601,7 +2601,7 @@
    },
    "score": [
     "1",
-    "1"
+    "2"
    ]
   },
   {
@@ -2623,6 +2623,27 @@
    "score": null
   },
   {
+   "id": "1797789900-heroic-b8",
+   "time": "2026-12-20T18:05:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "DraculaN Season 8",
+   "a": {
+    "name": "HEROIC",
+    "short": "HEROIC",
+    "logo": "assets/teams/heroic.webp"
+   },
+   "b": {
+    "name": "B8",
+    "short": "B8",
+    "logo": "assets/teams/b8.webp"
+   },
+   "score": [
+    "2",
+    "0"
+   ]
+  },
+  {
    "id": "1797795000-9z-team-a-definir",
    "time": "2026-12-20T19:30:00Z",
    "format": "Bo3",
@@ -2639,6 +2660,27 @@
     "logo": null
    },
    "score": null
+  },
+  {
+   "id": "1797796800-9z-team-papagaio",
+   "time": "2026-12-20T20:00:00Z",
+   "format": "Bo3",
+   "stage": "",
+   "event": "Punto Gamers Cup 2026 Season 2",
+   "a": {
+    "name": "9z Team",
+    "short": "9z",
+    "logo": "assets/teams/9z-team.webp"
+   },
+   "b": {
+    "name": "PAPAGAIO",
+    "short": "PAPA",
+    "logo": "assets/teams/papagaio.webp"
+   },
+   "score": [
+    "1",
+    "0"
+   ]
   },
   {
    "id": "1797852600-glitch-agency-natus-vincere-junior",
