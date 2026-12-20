@@ -1,7 +1,7 @@
 {
  "source": "Liquipedia",
  "sourceUrl": "https://liquipedia.net/counterstrike/FURIA/Matches",
- "updatedAt": "2026-12-20T11:57:23Z",
+ "updatedAt": "2026-12-20T17:10:21Z",
  "team": {
   "name": "FURIA",
   "logo": "assets/teams/furia.webp",
@@ -175,7 +175,7 @@
    "record": "2V · 2D"
   },
   {
-   "name": "BLAST/Rivals/2026/Fall",
+   "name": "BLAST/Rivals/2026/Hong Kong",
    "start": "2026-11-11",
    "end": "2026-11-15",
    "placement": null,
@@ -1479,7 +1479,7 @@
    "time": "2026-11-11T02:00:00Z",
    "format": "",
    "stage": "",
-   "event": "BLAST/Rivals/2026/Fall",
+   "event": "BLAST/Rivals/2026/Hong Kong",
    "opponent": {
     "name": "Legacy",
     "short": "Legacy",
@@ -1494,7 +1494,7 @@
    "time": "2026-11-12T04:00:00Z",
    "format": "",
    "stage": "",
-   "event": "BLAST/Rivals/2026/Fall",
+   "event": "BLAST/Rivals/2026/Hong Kong",
    "opponent": {
     "name": "Team Vitality",
     "short": "Team Vitality",
@@ -1509,7 +1509,7 @@
    "time": "2026-11-14T10:35:00Z",
    "format": "",
    "stage": "",
-   "event": "BLAST/Rivals/2026/Fall",
+   "event": "BLAST/Rivals/2026/Hong Kong",
    "opponent": {
     "name": "Team Falcons",
     "short": "Team Falcons",
@@ -1524,7 +1524,7 @@
    "time": "2026-11-15T08:00:00Z",
    "format": "",
    "stage": "",
-   "event": "BLAST/Rivals/2026/Fall",
+   "event": "BLAST/Rivals/2026/Hong Kong",
    "opponent": {
     "name": "Team Spirit",
     "short": "Team Spirit",

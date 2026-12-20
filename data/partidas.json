@@ -1,7 +1,7 @@
 {
  "source": "Liquipedia",
  "sourceUrl": "https://liquipedia.net/counterstrike/Liquipedia:Matches",
- "updatedAt": "2026-12-20T11:56:51Z",
+ "updatedAt": "2026-12-20T17:09:49Z",
  "matches": [
   {
    "id": "1796385600-big-nexus-gaming",
@@ -2579,8 +2579,8 @@
     "logo": "assets/teams/quazar.webp"
    },
    "score": [
-    "0",
-    "0"
+    "2",
+    "1"
    ]
   },
   {
@@ -2599,7 +2599,10 @@
     "short": "B8",
     "logo": "assets/teams/b8.webp"
    },
-   "score": null
+   "score": [
+    "1",
+    "1"
+   ]
   },
   {
    "id": "1797789600-heroic-a-definir",
@@ -2634,6 +2637,24 @@
     "name": "A definir",
     "short": "A definir",
     "logo": null
+   },
+   "score": null
+  },
+  {
+   "id": "1797852600-glitch-agency-natus-vincere-junior",
+   "time": "2026-12-21T11:30:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "EU Pro League Series 11",
+   "a": {
+    "name": "Glitch Agency",
+    "short": "Glitch",
+    "logo": "assets/teams/glitch-agency.webp"
+   },
+   "b": {
+    "name": "Natus Vincere Junior",
+    "short": "NAVI Jr.",
+    "logo": "assets/teams/natus-vincere-junior.webp"
    },
    "score": null
   },
