@@ -1,7 +1,7 @@
 {
  "source": "Liquipedia",
  "sourceUrl": "https://liquipedia.net/counterstrike/Liquipedia:Matches",
- "updatedAt": "2026-12-19T21:09:36Z",
+ "updatedAt": "2026-12-20T04:44:27Z",
  "matches": [
   {
    "id": "1796385600-big-nexus-gaming",
@@ -2293,42 +2293,6 @@
    ]
   },
   {
-   "id": "1797692400-saw-a-definir",
-   "time": "2026-12-19T15:00:00Z",
-   "format": "Bo3",
-   "stage": "Playoffs",
-   "event": "Roman Imperium Cup X",
-   "a": {
-    "name": "SAW",
-    "short": "SAW",
-    "logo": "assets/teams/saw.webp"
-   },
-   "b": {
-    "name": "A definir",
-    "short": "A definir",
-    "logo": null
-   },
-   "score": null
-  },
-  {
-   "id": "1797694200-ic-esports-heroic",
-   "time": "2026-12-19T15:30:00Z",
-   "format": "Bo3",
-   "stage": "Playoffs",
-   "event": "DraculaN Season 8",
-   "a": {
-    "name": "IC Esports",
-    "short": "IC",
-    "logo": "assets/teams/ic-esports.webp"
-   },
-   "b": {
-    "name": "HEROIC",
-    "short": "HEROIC",
-    "logo": "assets/teams/heroic.webp"
-   },
-   "score": null
-  },
-  {
    "id": "1797694800-ic-esports-heroic",
    "time": "2026-12-19T15:40:00Z",
    "format": "Bo3",
@@ -2447,7 +2411,7 @@
     "logo": "assets/teams/johnny-speeds.webp"
    },
    "score": [
-    "2",
+    "3",
     "1"
    ]
   },
@@ -2470,6 +2434,27 @@
    "score": [
     "2",
     "0"
+   ]
+  },
+  {
+   "id": "1797717600-9z-team-shinden",
+   "time": "2026-12-19T22:00:00Z",
+   "format": "Bo3",
+   "stage": "",
+   "event": "Punto Gamers Cup 2026 Season 2",
+   "a": {
+    "name": "9z Team",
+    "short": "9z",
+    "logo": "assets/teams/9z-team.webp"
+   },
+   "b": {
+    "name": "ShindeN",
+    "short": "ShindeN",
+    "logo": "assets/teams/shinden.webp"
+   },
+   "score": [
+    "0",
+    "2"
    ]
   },
   {
@@ -2581,6 +2566,24 @@
    "score": null
   },
   {
+   "id": "1797795000-9z-team-a-definir",
+   "time": "2026-12-20T19:30:00Z",
+   "format": "Bo3",
+   "stage": "",
+   "event": "Punto Gamers Cup 2026 Season 2",
+   "a": {
+    "name": "9z Team",
+    "short": "9z",
+    "logo": "assets/teams/9z-team.webp"
+   },
+   "b": {
+    "name": "A definir",
+    "short": "A definir",
+    "logo": null
+   },
+   "score": null
+  },
+  {
    "id": "1798167600-lynn-vision-gaming-dqzs",
    "time": "2026-12-25T03:00:00Z",
    "format": "Bo3",
@@ -2595,6 +2598,24 @@
     "name": "DQZS",
     "short": "DQZS",
     "logo": "assets/teams/dqzs.webp"
+   },
+   "score": null
+  },
+  {
+   "id": "1798210800-team-nemesis-young27",
+   "time": "2026-12-25T15:00:00Z",
+   "format": "Bo3",
+   "stage": "",
+   "event": "CyberClash Season 3",
+   "a": {
+    "name": "Team Nemesis",
+    "short": "Nemesis",
+    "logo": "assets/teams/team-nemesis.webp"
+   },
+   "b": {
+    "name": "Young27",
+    "short": "Young27",
+    "logo": "assets/teams/young27.webp"
    },
    "score": null
   }
