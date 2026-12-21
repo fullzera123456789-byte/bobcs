@@ -1,7 +1,7 @@
 {
  "source": "Liquipedia",
  "sourceUrl": "https://liquipedia.net/counterstrike/Liquipedia:Matches",
- "updatedAt": "2026-12-20T21:26:34Z",
+ "updatedAt": "2026-12-21T05:14:59Z",
  "matches": [
   {
    "id": "1796385600-big-nexus-gaming",
@@ -2545,24 +2545,6 @@
    ]
   },
   {
-   "id": "1797764400-ic-esports-b8",
-   "time": "2026-12-20T11:00:00Z",
-   "format": "Bo3",
-   "stage": "Playoffs",
-   "event": "DraculaN Season 8",
-   "a": {
-    "name": "IC Esports",
-    "short": "IC",
-    "logo": "assets/teams/ic-esports.webp"
-   },
-   "b": {
-    "name": "B8",
-    "short": "B8",
-    "logo": "assets/teams/b8.webp"
-   },
-   "score": null
-  },
-  {
    "id": "1797766200-natus-vincere-junior-quazar",
    "time": "2026-12-20T11:30:00Z",
    "format": "Bo3",
@@ -2678,8 +2660,29 @@
     "logo": "assets/teams/papagaio.webp"
    },
    "score": [
-    "1",
+    "2",
     "0"
+   ]
+  },
+  {
+   "id": "1797806400-shinden-9z-team",
+   "time": "2026-12-20T22:40:00Z",
+   "format": "Bo3",
+   "stage": "",
+   "event": "Punto Gamers Cup 2026 Season 2",
+   "a": {
+    "name": "ShindeN",
+    "short": "ShindeN",
+    "logo": "assets/teams/shinden.webp"
+   },
+   "b": {
+    "name": "9z Team",
+    "short": "9z",
+    "logo": "assets/teams/9z-team.webp"
+   },
+   "score": [
+    "2",
+    "1"
    ]
   },
   {
