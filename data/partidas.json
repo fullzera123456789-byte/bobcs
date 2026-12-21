@@ -1,7 +1,7 @@
 {
  "source": "Liquipedia",
  "sourceUrl": "https://liquipedia.net/counterstrike/Liquipedia:Matches",
- "updatedAt": "2026-12-21T14:54:19Z",
+ "updatedAt": "2026-12-21T22:29:23Z",
  "matches": [
   {
    "id": "1796385600-big-nexus-gaming",
@@ -1030,27 +1030,6 @@
    "score": [
     "1",
     "2"
-   ]
-  },
-  {
-   "id": "1797273300-team-nemesis-ic-academy",
-   "time": "2026-12-14T18:35:00Z",
-   "format": "Bo3",
-   "stage": "",
-   "event": "ECL Season 52: Europe",
-   "a": {
-    "name": "Team Nemesis",
-    "short": "Nemesis",
-    "logo": "assets/teams/team-nemesis.webp"
-   },
-   "b": {
-    "name": "IC Academy",
-    "short": "IC.Acad",
-    "logo": "assets/teams/ic-academy.webp"
-   },
-   "score": [
-    "2",
-    "0"
    ]
   },
   {
@@ -2624,9 +2603,27 @@
     "logo": "assets/teams/natus-vincere-junior.webp"
    },
    "score": [
-    "0",
-    "1"
+    "1",
+    "2"
    ]
+  },
+  {
+   "id": "1798016400-fire-flux-esports-natus-vincere-junior",
+   "time": "2026-12-23T09:00:00Z",
+   "format": "Bo5",
+   "stage": "Playoffs",
+   "event": "EU Pro League Series 11",
+   "a": {
+    "name": "Fire Flux Esports",
+    "short": "Fire Flux",
+    "logo": "assets/teams/fire-flux-esports.webp"
+   },
+   "b": {
+    "name": "Natus Vincere Junior",
+    "short": "NAVI Jr.",
+    "logo": "assets/teams/natus-vincere-junior.webp"
+   },
+   "score": null
   },
   {
    "id": "1798167600-lynn-vision-gaming-dqzs",
