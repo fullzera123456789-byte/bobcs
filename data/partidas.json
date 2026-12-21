@@ -1,7 +1,7 @@
 {
  "source": "Liquipedia",
  "sourceUrl": "https://liquipedia.net/counterstrike/Liquipedia:Matches",
- "updatedAt": "2026-12-21T05:14:59Z",
+ "updatedAt": "2026-12-21T14:54:19Z",
  "matches": [
   {
    "id": "1796385600-big-nexus-gaming",
@@ -949,27 +949,6 @@
    ]
   },
   {
-   "id": "1797247800-prestige-esport-natus-vincere-junior",
-   "time": "2026-12-14T11:30:00Z",
-   "format": "Bo3",
-   "stage": "Group D",
-   "event": "EU Pro League Series 11",
-   "a": {
-    "name": "Prestige Esport",
-    "short": "Prestige",
-    "logo": "assets/teams/prestige-esport.webp"
-   },
-   "b": {
-    "name": "Natus Vincere Junior",
-    "short": "NAVI Jr.",
-    "logo": "assets/teams/natus-vincere-junior.webp"
-   },
-   "score": [
-    "0",
-    "2"
-   ]
-  },
-  {
    "id": "1797256800-fnatic-velqor",
    "time": "2026-12-14T14:00:00Z",
    "format": "Bo3",
@@ -988,27 +967,6 @@
    "score": [
     "2",
     "0"
-   ]
-  },
-  {
-   "id": "1797256800-team-nemesis-s-kerorg",
-   "time": "2026-12-14T14:00:00Z",
-   "format": "Bo3",
-   "stage": "",
-   "event": "ECL Season 52: Europe",
-   "a": {
-    "name": "Team Nemesis",
-    "short": "Nemesis",
-    "logo": "assets/teams/team-nemesis.webp"
-   },
-   "b": {
-    "name": "Sökerorg",
-    "short": "Sökerorg",
-    "logo": "assets/teams/s-kerorg.webp"
-   },
-   "score": [
-    "2",
-    "1"
    ]
   },
   {
@@ -2587,24 +2545,6 @@
    ]
   },
   {
-   "id": "1797789600-heroic-a-definir",
-   "time": "2026-12-20T18:00:00Z",
-   "format": "Bo3",
-   "stage": "Playoffs",
-   "event": "DraculaN Season 8",
-   "a": {
-    "name": "HEROIC",
-    "short": "HEROIC",
-    "logo": "assets/teams/heroic.webp"
-   },
-   "b": {
-    "name": "A definir",
-    "short": "A definir",
-    "logo": null
-   },
-   "score": null
-  },
-  {
    "id": "1797789900-heroic-b8",
    "time": "2026-12-20T18:05:00Z",
    "format": "Bo3",
@@ -2624,24 +2564,6 @@
     "2",
     "0"
    ]
-  },
-  {
-   "id": "1797795000-9z-team-a-definir",
-   "time": "2026-12-20T19:30:00Z",
-   "format": "Bo3",
-   "stage": "",
-   "event": "Punto Gamers Cup 2026 Season 2",
-   "a": {
-    "name": "9z Team",
-    "short": "9z",
-    "logo": "assets/teams/9z-team.webp"
-   },
-   "b": {
-    "name": "A definir",
-    "short": "A definir",
-    "logo": null
-   },
-   "score": null
   },
   {
    "id": "1797796800-9z-team-papagaio",
@@ -2701,7 +2623,10 @@
     "short": "NAVI Jr.",
     "logo": "assets/teams/natus-vincere-junior.webp"
    },
-   "score": null
+   "score": [
+    "0",
+    "1"
+   ]
   },
   {
    "id": "1798167600-lynn-vision-gaming-dqzs",
