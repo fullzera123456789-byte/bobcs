@@ -1,7 +1,7 @@
 {
  "source": "Liquipedia",
  "sourceUrl": "https://liquipedia.net/counterstrike/FURIA/Matches",
- "updatedAt": "2026-12-22T06:32:41Z",
+ "updatedAt": "2026-12-22T16:38:52Z",
  "team": {
   "name": "FURIA",
   "logo": "assets/teams/furia.webp",
@@ -15,7 +15,7 @@
  },
  "events": [
   {
-   "name": "BLAST/Bounty/2026/Season 1/Qualifier",
+   "name": "BLAST/Bounty/2026/Season 1/Online",
    "start": "2026-01-16",
    "end": "2026-01-18",
    "placement": null,
@@ -103,7 +103,7 @@
    "record": "2V · 1D"
   },
   {
-   "name": "BLAST/Bounty/2026/Season 2/Qualifier",
+   "name": "BLAST/Bounty/2026/Season 2/Online",
    "start": "2026-07-24",
    "end": "2026-07-24",
    "placement": null,
@@ -204,7 +204,7 @@
    "time": "2026-01-16T17:00:00Z",
    "format": "",
    "stage": "",
-   "event": "BLAST/Bounty/2026/Season 1/Qualifier",
+   "event": "BLAST/Bounty/2026/Season 1/Online",
    "opponent": {
     "name": "9INE",
     "short": "9INE",
@@ -219,7 +219,7 @@
    "time": "2026-01-18T18:05:00Z",
    "format": "",
    "stage": "",
-   "event": "BLAST/Bounty/2026/Season 1/Qualifier",
+   "event": "BLAST/Bounty/2026/Season 1/Online",
    "opponent": {
     "name": "FUT Esports",
     "short": "FUT Esports",
@@ -849,7 +849,7 @@
    "time": "2026-07-24T18:00:00Z",
    "format": "",
    "stage": "",
-   "event": "BLAST/Bounty/2026/Season 2/Qualifier",
+   "event": "BLAST/Bounty/2026/Season 2/Online",
    "opponent": {
     "name": "DENDELE CS",
     "short": "DENDELE CS",
