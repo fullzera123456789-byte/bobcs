@@ -1,7 +1,7 @@
 {
  "source": "Liquipedia",
  "sourceUrl": "https://liquipedia.net/counterstrike/Liquipedia:Matches",
- "updatedAt": "2026-12-23T05:47:48Z",
+ "updatedAt": "2026-12-23T20:34:06Z",
  "matches": [
   {
    "id": "1796385600-big-nexus-gaming",
@@ -1180,48 +1180,6 @@
    ]
   },
   {
-   "id": "1797422400-ic-esports-illyrians",
-   "time": "2026-12-16T12:00:00Z",
-   "format": "Bo3",
-   "stage": "Group A",
-   "event": "DraculaN Season 8",
-   "a": {
-    "name": "IC Esports",
-    "short": "IC",
-    "logo": "assets/teams/ic-esports.webp"
-   },
-   "b": {
-    "name": "ILLYRIANS",
-    "short": "ILLYRIANS",
-    "logo": "assets/teams/illyrians.webp"
-   },
-   "score": [
-    "2",
-    "0"
-   ]
-  },
-  {
-   "id": "1797426000-eyeballers-brb-shooters",
-   "time": "2026-12-16T13:00:00Z",
-   "format": "Bo3",
-   "stage": "Group B",
-   "event": "Svenska Cupen 2026",
-   "a": {
-    "name": "EYEBALLERS",
-    "short": "EYE",
-    "logo": "assets/teams/eyeballers.webp"
-   },
-   "b": {
-    "name": "BRB SHOOTERS",
-    "short": "BRBS",
-    "logo": "assets/teams/brb-shooters.webp"
-   },
-   "score": [
-    "2",
-    "0"
-   ]
-  },
-  {
    "id": "1797429600-fnatic-metizport",
    "time": "2026-12-16T14:00:00Z",
    "format": "Bo3",
@@ -1327,69 +1285,6 @@
    ]
   },
   {
-   "id": "1797444000-team-nemesis-s-kerorg",
-   "time": "2026-12-16T18:00:00Z",
-   "format": "Bo3",
-   "stage": "",
-   "event": "ECL Season 52: Europe",
-   "a": {
-    "name": "Team Nemesis",
-    "short": "Nemesis",
-    "logo": "assets/teams/team-nemesis.webp"
-   },
-   "b": {
-    "name": "Sökerorg",
-    "short": "Sökerorg",
-    "logo": "assets/teams/s-kerorg.webp"
-   },
-   "score": [
-    "1",
-    "1"
-   ]
-  },
-  {
-   "id": "1797446100-team-nemesis-s-kerorg",
-   "time": "2026-12-16T18:35:00Z",
-   "format": "Bo3",
-   "stage": "",
-   "event": "ECL Season 52: Europe",
-   "a": {
-    "name": "Team Nemesis",
-    "short": "Nemesis",
-    "logo": "assets/teams/team-nemesis.webp"
-   },
-   "b": {
-    "name": "Sökerorg",
-    "short": "Sökerorg",
-    "logo": "assets/teams/s-kerorg.webp"
-   },
-   "score": [
-    "1",
-    "2"
-   ]
-  },
-  {
-   "id": "1797447600-ic-esports-pure",
-   "time": "2026-12-16T19:00:00Z",
-   "format": "Bo3",
-   "stage": "Playoffs",
-   "event": "DraculaN Season 8",
-   "a": {
-    "name": "IC Esports",
-    "short": "IC",
-    "logo": "assets/teams/ic-esports.webp"
-   },
-   "b": {
-    "name": "PURE",
-    "short": "PURE",
-    "logo": "assets/teams/pure.webp"
-   },
-   "score": [
-    "2",
-    "1"
-   ]
-  },
-  {
    "id": "1797447600-whitebit-team-hotu",
    "time": "2026-12-16T19:00:00Z",
    "format": "Bo3",
@@ -1429,27 +1324,6 @@
    "score": [
     "2",
     "0"
-   ]
-  },
-  {
-   "id": "1797447600-eyeballers-johnny-speeds",
-   "time": "2026-12-16T19:00:00Z",
-   "format": "Bo3",
-   "stage": "Group B",
-   "event": "Svenska Cupen 2026",
-   "a": {
-    "name": "EYEBALLERS",
-    "short": "EYE",
-    "logo": "assets/teams/eyeballers.webp"
-   },
-   "b": {
-    "name": "Johnny Speeds",
-    "short": "JS",
-    "logo": "assets/teams/johnny-speeds.webp"
-   },
-   "score": [
-    "1",
-    "2"
    ]
   },
   {
@@ -2623,7 +2497,10 @@
     "short": "NAVI Jr.",
     "logo": "assets/teams/natus-vincere-junior.webp"
    },
-   "score": null
+   "score": [
+    "3",
+    "0"
+   ]
   },
   {
    "id": "1798167600-lynn-vision-gaming-dqzs",
