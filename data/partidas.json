@@ -1,7 +1,7 @@
 {
  "source": "Liquipedia",
  "sourceUrl": "https://liquipedia.net/counterstrike/Liquipedia:Matches",
- "updatedAt": "2026-12-24T01:20:11Z",
+ "updatedAt": "2026-12-25T01:13:41Z",
  "matches": [
   {
    "id": "1796385600-big-nexus-gaming",
@@ -1387,27 +1387,6 @@
    "score": [
     "FF",
     "W"
-   ]
-  },
-  {
-   "id": "1797505200-abt-esports-saw",
-   "time": "2026-12-17T11:00:00Z",
-   "format": "Bo3",
-   "stage": "Playoffs",
-   "event": "Roman Imperium Cup X",
-   "a": {
-    "name": "ABT Esports",
-    "short": "ABT",
-    "logo": "assets/teams/abt-esports.webp"
-   },
-   "b": {
-    "name": "SAW",
-    "short": "SAW",
-    "logo": "assets/teams/saw.webp"
-   },
-   "score": [
-    "0",
-    "2"
    ]
   },
   {
