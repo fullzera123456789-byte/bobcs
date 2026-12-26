@@ -1,7 +1,7 @@
 {
  "source": "Liquipedia",
  "sourceUrl": "https://liquipedia.net/counterstrike/Liquipedia:Matches",
- "updatedAt": "2026-12-26T17:36:51Z",
+ "updatedAt": "2026-12-26T21:39:10Z",
  "matches": [
   {
    "id": "1796385600-big-nexus-gaming",
@@ -2580,8 +2580,26 @@
    },
    "score": [
     "0",
-    "1"
+    "2"
    ]
+  },
+  {
+   "id": "1798372800-luntiki-team-nemesis",
+   "time": "2026-12-27T12:00:00Z",
+   "format": "Bo3",
+   "stage": "",
+   "event": "CyberClash Season 3",
+   "a": {
+    "name": "LUNTIKI",
+    "short": "LUNTIKI",
+    "logo": "assets/teams/luntiki.webp"
+   },
+   "b": {
+    "name": "Team Nemesis",
+    "short": "Nemesis",
+    "logo": "assets/teams/team-nemesis.webp"
+   },
+   "score": null
   },
   {
    "id": "1798426800-lynn-vision-gaming-a-definir",
