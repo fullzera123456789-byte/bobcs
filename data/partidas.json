@@ -1,7 +1,7 @@
 {
  "source": "Liquipedia",
  "sourceUrl": "https://liquipedia.net/counterstrike/Liquipedia:Matches",
- "updatedAt": "2026-12-26T01:02:56Z",
+ "updatedAt": "2026-12-26T09:42:15Z",
  "matches": [
   {
    "id": "1796385600-big-nexus-gaming",
@@ -2503,24 +2503,6 @@
    ]
   },
   {
-   "id": "1798210800-team-nemesis-young27",
-   "time": "2026-12-25T15:00:00Z",
-   "format": "Bo3",
-   "stage": "",
-   "event": "CyberClash Season 3",
-   "a": {
-    "name": "Team Nemesis",
-    "short": "Nemesis",
-    "logo": "assets/teams/team-nemesis.webp"
-   },
-   "b": {
-    "name": "Young27",
-    "short": "Young27",
-    "logo": "assets/teams/young27.webp"
-   },
-   "score": null
-  },
-  {
    "id": "1798218000-team-nemesis-young27",
    "time": "2026-12-25T17:00:00Z",
    "format": "Bo3",
@@ -2557,7 +2539,10 @@
     "short": "MOS",
     "logo": "assets/teams/morningstar.webp"
    },
-   "score": null
+   "score": [
+    "2",
+    "0"
+   ]
   },
   {
    "id": "1798297200-ww-team-team-nemesis",
@@ -2574,6 +2559,24 @@
     "name": "Team Nemesis",
     "short": "Nemesis",
     "logo": "assets/teams/team-nemesis.webp"
+   },
+   "score": null
+  },
+  {
+   "id": "1798426800-lynn-vision-gaming-a-definir",
+   "time": "2026-12-28T03:00:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "VOID Masters 2026",
+   "a": {
+    "name": "Lynn Vision Gaming",
+    "short": "LVG",
+    "logo": "assets/teams/lynn-vision-gaming.webp"
+   },
+   "b": {
+    "name": "A definir",
+    "short": "A definir",
+    "logo": null
    },
    "score": null
   }
