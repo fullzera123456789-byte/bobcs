@@ -1,7 +1,7 @@
 {
  "source": "Liquipedia",
  "sourceUrl": "https://liquipedia.net/counterstrike/Liquipedia:Matches",
- "updatedAt": "2026-12-26T21:39:10Z",
+ "updatedAt": "2026-12-27T05:28:42Z",
  "matches": [
   {
    "id": "1796385600-big-nexus-gaming",
@@ -2543,24 +2543,6 @@
     "2",
     "0"
    ]
-  },
-  {
-   "id": "1798297200-ww-team-team-nemesis",
-   "time": "2026-12-26T15:00:00Z",
-   "format": "Bo3",
-   "stage": "",
-   "event": "CyberClash Season 3",
-   "a": {
-    "name": "WW TEAM",
-    "short": "WW",
-    "logo": "assets/teams/ww-team.webp"
-   },
-   "b": {
-    "name": "Team Nemesis",
-    "short": "Nemesis",
-    "logo": "assets/teams/team-nemesis.webp"
-   },
-   "score": null
   },
   {
    "id": "1798299600-ww-team-team-nemesis",
