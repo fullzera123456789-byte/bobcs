@@ -1,7 +1,7 @@
 {
  "source": "Liquipedia",
  "sourceUrl": "https://liquipedia.net/counterstrike/Liquipedia:Matches",
- "updatedAt": "2026-12-27T12:59:48Z",
+ "updatedAt": "2026-12-27T19:36:56Z",
  "matches": [
   {
    "id": "1796385600-big-nexus-gaming",
@@ -2599,7 +2599,10 @@
     "short": "Nemesis",
     "logo": "assets/teams/team-nemesis.webp"
    },
-   "score": null
+   "score": [
+    "2",
+    "0"
+   ]
   },
   {
    "id": "1798434000-lynn-vision-gaming-wept-xyloid-melancholy",
