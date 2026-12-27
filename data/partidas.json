@@ -1,7 +1,7 @@
 {
  "source": "Liquipedia",
  "sourceUrl": "https://liquipedia.net/counterstrike/Liquipedia:Matches",
- "updatedAt": "2026-12-27T05:28:42Z",
+ "updatedAt": "2026-12-27T12:59:48Z",
  "matches": [
   {
    "id": "1796385600-big-nexus-gaming",
@@ -2584,8 +2584,26 @@
    "score": null
   },
   {
-   "id": "1798426800-lynn-vision-gaming-a-definir",
-   "time": "2026-12-28T03:00:00Z",
+   "id": "1798376400-luntiki-team-nemesis",
+   "time": "2026-12-27T13:00:00Z",
+   "format": "Bo3",
+   "stage": "",
+   "event": "CyberClash Season 3",
+   "a": {
+    "name": "LUNTIKI",
+    "short": "LUNTIKI",
+    "logo": "assets/teams/luntiki.webp"
+   },
+   "b": {
+    "name": "Team Nemesis",
+    "short": "Nemesis",
+    "logo": "assets/teams/team-nemesis.webp"
+   },
+   "score": null
+  },
+  {
+   "id": "1798434000-lynn-vision-gaming-wept-xyloid-melancholy",
+   "time": "2026-12-28T05:00:00Z",
    "format": "Bo3",
    "stage": "Playoffs",
    "event": "VOID Masters 2026",
@@ -2595,9 +2613,9 @@
     "logo": "assets/teams/lynn-vision-gaming.webp"
    },
    "b": {
-    "name": "A definir",
-    "short": "A definir",
-    "logo": null
+    "name": "Wept Xyloid Melancholy",
+    "short": "WXM",
+    "logo": "assets/teams/wept-xyloid-melancholy.webp"
    },
    "score": null
   }
