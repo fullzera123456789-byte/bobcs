@@ -1,7 +1,7 @@
 {
  "source": "Liquipedia",
  "sourceUrl": "https://liquipedia.net/counterstrike/Liquipedia:Matches",
- "updatedAt": "2026-12-28T11:09:46Z",
+ "updatedAt": "2026-12-28T22:17:46Z",
  "matches": [
   {
    "id": "1796385600-big-nexus-gaming",
@@ -1495,27 +1495,6 @@
    ]
   },
   {
-   "id": "1797526800-lazer-cats-saw",
-   "time": "2026-12-17T17:00:00Z",
-   "format": "Bo3",
-   "stage": "Playoffs",
-   "event": "Roman Imperium Cup X",
-   "a": {
-    "name": "Lazer Cats",
-    "short": "Lazer",
-    "logo": "assets/teams/lazer-cats.webp"
-   },
-   "b": {
-    "name": "SAW",
-    "short": "SAW",
-    "logo": "assets/teams/saw.webp"
-   },
-   "score": [
-    "0",
-    "2"
-   ]
-  },
-  {
    "id": "1797530400-fnatic-s-kerorg",
    "time": "2026-12-17T18:00:00Z",
    "format": "Bo3",
@@ -2587,8 +2566,8 @@
    ]
   },
   {
-   "id": "1798434000-lynn-vision-gaming-wept-xyloid-melancholy",
-   "time": "2026-12-28T05:00:00Z",
+   "id": "1798435800-lynn-vision-gaming-wept-xyloid-melancholy",
+   "time": "2026-12-28T05:30:00Z",
    "format": "Bo3",
    "stage": "Playoffs",
    "event": "VOID Masters 2026",
@@ -2601,6 +2580,27 @@
     "name": "Wept Xyloid Melancholy",
     "short": "WXM",
     "logo": "assets/teams/wept-xyloid-melancholy.webp"
+   },
+   "score": [
+    "2",
+    "0"
+   ]
+  },
+  {
+   "id": "1798513200-5star-esports-lynn-vision-gaming",
+   "time": "2026-12-29T03:00:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "VOID Masters 2026",
+   "a": {
+    "name": "5star eSports",
+    "short": "5star",
+    "logo": "assets/teams/5star-esports.webp"
+   },
+   "b": {
+    "name": "Lynn Vision Gaming",
+    "short": "LVG",
+    "logo": "assets/teams/lynn-vision-gaming.webp"
    },
    "score": null
   }
