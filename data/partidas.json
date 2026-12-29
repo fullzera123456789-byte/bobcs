@@ -1,7 +1,7 @@
 {
  "source": "Liquipedia",
  "sourceUrl": "https://liquipedia.net/counterstrike/Liquipedia:Matches",
- "updatedAt": "2026-12-29T06:55:19Z",
+ "updatedAt": "2026-12-29T17:06:25Z",
  "matches": [
   {
    "id": "1796385600-big-nexus-gaming",
@@ -1516,27 +1516,6 @@
    ]
   },
   {
-   "id": "1797530400-eyeballers-lilmix",
-   "time": "2026-12-17T18:00:00Z",
-   "format": "Bo3",
-   "stage": "Group B",
-   "event": "Svenska Cupen 2026",
-   "a": {
-    "name": "EYEBALLERS",
-    "short": "EYE",
-    "logo": "assets/teams/eyeballers.webp"
-   },
-   "b": {
-    "name": "Lilmix",
-    "short": "Lilmix",
-    "logo": "assets/teams/lilmix.webp"
-   },
-   "score": [
-    "2",
-    "1"
-   ]
-  },
-  {
    "id": "1797534000-ic-esports-whitebit-team",
    "time": "2026-12-17T19:00:00Z",
    "format": "Bo3",
@@ -2587,20 +2566,41 @@
    ]
   },
   {
-   "id": "1798513200-5star-esports-lynn-vision-gaming",
+   "id": "1798513200-lynn-vision-gaming-5star-esports",
    "time": "2026-12-29T03:00:00Z",
    "format": "Bo3",
    "stage": "Playoffs",
    "event": "VOID Masters 2026",
    "a": {
+    "name": "Lynn Vision Gaming",
+    "short": "LVG",
+    "logo": "assets/teams/lynn-vision-gaming.webp"
+   },
+   "b": {
     "name": "5star eSports",
     "short": "5star",
     "logo": "assets/teams/5star-esports.webp"
    },
-   "b": {
+   "score": [
+    "0",
+    "2"
+   ]
+  },
+  {
+   "id": "1798599600-lynn-vision-gaming-wept-xyloid-melancholy",
+   "time": "2026-12-30T03:00:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "VOID Masters 2026",
+   "a": {
     "name": "Lynn Vision Gaming",
     "short": "LVG",
     "logo": "assets/teams/lynn-vision-gaming.webp"
+   },
+   "b": {
+    "name": "Wept Xyloid Melancholy",
+    "short": "WXM",
+    "logo": "assets/teams/wept-xyloid-melancholy.webp"
    },
    "score": null
   }
