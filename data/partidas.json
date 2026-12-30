@@ -1,7 +1,7 @@
 {
  "source": "Liquipedia",
  "sourceUrl": "https://liquipedia.net/counterstrike/Liquipedia:Matches",
- "updatedAt": "2026-12-29T23:25:30Z",
+ "updatedAt": "2026-12-30T21:13:19Z",
  "matches": [
   {
    "id": "1796385600-big-nexus-gaming",
@@ -2602,7 +2602,31 @@
     "short": "WXM",
     "logo": "assets/teams/wept-xyloid-melancholy.webp"
    },
-   "score": null
+   "score": [
+    "2",
+    "0"
+   ]
+  },
+  {
+   "id": "1798606800-5star-esports-lynn-vision-gaming",
+   "time": "2026-12-30T05:00:00Z",
+   "format": "Bo3",
+   "stage": "Playoffs",
+   "event": "VOID Masters 2026",
+   "a": {
+    "name": "5star eSports",
+    "short": "5star",
+    "logo": "assets/teams/5star-esports.webp"
+   },
+   "b": {
+    "name": "Lynn Vision Gaming",
+    "short": "LVG",
+    "logo": "assets/teams/lynn-vision-gaming.webp"
+   },
+   "score": [
+    "0",
+    "2"
+   ]
   }
  ]
 }
